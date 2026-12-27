@@ -14,9 +14,9 @@ confusedWith:
     difference: Deciding to study medicine or to move abroad is a plan you know about. A script is meant to be the part you follow without having chosen it on purpose.
 claims:
   expectations: Expecting something can change what happens, so that the expectation comes true. In classroom research on teachers and pupils this did happen, but the effect was usually small.
-  build-up: Whether a script keeps feeding itself over a whole life. In the classroom research, such effects did not build up much over time and often faded. That research was not about scripts.
+  build-up: Whether a script keeps feeding itself over a whole life. In the classroom research, such effects did not build up much over time and could fade. That research was not about scripts.
   childhood: Whether an adult pattern really began as the child's own conclusion. A pattern seen today does not show where it came from. That would need studies that follow children as they grow up.
-  reliability: Whether a person's script can be identified reliably. In one small study, three trained therapists often disagreed about the same ten clients, and two of them mostly disagreed with their own earlier judgment six years on.
+  reliability: Whether a person's script can be identified reliably. In one small study, three trained therapists agreed only moderately about the same ten clients. Two of them often judged a client differently six years later, though the client may have changed in that time.
   helping: Whether finding and changing your script improves life. We found no study that we could use to judge this.
 sourceNote: We found no review of life script research. The reliability study is small, and its author assessed their own therapy clients. The 2026 paper is one author's proposal for how to test such ideas, not a study. We could read only the summary of the 2005 review.
 diagram:
