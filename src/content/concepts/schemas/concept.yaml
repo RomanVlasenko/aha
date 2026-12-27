@@ -1,0 +1,34 @@
+category: self
+reviewed: true
+links:
+  - to: life-script
+    type: contrastsWith
+    reason:
+      en: Both describe patterns that start in childhood. A schema is a belief and feeling about one theme; a life script is more like a story about where your life is heading.
+      uk: Обидва поняття описують те, що починається в дитинстві. Схема — це переконання й почуття на одну тему, а сценарій більше схожий на історію про те, куди йде ваше життя.
+  - to: cognitive-distortions
+    type: sameRoots
+    reason:
+      en: Both grew out of cognitive therapy. A schema is the deeper belief; a distortion is a slanted way of reading a particular moment.
+      uk: Обидва поняття виросли з когнітивної терапії. Схема — це глибинне переконання, а викривлення — перекошене тлумачення конкретної ситуації.
+sources:
+  - id: pilkington-2021
+    authors: Pilkington, P. D., Bishop, A., & Younan, R.
+    year: 2021
+    title: 'Adverse childhood experiences and early maladaptive schemas in adulthood: A systematic review and meta-analysis'
+    publication: Clinical Psychology & Psychotherapy, 28(3), 569–584
+    url: https://doi.org/10.1002/cpp.2533
+    access: abstract
+    checked: 2026-12-27
+  - id: peeters-2022
+    authors: Peeters, N., van Passel, B., & Krans, J.
+    year: 2022
+    title: 'The effectiveness of schema therapy for patients with anxiety disorders, OCD, or PTSD: A systematic review and research agenda'
+    publication: British Journal of Clinical Psychology, 61(3), 579–597
+    url: https://doi.org/10.1111/bjc.12324
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: childhood, status: holds, sources: [pilkington-2021] }
+  - { id: cause, status: unclear, sources: [pilkington-2021] }
+  - { id: therapy, status: unclear, sources: [peeters-2022] }
