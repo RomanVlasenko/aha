@@ -11,12 +11,12 @@ confusedWith:
   - name: Freud's id, ego and superego
     difference: They come from a different theory about hidden parts of the mind. Ego states were meant to be something you can notice in how a person behaves and talks.
 claims:
-  questionnaires: Questionnaires for ego states exist, and reviewers rated some of them as good quality. They usually measure five versions (two kinds of Parent, the Adult and two kinds of Child).
+  questionnaires: Questionnaires for ego states exist. A review rated a few as fair to good in quality, but many others have been studied too little. They often split Parent and Child further.
   therapy: On average, people who had transactional analysis therapy improved, including on ego state measures. Many of the studies were small, and some date from the 1970s.
   distinct: Whether Parent, Adult and Child are three separate things in the mind. A questionnaire can show that people describe their habits differently, but not that they switch between distinct states. This is our reading of what such questionnaires can show.
   why-therapy: Whether therapy helps because this model is right. The trials tested whole treatments, not the idea of ego states on its own.
-  judging: Whether one person can reliably tell which state another is in. The review notes that therapists may not always judge this accurately, drawing on research into a related idea from schema therapy.
-  independence: Both reviews are by the same two researchers, and the first was funded by the European Association for Transactional Analysis. The authors declared no conflict of interest there. We have not found an independent review.
+  judging: Whether one person can reliably tell which state another is in. In a small 1980 study, ten therapists labelling statements from a family session agreed far more than chance would predict, but not always.
+  independence: Both reviews are by the same two researchers, one of whom has chaired a research committee of the European Association for Transactional Analysis. We have not found an independent review.
 diagram:
   alt: 'Three equal circles in a column, each with a typical phrase. Parent: "You really should…". Adult: "What''s going on here?". Child: "That''s not fair!".'
   labels:

@@ -1,6 +1,6 @@
 ---
 title: Cognitive distortions
-definition: Habits of thought that make things look worse than the facts show, often without our noticing.
+definition: Habits of thought that skew how we read events, usually for the worse, often without our noticing.
 examples:
   - 'All-or-nothing thinking: After eating one biscuit on a diet, someone decides the whole week is ruined.'
   - 'Catastrophizing: A person makes a small mistake in an email and is soon picturing losing their job.'

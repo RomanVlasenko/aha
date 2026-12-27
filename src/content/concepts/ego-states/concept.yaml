@@ -4,16 +4,16 @@ links:
   - to: drama-triangle
     type: sameRoots
     reason:
-      en: Both come from transactional analysis. Karpman presented his roles as a companion to ego state analysis.
-      uk: Обидві моделі походять із транзакційного аналізу. Карпман подавав свої ролі як доповнення до аналізу его-станів.
+      en: Both come from transactional analysis.
+      uk: Обидві моделі походять із транзакційного аналізу.
 sources:
   - id: vos-2021
     authors: Vos, J., & van Rijn, B.
     year: 2021
-    title: 'The evidence-based conceptual model of transactional analysis: A focused review of the research literature'
-    publication: Transactional Analysis Journal, 51(2), 160–201
-    url: https://doi.org/10.1080/03621537.2021.1904364
-    access: full-text
+    title: 'A systematic review of psychometric transactional analysis instruments'
+    publication: Transactional Analysis Journal, 51(2), 127–159
+    url: https://doi.org/10.1080/03621537.2021.1904360
+    access: abstract
     checked: 2026-12-27
   - id: vos-2022
     authors: Vos, J., & van Rijn, B.
@@ -23,18 +23,18 @@ sources:
     url: https://doi.org/10.1177/00221678221117111
     access: full-text
     checked: 2026-12-27
-  - id: karpman-1968
-    authors: Karpman, S. B.
-    year: 1968
-    title: Fairy tales and script drama analysis
-    publication: Transactional Analysis Bulletin, 7(26), 39–43
-    url: https://karpmandramatriangle.com/pdf/DramaTriangle.pdf
-    access: full-text
+  - id: falkowski-1980
+    authors: Falkowski, W., Ben-Tovim, D. I., & Bland, J. M.
+    year: 1980
+    title: 'The assessment of the ego states'
+    publication: British Journal of Psychiatry, 137(6), 572–573
+    url: https://doi.org/10.1192/bjp.137.6.572
+    access: abstract
     checked: 2026-12-27
 claims:
   - { id: questionnaires, status: holds, sources: [vos-2021] }
   - { id: therapy, status: holds, sources: [vos-2022] }
   - { id: distinct, status: unclear, sources: [vos-2021] }
   - { id: why-therapy, status: unclear, sources: [vos-2022] }
-  - { id: judging, status: unclear, sources: [vos-2021] }
+  - { id: judging, status: unclear, sources: [falkowski-1980] }
   - { id: independence, status: unclear, sources: [vos-2021] }
