@@ -68,19 +68,27 @@ const date = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' 
     )}
 
     <h2>{t.research}</h2>
-    {(['holds', 'unclear'] as const).map((status) => (
-      <>
-        <h3>{t[status]}</h3>
-        <ul>
-          {concept.data.claims.filter((claim) => claim.status === status).map((claim) => (
-            <li>
-              {data.claims[claim.id]}
-              {claim.sources.map((id) => <> <a href={`#source-${id}`}>[{number(id)}]</a></>)}
-            </li>
-          ))}
-        </ul>
-      </>
-    ))}
+    {(['holds', 'unclear'] as const).map((status) => {
+      const claims = concept.data.claims.filter((claim) => claim.status === status);
+      // An empty "Holds up" is a finding worth saying; an empty "Less clear" is just left out.
+      if (!claims.length && status === 'unclear') return null;
+      return (
+        <>
+          <h3>{t[status]}</h3>
+          {!claims.length && <p>{t.nothingHolds}</p>}
+          {claims.length > 0 && (
+            <ul>
+              {claims.map((claim) => (
+                <li>
+                  {data.claims[claim.id]}
+                  {claim.sources.map((id) => <> <a href={`#source-${id}`}>[{number(id)}]</a></>)}
+                </li>
+              ))}
+            </ul>
+          )}
+        </>
+      );
+    })}
 
     <h3>{t.sources}</h3>
     {data.sourceNote && <p>{data.sourceNote}</p>}

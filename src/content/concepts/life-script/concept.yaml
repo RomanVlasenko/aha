@@ -1,0 +1,44 @@
+category: self
+reviewed: true
+links:
+  - to: ego-states
+    type: sameRoots
+    reason:
+      en: Both are ideas from Eric Berne's transactional analysis. Script messages are described as passing between ego states.
+      uk: Обидві ідеї належать до транзакційного аналізу Еріка Берна. Сценарні послання описують як такі, що передаються між его-станами.
+  - to: drama-triangle
+    type: sameRoots
+    reason:
+      en: Both come from transactional analysis. Karpman introduced the triangle in a paper on analysing scripts.
+      uk: Обидві ідеї походять із транзакційного аналізу. Карпман представив трикутник у статті про аналіз сценаріїв.
+sources:
+  - id: johnsson-2011
+    authors: Johnsson, R.
+    year: 2011
+    title: 'Client assessment in transactional analysis: A study of the reliability and validity of the Ohlsson, Björk and Johnsson script questionnaire'
+    publication: International Journal of Transactional Analysis Research, 2(2), 19–33
+    url: https://doi.org/10.29044/v2i2p19
+    access: full-text
+    checked: 2026-12-27
+  - id: jussim-harber-2005
+    authors: Jussim, L., & Harber, K. D.
+    year: 2005
+    title: 'Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies'
+    publication: Personality and Social Psychology Review, 9(2), 131–155
+    url: https://doi.org/10.1207/s15327957pspr0902_3
+    access: abstract
+    checked: 2026-12-27
+  - id: feng-2026
+    authors: Feng, B.
+    year: 2026
+    title: 'Evidential boundaries of intergenerational relational-script claims: Formation, maintenance, and therapeutic change'
+    publication: Frontiers in Psychology, 17
+    url: https://doi.org/10.3389/fpsyg.2026.1943052
+    access: full-text
+    checked: 2026-12-27
+claims:
+  - { id: expectations, status: holds, sources: [jussim-harber-2005] }
+  - { id: build-up, status: unclear, sources: [jussim-harber-2005] }
+  - { id: childhood, status: unclear, sources: [feng-2026] }
+  - { id: reliability, status: unclear, sources: [johnsson-2011] }
+  - { id: helping, status: unclear, sources: [] }

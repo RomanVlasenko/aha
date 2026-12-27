@@ -1,0 +1,31 @@
+category: relationships
+reviewed: true
+links:
+  - to: drama-triangle
+    type: sameRoots
+    reason:
+      en: Both come from transactional analysis. The triangle is used to describe how players swap roles during a game.
+      uk: Обидві ідеї походять із транзакційного аналізу. Трикутником описують, як гравці міняються ролями під час гри.
+  - to: life-script
+    type: sameRoots
+    reason:
+      en: In transactional analysis, games are said to confirm a person's life script.
+      uk: У транзакційному аналізі вважають, що ігри підтверджують життєвий сценарій людини.
+  - to: ego-states
+    type: sameRoots
+    reason:
+      en: Eric Berne explained the hidden messages in games as passing between ego states.
+      uk: Ерік Берн пояснював приховані послання в іграх як обмін між его-станами.
+sources:
+  - id: huang-2021
+    authors: Huang, I.
+    year: 2021
+    title: Development of a psychological game questionnaire
+    publication: International Journal of Transactional Analysis Research, 12(2), 25–32
+    url: https://doi.org/10.29044/v12i2p25
+    access: full-text
+    checked: 2026-12-27
+claims:
+  - { id: measuring, status: unclear, sources: [huang-2021] }
+  - { id: pattern, status: unclear, sources: [] }
+  - { id: helping, status: unclear, sources: [] }
