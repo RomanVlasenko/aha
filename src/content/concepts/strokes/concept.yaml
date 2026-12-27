@@ -1,0 +1,48 @@
+category: relationships
+reviewed: true
+links:
+  - to: psychological-games
+    type: sameRoots
+    reason:
+      en: In transactional analysis, games are described as one way of getting strokes.
+      uk: У транзакційному аналізі ігри описують як один зі способів отримати погладжування.
+  - to: ego-states
+    type: sameRoots
+    reason:
+      en: Both are ideas from Eric Berne's transactional analysis. A stroke is often described as part of an exchange between ego states.
+      uk: Обидві ідеї належать до транзакційного аналізу Еріка Берна. Погладжування часто описують як частину обміну між его-станами.
+  - to: life-script
+    type: sameRoots
+    reason:
+      en: The strokes a child gets are said to shape the conclusions that become a life script.
+      uk: Вважають, що погладжування, які отримує дитина, впливають на висновки, з яких складається життєвий сценарій.
+sources:
+  - id: hartgerink-2015
+    authors: Hartgerink, C. H. J., van Beest, I., Wicherts, J. M., & Williams, K. D.
+    year: 2015
+    title: 'The ordinal effects of ostracism: A meta-analysis of 120 Cyberball studies'
+    publication: PLOS ONE, 10(5), e0127002
+    url: https://doi.org/10.1371/journal.pone.0127002
+    access: abstract
+    checked: 2026-12-27
+  - id: haines-2023
+    authors: Haines, J. E., & Schutte, N. S.
+    year: 2023
+    title: 'Parental conditional regard: A meta-analysis'
+    publication: Journal of Adolescence, 95(2), 195–223
+    url: https://doi.org/10.1002/jad.12111
+    access: abstract
+    checked: 2026-12-27
+  - id: oreilly-2015
+    authors: O'Reilly, J., Robinson, S. L., Berdahl, J. L., & Banki, S.
+    year: 2015
+    title: Is negative attention better than no attention? The comparative effects of ostracism and harassment at work
+    publication: Organization Science, 26(3), 774–793
+    url: https://doi.org/10.1287/orsc.2014.0900
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: ignored, status: holds, sources: [hartgerink-2015] }
+  - { id: conditional, status: holds, sources: [haines-2023] }
+  - { id: better-than-none, status: unclear, sources: [oreilly-2015] }
+  - { id: economy, status: unclear, sources: [] }
