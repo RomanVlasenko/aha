@@ -1,0 +1,40 @@
+category: thinking
+reviewed: true
+links:
+  - to: defense-mechanisms
+    type: contrastsWith
+    reason:
+      en: Both are ways of reading events without noticing it. A defense softens what hurts, while a distortion usually makes things look worse.
+      uk: Обидва явища — це непомітні для нас способи сприймати події. Захист пом’якшує болісне, а викривлення зазвичай робить усе гіршим на вигляд.
+sources:
+  - id: moore-fresco-2012
+    authors: Moore, M. T., & Fresco, D. M.
+    year: 2012
+    title: 'Depressive realism: A meta-analytic review'
+    publication: Clinical Psychology Review, 32(6), 496–509
+    url: https://doi.org/10.1016/j.cpr.2012.05.004
+    access: abstract
+    checked: 2026-12-27
+  - id: ezawa-hollon-2023
+    authors: Ezawa, I. D., & Hollon, S. D.
+    year: 2023
+    title: 'Cognitive restructuring and psychotherapy outcome: A meta-analytic review'
+    publication: Psychotherapy, 60(3), 396–406
+    url: https://doi.org/10.1037/pst0000474
+    access: full-text
+    checked: 2026-12-27
+  - id: don-2026
+    authors: Don, F. J., Boschloo, L., Wienicke, F. J., Weitz, E. S., Hollon, S. D., Cohen, Z. D., et al.
+    year: 2026
+    title: 'Dysfunctional attitudes in cognitive-behavioral therapy and antidepressant pharmacotherapy for adult depression: A systematic review and meta-analysis of individual participant data'
+    publication: Journal of Consulting and Clinical Psychology, 94(5), 281–292
+    url: https://doi.org/10.1037/ccp0001001
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: with-depression, status: holds, sources: [don-2026] }
+  - { id: change, status: holds, sources: [don-2026] }
+  - { id: restructuring, status: holds, sources: [ezawa-hollon-2023] }
+  - { id: cause, status: unclear, sources: [ezawa-hollon-2023] }
+  - { id: realism, status: unclear, sources: [moore-fresco-2012] }
+  - { id: types, status: unclear, sources: [] }

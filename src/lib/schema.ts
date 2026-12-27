@@ -47,7 +47,7 @@ export const conceptSchema = z
 export const textSchema = z.strictObject({
   title: text,
   definition: text,
-  examples: z.array(text).min(2).max(3),
+  examples: z.array(text).min(2).max(6),
   confusedWith: z.array(z.strictObject({ name: text, difference: text })).min(1),
   claims: z.record(z.string(), text),
   sourceNote: text.optional(),

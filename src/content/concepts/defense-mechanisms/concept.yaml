@@ -1,0 +1,37 @@
+category: self
+reviewed: true
+links: []
+sources:
+  - id: baumeister-1998
+    authors: Baumeister, R. F., Dale, K., & Sommer, K. L.
+    year: 1998
+    title: 'Freudian defense mechanisms and empirical findings in modern social psychology: Reaction formation, projection, displacement, undoing, isolation, sublimation, and denial'
+    publication: Journal of Personality, 66(6), 1081–1124
+    url: https://doi.org/10.1111/1467-6494.00043
+    access: abstract
+    checked: 2026-12-27
+  - id: otgaar-2019
+    authors: Otgaar, H., Howe, M. L., Patihis, L., Merckelbach, H., Lynn, S. J., Lilienfeld, S. O., & Loftus, E. F.
+    year: 2019
+    title: 'The return of the repressed: The persistent and problematic claims of long-forgotten trauma'
+    publication: Perspectives on Psychological Science, 14(6), 1072–1095
+    url: https://doi.org/10.1177/1745691619862306
+    access: full-text
+    checked: 2026-12-27
+  - id: fiorentino-2024
+    authors: Fiorentino, F., Lo Buglio, G., Morelli, M., Chirumbolo, A., Di Giuseppe, M., Lingiardi, V., & Tanzilli, A.
+    year: 2024
+    title: 'Defensive functioning in individuals with depressive disorders: A systematic review and meta-analysis'
+    publication: Journal of Affective Disorders, 357, 42–50
+    url: https://doi.org/10.1016/j.jad.2024.04.091
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: reaction-denial, status: holds, sources: [baumeister-1998] }
+  - { id: projection, status: holds, sources: [baumeister-1998] }
+  - { id: depression, status: holds, sources: [fiorentino-2024] }
+  - { id: repression, status: unclear, sources: [otgaar-2019] }
+  - { id: displacement, status: unclear, sources: [baumeister-1998] }
+  - { id: sublimation, status: unclear, sources: [baumeister-1998] }
+  - { id: cause, status: unclear, sources: [fiorentino-2024] }
+  - { id: change, status: unclear, sources: [fiorentino-2024] }

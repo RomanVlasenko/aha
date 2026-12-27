@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 350" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <rect class="line" x="30" y="6" width="300" height="56" rx="12" />
+  <path class="line" marker-end="url(#arrow)" d="M180 66V102" />
+  <rect class="line" x="30" y="106" width="300" height="56" rx="12" />
+  <path class="line" marker-end="url(#arrow)" d="M180 166V202" />
+  <rect class="line" x="30" y="206" width="300" height="56" rx="12" />
+  <path class="line" stroke-dasharray="5 6" d="M180 266V308" />
+
+  <text class="role" x="180" y="41">{{painful}}</text>
+  <text class="role" x="180" y="141">{{defense}}</text>
+  <text class="role" x="180" y="241">{{relief}}</text>
+  <text class="quote" x="180" y="332">{{cause}}</text>
+</svg>
