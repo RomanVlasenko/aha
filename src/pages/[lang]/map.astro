@@ -1,0 +1,115 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getVisibleConcepts } from '../../lib/concepts';
+import { relatedTo } from '../../lib/links';
+import { labelLines, layoutMap, NODE, WIDTH } from '../../lib/map';
+import { LANGS, type Lang } from '../../lib/schema';
+import { ui } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const concepts = await getVisibleConcepts();
+const { nodes, edges, height } = layoutMap(concepts);
+// Diagram order, so that the list and the picture read the same way.
+const entries = nodes.map((node) => {
+  const concept = concepts.find((c) => c.slug === node.slug)!;
+  return { ...node, title: concept.texts[lang]!.data.title, related: relatedTo(node.slug, concepts, lang) };
+});
+---
+
+<Base lang={lang} title={t.map} description={t.mapIntro} path="map/">
+  <h1>{t.map}</h1>
+  <p>{t.mapIntro}</p>
+  {concepts.length === 0 && <p>{t.empty}</p>}
+
+  {/* Shown by the script; without JavaScript the list below says everything. */}
+  <div id="graph" hidden>
+    <p class="muted">{t.mapHint} {edges.some((e) => e.contrast) && t.mapLegend}</p>
+    <figure>
+      <svg viewBox={`0 0 ${WIDTH} ${height}`} role="group" aria-label={t.map}>
+        {edges.map((e) => (
+          <path class="line edge" d={e.path} data-from={e.from} data-to={e.to} stroke-dasharray={e.contrast ? '5 6' : undefined} />
+        ))}
+        {entries.map((n) => {
+          const lines = labelLines(n.title);
+          return (
+            <g class="node" role="button" tabindex="0" aria-pressed="false" aria-controls={`about-${n.slug}`} aria-label={n.title} data-slug={n.slug}>
+              <rect x={n.x} y={n.y} width={NODE.width} height={NODE.height} rx="12" />
+              {lines.map((line, i) => (
+                <text x={n.x + NODE.width / 2} y={n.y + NODE.height / 2 + 5 + (i - (lines.length - 1) / 2) * 18}>{line}</text>
+              ))}
+            </g>
+          );
+        })}
+      </svg>
+    </figure>
+    <div aria-live="polite">
+      {entries.map((n) => (
+        <section class="about" id={`about-${n.slug}`} hidden>
+          <h3><a href={`/${lang}/concepts/${n.slug}/`}>{n.title}</a></h3>
+          {n.related.length === 0 ? <p>{t.noLinks}</p> : (
+            <ul>
+              {n.related.map((r) => (
+                <li>{t.relations[r.relation]}: <a href={`/${lang}/concepts/${r.slug}/`}>{r.title}</a><span class="meta">{r.reason}</span></li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+    </div>
+  </div>
+
+  <h2>{t.connections}</h2>
+  <ul>
+    {entries.map((n) => (
+      <li>
+        <a href={`/${lang}/concepts/${n.slug}/`}>{n.title}</a>
+        {n.related.length === 0 ? <span class="meta">{t.noLinks}</span> : (
+          <ul>
+            {n.related.map((r) => (
+              <li>{t.relations[r.relation]}: <a href={`/${lang}/concepts/${r.slug}/`}>{r.title}</a><span class="meta">{r.reason}</span></li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
+  </ul>
+</Base>
+
+<script>
+  const graph = document.querySelector<HTMLElement>('#graph')!;
+  const nodes = [...graph.querySelectorAll<SVGGElement>('.node')];
+  const edges = [...graph.querySelectorAll<SVGPathElement>('.edge')];
+  let selected = '';
+
+  function select(slug: string) {
+    selected = slug === selected ? '' : slug;
+    const near = new Set([selected]);
+    for (const edge of edges) {
+      const { from, to } = edge.dataset;
+      const touches = from === selected || to === selected;
+      if (touches) near.add(from!).add(to!);
+      edge.classList.toggle('dim', selected !== '' && !touches);
+    }
+    for (const node of nodes) {
+      node.setAttribute('aria-pressed', String(node.dataset.slug === selected));
+      node.classList.toggle('dim', selected !== '' && !near.has(node.dataset.slug!));
+    }
+    for (const about of graph.querySelectorAll<HTMLElement>('.about')) {
+      about.hidden = about.id !== `about-${selected}`;
+    }
+  }
+
+  for (const node of nodes) {
+    node.addEventListener('click', () => select(node.dataset.slug!));
+    node.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      select(node.dataset.slug!);
+    });
+  }
+  graph.hidden = false;
+</script>

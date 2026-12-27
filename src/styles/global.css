@@ -29,6 +29,7 @@ body {
 header, main { max-width: 40rem; margin: 0 auto; padding: 1rem 1.25rem; }
 header { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; justify-content: space-between; border-bottom: 1px solid var(--rule); }
 header nav { display: flex; gap: 1rem; }
+header .pages { display: flex; gap: 1rem; margin-left: auto; }
 header a { text-decoration: none; }
 .home, h1, h2, h3 { font-family: 'Source Serif 4 Variable', Georgia, serif; }
 .home { font-weight: 600; color: var(--ink); }
@@ -72,3 +73,14 @@ legend { padding: 0; float: left; width: 100%; margin-bottom: 0.5rem; }
 .result .ends { gap: 1rem; }
 .result .ends span:last-child { text-align: right; }
 button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: 6px; padding: 0.5rem 1rem; min-height: 2.75rem; cursor: pointer; }
+search label { display: block; }
+input[type='search'] { display: block; width: 100%; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: 6px; padding: 0.5rem 0.75rem; min-height: 2.75rem; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.node { cursor: pointer; }
+.node rect { fill: var(--paper); stroke: var(--muted); stroke-width: 1.5; }
+.node text { font-size: 16px; }
+.node[aria-pressed='true'] rect { stroke: var(--accent); stroke-width: 4; }
+.node:focus { outline: none; }
+.node:focus-visible rect { stroke: var(--link); stroke-width: 4; }
+.node.dim, .edge.dim { opacity: 0.35; }

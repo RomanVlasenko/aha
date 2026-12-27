@@ -33,6 +33,10 @@ const t = ui[lang];
     <a class="skip" href="#main">{t.skip}</a>
     <header>
       <a class="home" href={`/${lang}/`}>{t.siteName}</a>
+      <div class="pages">
+        <a href={`/${lang}/map/`} aria-current={path === 'map/' ? 'true' : undefined}>{t.map}</a>
+        <a href={`/${lang}/about/`} aria-current={path === 'about/' ? 'true' : undefined}>{t.about}</a>
+      </div>
       <nav aria-label="Language">
         {LANGS.map((other) => (
           <a href={`/${other}/${path}`} lang={other} hreflang={other} aria-current={other === lang ? 'true' : undefined}>

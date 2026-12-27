@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getVisibleConcepts } from '../../lib/concepts';
-import { LANGS, type Lang } from '../../lib/schema';
+import { CATEGORIES, LANGS, type Lang } from '../../lib/schema';
+import { normalise } from '../../lib/search';
 import { ui } from '../../i18n';
 
 export function getStaticPaths() {
@@ -10,17 +11,32 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const t = ui[lang];
 const concepts = await getVisibleConcepts();
+const categories = CATEGORIES.filter((category) => concepts.some((c) => c.data.category === category));
 ---
 
 <Base lang={lang} title={t.siteName} description={t.tagline}>
   <h1>{t.catalogue}</h1>
   <p>{t.tagline}</p>
   {concepts.length === 0 && <p>{t.empty}</p>}
+  {/* Shown by the script below, so that nothing dead appears without JavaScript. */}
+  <search id="filters" hidden>
+    <label for="query">{t.search}</label>
+    <input id="query" type="search" autocomplete="off" />
+    <div class="filters" role="group" aria-label={t.filterLabel}>
+      <button type="button" data-category="" aria-pressed="true">{t.allCategories}</button>
+      {categories.map((category) => (
+        <button type="button" data-category={category} aria-pressed="false">{t.categories[category]}</button>
+      ))}
+    </div>
+    <p id="count" class="muted" role="status" data-found={t.found} data-none={t.noMatches}></p>
+  </search>
+
   <ul class="cards">
     {concepts.map((c) => {
-      const { data } = c.texts[lang]!;
+      const { data, body } = c.texts[lang]!;
+      const haystack = [data.title, data.definition, ...data.examples, body].join(' ');
       return (
-        <li>
+        <li data-category={c.data.category} data-search={normalise(haystack)}>
           <h2 style="border:0;margin:0.5rem 0 0"><a href={`/${lang}/concepts/${c.slug}/`}>{data.title}</a></h2>
           <p class="category">{t.categories[c.data.category]}</p>
           <p>{data.definition}</p>
@@ -29,3 +45,38 @@ const concepts = await getVisibleConcepts();
     })}
   </ul>
 </Base>
+
+<script>
+  import { matches } from '../../lib/search';
+
+  const filters = document.querySelector<HTMLElement>('#filters')!;
+  const query = document.querySelector<HTMLInputElement>('#query')!;
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const buttons = [...filters.querySelectorAll('button')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.cards > li')];
+  let category = '';
+
+  function apply() {
+    let found = 0;
+    for (const card of cards) {
+      const show = (!category || card.dataset.category === category) && matches(card.dataset.search!, query.value);
+      card.hidden = !show;
+      if (show) found += 1;
+    }
+    const filtering = category !== '' || query.value.trim() !== '';
+    count.textContent = !filtering ? '' : found ? `${count.dataset.found}: ${found}` : count.dataset.none!;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      category = button.dataset.category!;
+      for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+      apply();
+    });
+  }
+  query.addEventListener('input', apply);
+  // Also runs on returning with the Back button, when the browser restores the typed text.
+  window.addEventListener('pageshow', apply);
+  filters.hidden = false;
+  apply();
+</script>
