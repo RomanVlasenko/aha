@@ -1,12 +1,10 @@
-# That Explains It · Ось воно що
+# That Explains It
 
 **[aha.romanvlasenko.com](https://aha.romanvlasenko.com)**
 
-An atlas of psychology ideas in English and Ukrainian: the words you keep
-hearing, explained in plain language, drawn and checked against research.
-
-*Атлас психологічних понять англійською та українською: слова, які ви постійно
-чуєте, пояснені простою мовою, зі схемами та перевіркою за дослідженнями.*
+An atlas of psychology ideas: the words you keep hearing, explained in plain
+language, drawn and checked against research. It starts in English and
+Ukrainian, and translations into any language are welcome.
 
 This is for learning and self-reflection. It does not diagnose and is not a
 substitute for professional help.
@@ -38,9 +36,16 @@ Turn it off with `npx astro telemetry disable`.
 
 ## Contribute
 
-Corrections, better wording in either language and new concepts are all welcome.
+Translations, corrections, better wording and new concepts are all welcome.
 For a new concept, open an issue first with a proposed definition and diagram
-in both languages, so we can agree on them before you write the page.
+in the site's current languages, so we can agree on them before you write the
+page.
+
+### Add a language
+
+Open an issue first. A new language currently needs small code changes as well
+as translated text, and every published concept has to be available in it,
+because the build fails on a missing language.
 
 ### Add a concept
 
@@ -64,13 +69,13 @@ links to missing concepts, or unfilled diagram labels.
   and say whether you read the full text or only the abstract.
 - Judge individual claims, not whole concepts. If you find no good source, say so.
 - Write your own text and diagrams. Don't copy them from other sites or books.
-- Write plain, natural English and Ukrainian. Neither should read like a
-  word-for-word translation. Check terms against sources in that language.
+- Write plain, natural text in every language, not word-for-word translation.
+  Check terms against sources in that language.
 - Leave new pages as `reviewed: false`.
 
 ## Publish a page
 
-The maintainer sets `reviewed: true` once both languages are approved.
+The maintainer sets `reviewed: true` once every language is approved.
 
 ## Deploy
 
