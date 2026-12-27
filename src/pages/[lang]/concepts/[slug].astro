@@ -27,7 +27,7 @@ const date = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' 
 <Base lang={lang} title={data.title} description={data.definition} path={`concepts/${concept.slug}/`}>
   <article>
     {!concept.data.reviewed && <p class="draft">{t.draft}</p>}
-    <p class="category">{t.categories[concept.data.category]}</p>
+    <p class="category" data-category={concept.data.category}>{t.categories[concept.data.category]}</p>
     <h1>{data.title}</h1>
     <p class="definition">{data.definition}</p>
 

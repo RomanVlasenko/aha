@@ -39,7 +39,7 @@ const entries = nodes.map((node) => {
             <g class="node" role="button" tabindex="0" aria-pressed="false" aria-controls={`about-${n.slug}`} aria-label={n.title} data-slug={n.slug}>
               <rect x={n.x} y={n.y} width={NODE.width} height={NODE.height} rx="12" />
               {lines.map((line, i) => (
-                <text x={n.x + NODE.width / 2} y={n.y + NODE.height / 2 + 5 + (i - (lines.length - 1) / 2) * 18}>{line}</text>
+                <text x={n.x + NODE.width / 2} y={n.y + NODE.height / 2 + 5 + (i - (lines.length - 1) / 2) * 19}>{line}</text>
               ))}
             </g>
           );

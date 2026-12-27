@@ -3,6 +3,7 @@ import type { Lang } from './lib/schema';
 export const ui = {
   en: {
     siteName: 'That Explains It',
+    darkMode: 'Dark mode',
     tagline: 'Plain-language maps of psychology ideas. For learning, not diagnosis.',
     catalogue: 'All concepts',
     search: 'Search concepts',
@@ -34,6 +35,7 @@ export const ui = {
   },
   uk: {
     siteName: 'Ось воно що',
+    darkMode: 'Темна тема',
     tagline: 'Психологічні ідеї простою мовою. Для навчання, а не для діагностики.',
     catalogue: 'Усі поняття',
     search: 'Пошук понять',

@@ -25,6 +25,8 @@ const t = ui[lang];
       <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'" />
     )}
     <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline src="/theme.js"></script>
     <meta name="description" content={description} />
     <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
     {LANGS.map((other) => <link rel="alternate" hreflang={other} href={`/${other}/${path}`} />)}
@@ -32,7 +34,14 @@ const t = ui[lang];
   <body>
     <a class="skip" href="#main">{t.skip}</a>
     <header>
-      <a class="home" href={`/${lang}/`}>{t.siteName}</a>
+      <a class="home" href={`/${lang}/`}>
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="18" fill="#4b2fd1" />
+          <path d="M44.9 35.3A15 15 0 1 1 28.7 19.1" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" />
+          <circle cx="40.6" cy="23.4" r="6.5" fill="#ffd84d" />
+        </svg>
+        {t.siteName}
+      </a>
       <div class="pages">
         <a href={`/${lang}/map/`} aria-current={path === 'map/' ? 'true' : undefined}>{t.map}</a>
         <a href={`/${lang}/about/`} aria-current={path === 'about/' ? 'true' : undefined}>{t.about}</a>
@@ -44,6 +53,13 @@ const t = ui[lang];
           </a>
         ))}
       </nav>
+      {/* Shown by /theme.js, so that nothing dead appears without JavaScript. */}
+      <button class="theme" type="button" aria-label={t.darkMode} title={t.darkMode} hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" />
+        </svg>
+      </button>
     </header>
     <main id="main">
       <slot />
