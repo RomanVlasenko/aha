@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getVisibleConcepts } from '../../lib/concepts';
+import { LANGS, type Lang } from '../../lib/schema';
+import { ui } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const concepts = await getVisibleConcepts();
+---
+
+<Base lang={lang} title={t.siteName} description={t.tagline}>
+  <h1>{t.catalogue}</h1>
+  <p>{t.tagline}</p>
+  {concepts.length === 0 && <p>{t.empty}</p>}
+  <ul class="cards">
+    {concepts.map((c) => {
+      const { data } = c.texts[lang]!;
+      return (
+        <li>
+          <h2 style="border:0;margin:0.5rem 0 0"><a href={`/${lang}/concepts/${c.slug}/`}>{data.title}</a></h2>
+          <p class="category">{t.categories[c.data.category]}</p>
+          <p>{data.definition}</p>
+        </li>
+      );
+    })}
+  </ul>
+</Base>

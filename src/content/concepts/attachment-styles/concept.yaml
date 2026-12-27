@@ -1,0 +1,36 @@
+category: relationships
+reviewed: true
+selfCheck: attachment
+links: []
+sources:
+  - id: fraley-2015
+    authors: Fraley, R. C., Hudson, N. W., Heffernan, M. E., & Segal, N.
+    year: 2015
+    title: Are adult attachment styles categorical or dimensional? A taxometric analysis of general and relationship-specific attachment orientations
+    publication: Journal of Personality and Social Psychology, 109(2), 354–368
+    url: https://doi.org/10.1037/pspp0000027
+    access: abstract
+    checked: 2026-12-27
+  - id: li-chan-2012
+    authors: Li, T., & Chan, D. K.-S.
+    year: 2012
+    title: 'How anxious and avoidant attachment affect romantic relationship quality differently: A meta-analytic review'
+    publication: European Journal of Social Psychology, 42(4), 406–419
+    url: https://doi.org/10.1002/ejsp.1842
+    access: abstract
+    checked: 2026-12-27
+  - id: pinquart-2013
+    authors: Pinquart, M., Feußner, C., & Ahnert, L.
+    year: 2013
+    title: Meta-analytic evidence for stability in attachments from infancy to early adulthood
+    publication: Attachment & Human Development, 15(2), 189–218
+    url: https://doi.org/10.1080/14616734.2013.746257
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: degrees, status: holds, sources: [fraley-2015] }
+  - { id: relationships, status: holds, sources: [li-chan-2012] }
+  - { id: some-stability, status: holds, sources: [pinquart-2013] }
+  - { id: childhood, status: unclear, sources: [pinquart-2013] }
+  - { id: cause, status: unclear, sources: [li-chan-2012] }
+  - { id: our-check, status: unclear, sources: [] }

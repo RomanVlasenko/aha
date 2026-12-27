@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+  --paper: #f7f2e8;
+  --panel: #fffdf7;
+  --ink: #1f2733;
+  --muted: #535c6b;
+  --rule: #cfc4ad;
+  --link: #1d4f8c;
+  --accent: #9c3d24;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101826;
+    --panel: #172236;
+    --ink: #e9e4d8;
+    --muted: #b3b8c4;
+    --rule: #3a4761;
+    --link: #93c2ff;
+    --accent: #f0a186;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.6 'Source Sans 3 Variable', system-ui, sans-serif;
+}
+header, main { max-width: 40rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; justify-content: space-between; border-bottom: 1px solid var(--rule); }
+header nav { display: flex; gap: 1rem; }
+header a { text-decoration: none; }
+.home, h1, h2, h3 { font-family: 'Source Serif 4 Variable', Georgia, serif; }
+.home { font-weight: 600; color: var(--ink); }
+[aria-current='true'] { color: var(--ink); font-weight: 600; }
+h1 { font-size: 2.1rem; line-height: 1.15; margin: 0.5rem 0; }
+h2 { font-size: 1.4rem; margin: 2.5rem 0 0.75rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
+a { color: var(--link); text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 0.5rem; top: 0.5rem; background: var(--panel); padding: 0.5rem; }
+.category { color: var(--accent); font-size: 0.95rem; margin: 0; }
+.definition { font-size: 1.3rem; line-height: 1.45; }
+.draft { border: 1px dashed var(--accent); border-radius: 6px; padding: 0.5rem 0.75rem; font-size: 0.95rem; }
+.muted, .meta { color: var(--muted); font-size: 0.95rem; }
+li { margin-bottom: 0.6rem; }
+.cards { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.cards li { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 0.25rem 1rem; margin: 0; }
+figure { margin: 1.5rem 0; background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 0.75rem; }
+figure svg { display: block; width: 100%; max-width: 26rem; height: auto; margin: 0 auto; }
+svg text { fill: var(--ink); text-anchor: middle; font-family: 'Source Sans 3 Variable', system-ui, sans-serif; }
+svg .role { font-family: 'Source Serif 4 Variable', Georgia, serif; font-weight: 600; font-size: 20px; }
+svg .quote { fill: var(--muted); font-size: 17px; }
+svg .line { stroke: var(--accent); stroke-width: 2; fill: none; }
+svg .head { fill: var(--accent); }
+.meta { display: block; }
+svg .start { text-anchor: start; }
+svg .end { text-anchor: end; }
+fieldset { border: 0; border-bottom: 1px solid var(--rule); padding: 0.75rem 0; margin: 0; }
+legend { padding: 0; float: left; width: 100%; margin-bottom: 0.5rem; }
+.options { clear: both; display: flex; justify-content: space-between; }
+.options label { display: flex; flex-direction: column; align-items: center; min-width: 2.5rem; min-height: 2.75rem; cursor: pointer; }
+.options input { width: 1.4rem; height: 1.4rem; accent-color: var(--link); }
+.ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.85rem; }
+.result { margin-bottom: 1.5rem; }
+.result p { margin-bottom: 0.75rem; }
+.track { position: relative; height: 2px; margin: 0 0.6rem; background: var(--muted); }
+.track::before { content: ''; position: absolute; left: 50%; top: -6px; height: 14px; border-left: 2px solid var(--muted); }
+.marker { position: absolute; top: 1px; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--link); transform: translate(-50%, -50%); }
+.numbers { display: flex; justify-content: space-between; margin: 0.6rem 0.35rem 0; font-size: 0.85rem; color: var(--muted); }
+.result .ends { gap: 1rem; }
+.result .ends span:last-child { text-align: right; }
+button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: 6px; padding: 0.5rem 1rem; min-height: 2.75rem; cursor: pointer; }

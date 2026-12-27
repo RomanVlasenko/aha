@@ -1,0 +1,27 @@
+category: relationships
+reviewed: true
+# Links are added when the related pages exist (first candidate: ego states).
+links: []
+sources:
+  - id: karpman-1968
+    authors: Karpman, S. B.
+    year: 1968
+    title: Fairy tales and script drama analysis
+    publication: Transactional Analysis Bulletin, 7(26), 39–43
+    url: https://karpmandramatriangle.com/pdf/DramaTriangle.pdf
+    access: full-text
+    checked: 2026-12-27
+  - id: lac-donaldson-2022
+    authors: Lac, A., & Donaldson, C. D.
+    year: 2022
+    title: 'Development and validation of the Drama Triangle Scale: Are you a victim, rescuer, or persecutor?'
+    publication: Journal of Interpersonal Violence, 37(7–8), NP4057–NP4081
+    url: https://doi.org/10.1177/0886260520957696
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: three-factors, status: holds, sources: [lac-donaldson-2022] }
+  - { id: wellbeing, status: holds, sources: [lac-donaldson-2022] }
+  - { id: switching, status: unclear, sources: [karpman-1968] }
+  - { id: cause, status: unclear, sources: [lac-donaldson-2022] }
+  - { id: helping, status: unclear, sources: [] }

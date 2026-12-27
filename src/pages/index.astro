@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base lang="en" title="Psychology Atlas" description="Psychology Atlas">
+  <h1>Psychology Atlas</h1>
+  <ul>
+    <li><a href="/en/" hreflang="en">English</a></li>
+    <li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
+  </ul>
+  <script>
+    const preferred = navigator.languages.find((l) => /^(uk|en)\b/i.test(l));
+    location.replace(preferred?.toLowerCase().startsWith('uk') ? '/uk/' : '/en/');
+  </script>
+</Base>

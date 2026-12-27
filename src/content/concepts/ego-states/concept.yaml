@@ -1,0 +1,40 @@
+category: self
+reviewed: true
+links:
+  - to: drama-triangle
+    type: sameRoots
+    reason:
+      en: Both come from transactional analysis. Karpman presented his roles as a companion to ego state analysis.
+      uk: Обидві моделі походять із транзакційного аналізу. Карпман подавав свої ролі як доповнення до аналізу его-станів.
+sources:
+  - id: vos-2021
+    authors: Vos, J., & van Rijn, B.
+    year: 2021
+    title: 'The evidence-based conceptual model of transactional analysis: A focused review of the research literature'
+    publication: Transactional Analysis Journal, 51(2), 160–201
+    url: https://doi.org/10.1080/03621537.2021.1904364
+    access: full-text
+    checked: 2026-12-27
+  - id: vos-2022
+    authors: Vos, J., & van Rijn, B.
+    year: 2022
+    title: 'The effectiveness of transactional analysis treatments and their predictors: A systematic literature review and explorative meta-analysis'
+    publication: Journal of Humanistic Psychology
+    url: https://doi.org/10.1177/00221678221117111
+    access: full-text
+    checked: 2026-12-27
+  - id: karpman-1968
+    authors: Karpman, S. B.
+    year: 1968
+    title: Fairy tales and script drama analysis
+    publication: Transactional Analysis Bulletin, 7(26), 39–43
+    url: https://karpmandramatriangle.com/pdf/DramaTriangle.pdf
+    access: full-text
+    checked: 2026-12-27
+claims:
+  - { id: questionnaires, status: holds, sources: [vos-2021] }
+  - { id: therapy, status: holds, sources: [vos-2022] }
+  - { id: distinct, status: unclear, sources: [vos-2021] }
+  - { id: why-therapy, status: unclear, sources: [vos-2022] }
+  - { id: judging, status: unclear, sources: [vos-2021] }
+  - { id: independence, status: unclear, sources: [vos-2021] }

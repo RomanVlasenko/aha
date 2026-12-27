@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 330" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="axis-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <path class="line" marker-end="url(#axis-arrow)" d="M20 292V28" />
+  <path class="line" marker-end="url(#axis-arrow)" d="M20 292H345" />
+  <text class="quote start" x="12" y="18">{{avoidanceAxis}}</text>
+  <text class="quote end" x="348" y="318">{{anxietyAxis}}</text>
+
+  <text class="role" x="101" y="88">{{avoidant}}</text>
+  <text class="role" x="263" y="77">{{fearfulFirst}}</text>
+  <text class="role" x="263" y="99">{{fearfulSecond}}</text>
+  <text class="role" x="101" y="240">{{secure}}</text>
+  <text class="role" x="263" y="240">{{anxious}}</text>
+
+  <circle class="head" cx="182" cy="154" r="7" />
+  <text class="quote" x="182" y="184">{{between}}</text>
+</svg>

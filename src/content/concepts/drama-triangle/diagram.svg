@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 300" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <path class="line" marker-start="url(#arrow)" marker-end="url(#arrow)" d="M135 79H225" />
+  <path class="line" marker-start="url(#arrow)" marker-end="url(#arrow)" d="M96 98L154 210" />
+  <path class="line" marker-start="url(#arrow)" marker-end="url(#arrow)" d="M264 98L206 210" />
+
+  <text class="role" x="86" y="34">{{rescuer}}</text>
+  <text class="quote" x="86" y="60">{{rescuerSays}}</text>
+  <text class="role" x="274" y="34">{{persecutor}}</text>
+  <text class="quote" x="274" y="60">{{persecutorSays}}</text>
+  <text class="role" x="180" y="248">{{victim}}</text>
+  <text class="quote" x="180" y="274">{{victimSays}}</text>
+</svg>

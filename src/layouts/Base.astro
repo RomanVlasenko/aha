@@ -1,0 +1,48 @@
+---
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/source-sans-3';
+import '../styles/global.css';
+import { ui, langNames } from '../i18n';
+import { LANGS, type Lang } from '../lib/schema';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Path after the language prefix, used by the language switcher. */
+  path?: string;
+}
+const { lang, title, description, path = '' } = Astro.props;
+const t = ui[lang];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {import.meta.env.PROD && (
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    )}
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content={description} />
+    <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
+    {LANGS.map((other) => <link rel="alternate" hreflang={other} href={`/${other}/${path}`} />)}
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header>
+      <a class="home" href={`/${lang}/`}>{t.siteName}</a>
+      <nav aria-label="Language">
+        {LANGS.map((other) => (
+          <a href={`/${other}/${path}`} lang={other} hreflang={other} aria-current={other === lang ? 'true' : undefined}>
+            {langNames[other]}
+          </a>
+        ))}
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+  </body>
+</html>

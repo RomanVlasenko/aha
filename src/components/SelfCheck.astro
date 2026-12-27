@@ -1,0 +1,154 @@
+---
+import { items } from '../selfcheck/attachment';
+import { MAX, MIN, SCALES } from '../lib/scoring';
+import type { Lang } from '../lib/schema';
+
+const { lang } = Astro.props as { lang: Lang };
+
+const copy = {
+  en: {
+    heading: 'Reflect: your two scales',
+    warning: 'This check is not scientifically validated. It cannot diagnose anything. It is a prompt for thinking, not a measurement of who you are.',
+    instruction: 'Think about your close relationships in general. For each sentence choose from 1 (strongly disagree) to 7 (strongly agree).',
+    low: 'strongly disagree',
+    high: 'strongly agree',
+    scales: { anxiety: 'Attachment anxiety', avoidance: 'Attachment avoidance' },
+    ends: {
+      anxiety: ['calm about the relationship', 'a lot of worry'],
+      avoidance: ['easy to get close', 'rather keep a distance'],
+    },
+    reading: '4 is the middle of the scale. The further right, the more your answers lean towards anxiety or avoidance. This does not compare you with other people, and it is not a good or bad mark.',
+    pending: 'Answer all the questions to see your two scores.',
+    howTitle: 'How the score is calculated',
+    how: 'Each scale has six questions. For two of them on each scale (questions 9 to 12), agreeing points the other way, so your answer is counted as 8 minus the number you chose. Your score is the average of the six, from 1 to 7. There are no cut-off points and no types.',
+    privacy: 'Your answers stay in this browser. Nothing is sent anywhere.',
+    clear: 'Delete my answers',
+    cleared: 'Your answers have been deleted.',
+    help: 'If your relationships are causing you distress, consider talking to a psychologist, therapist or doctor.',
+    noScript: 'This check needs JavaScript.',
+  },
+  uk: {
+    heading: 'Поміркуйте: ваші дві шкали',
+    warning: 'Ця перевірка не має наукового підтвердження і нічого не діагностує. Це привід замислитися, а не вимірювання того, ким ви є.',
+    instruction: 'Подумайте про свої близькі стосунки загалом. Для кожного речення оберіть від 1 (зовсім не так) до 7 (саме так).',
+    low: 'зовсім не так',
+    high: 'саме так',
+    scales: { anxiety: 'Тривога у прив’язаності', avoidance: 'Уникання у прив’язаності' },
+    ends: {
+      anxiety: ['спокійно щодо стосунків', 'багато хвилювань'],
+      avoidance: ['легко зближуватися', 'краще триматися на відстані'],
+    },
+    reading: '4 — це середина шкали. Чим правіше, тим більше ваші відповіді схиляються до тривоги чи уникання. Це не порівняння з іншими людьми і не оцінка «добре» чи «погано».',
+    pending: 'Дайте відповідь на всі запитання, щоб побачити два показники.',
+    howTitle: 'Як рахується результат',
+    how: 'На кожну шкалу припадає шість запитань. У двох із них на кожній шкалі (тут це запитання 9–12) згода означає протилежне, тому відповідь рахується як 8 мінус обране число. Результат — середнє з шести, від 1 до 7. Жодних порогів і типів немає.',
+    privacy: 'Ваші відповіді залишаються в цьому браузері. Нічого нікуди не надсилається.',
+    clear: 'Видалити мої відповіді',
+    cleared: 'Ваші відповіді видалено.',
+    help: 'Якщо стосунки завдають вам страждань, варто звернутися до психолога, психотерапевта чи лікаря.',
+    noScript: 'Для цієї перевірки потрібен JavaScript.',
+  },
+}[lang];
+
+const values = Array.from({ length: MAX - MIN + 1 }, (_, i) => MIN + i);
+---
+
+<section class="check" aria-labelledby="check-heading">
+  <h2 id="check-heading">{copy.heading}</h2>
+  <p class="draft">{copy.warning}</p>
+  <noscript><p>{copy.noScript}</p></noscript>
+  <p>{copy.instruction}</p>
+  <form id="attachment-check" autocomplete="off" data-cleared={copy.cleared} data-pending={copy.pending}>
+    {items.map((item, index) => (
+      <fieldset>
+        <legend>{index + 1}. {item.text[lang]}</legend>
+        <div class="options">
+          {values.map((value) => (
+            <label>
+              <input type="radio" name={item.id} value={value} />
+              <span>{value}</span>
+            </label>
+          ))}
+        </div>
+        <div class="ends" aria-hidden="true"><span>{copy.low}</span><span>{copy.high}</span></div>
+      </fieldset>
+    ))}
+
+    <div class="results">
+      <p class="status" role="status">{copy.pending}</p>
+      {SCALES.map((scale) => (
+        <div class="result" data-scale={scale} hidden>
+          <p>{copy.scales[scale]}: <strong></strong></p>
+          <div class="track" aria-hidden="true"><span class="marker"></span></div>
+          <div class="numbers" aria-hidden="true"><span>{MIN}</span><span>{(MIN + MAX) / 2}</span><span>{MAX}</span></div>
+          <div class="ends"><span>{MIN}: {copy.ends[scale][0]}</span><span>{MAX}: {copy.ends[scale][1]}</span></div>
+        </div>
+      ))}
+      <p class="reading" hidden>{copy.reading}</p>
+      <button type="reset">{copy.clear}</button>
+    </div>
+  </form>
+  <h3>{copy.howTitle}</h3>
+  <p>{copy.how}</p>
+  <p>{copy.privacy}</p>
+  <p>{copy.help}</p>
+</section>
+
+<script>
+  import { items } from '../selfcheck/attachment';
+  import { cleanAnswers, score, MAX, MIN, SCALES, type Answers } from '../lib/scoring';
+
+  const KEY = 'atlas.attachment';
+  const form = document.querySelector<HTMLFormElement>('#attachment-check')!;
+  const status = form.querySelector<HTMLElement>('.status')!;
+
+  // Storage can be unavailable (private mode, blocked); the check still works without it.
+  const read = (): unknown => {
+    try {
+      return JSON.parse(localStorage.getItem(KEY) ?? '{}');
+    } catch {
+      return {};
+    }
+  };
+
+  const current = (): Answers =>
+    cleanAnswers(items, Object.fromEntries([...new FormData(form)].map(([id, value]) => [id, Number(value)])));
+
+  function show() {
+    const result = score(items, current());
+    status.textContent = result ? '' : form.dataset.pending!;
+    form.querySelector<HTMLElement>('.reading')!.hidden = !result;
+    for (const scale of SCALES) {
+      const row = form.querySelector<HTMLElement>(`[data-scale="${scale}"]`)!;
+      row.hidden = !result;
+      if (!result) continue;
+      const shown = result[scale].toFixed(1);
+      row.querySelector('strong')!.textContent = shown;
+      // Positioned from the rounded value, so the marker agrees with the number shown.
+      row.querySelector<HTMLElement>('.marker')!.style.left = `${((Number(shown) - MIN) / (MAX - MIN)) * 100}%`;
+    }
+  }
+
+  for (const [id, value] of Object.entries(cleanAnswers(items, read()))) {
+    form.querySelector<HTMLInputElement>(`input[name="${id}"][value="${value}"]`)!.checked = true;
+  }
+  show();
+
+  form.addEventListener('change', () => {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(current()));
+    } catch {}
+    show();
+  });
+
+  form.addEventListener('reset', () => {
+    try {
+      localStorage.removeItem(KEY);
+    } catch {}
+    // The form clears after this event, so update on the next tick.
+    setTimeout(() => {
+      show();
+      status.textContent = form.dataset.cleared!;
+    });
+  });
+</script>

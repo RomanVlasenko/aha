@@ -1,0 +1,29 @@
+{
+  "name": "psychology-atlas",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:drafts": "SHOW_DRAFTS=1 astro build --outDir dist-drafts",
+    "preview": "astro preview",
+    "preview:drafts": "astro preview --outDir dist-drafts",
+    "check": "astro check",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-sans-3": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.1",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^25.9.13",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.12"
+  }
+}

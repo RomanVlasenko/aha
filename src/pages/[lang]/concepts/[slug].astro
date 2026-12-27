@@ -1,0 +1,96 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import SelfCheck from '../../../components/SelfCheck.astro';
+import { getVisibleConcepts } from '../../../lib/concepts';
+import { fillDiagram } from '../../../lib/diagram';
+import { relatedTo } from '../../../lib/links';
+import { LANGS, type Lang } from '../../../lib/schema';
+import { ui } from '../../../i18n';
+
+export async function getStaticPaths() {
+  const concepts = await getVisibleConcepts();
+  return LANGS.flatMap((lang) => concepts.map((concept) => ({ params: { lang, slug: concept.slug }, props: { concept } })));
+}
+
+const lang = Astro.params.lang as Lang;
+const { concept } = Astro.props;
+const t = ui[lang];
+const { data } = concept.texts[lang]!;
+const { Content } = await render((await getEntry('texts', `${concept.slug}/${lang}`))!);
+const sources = concept.data.sources;
+const related = relatedTo(concept.slug, await getVisibleConcepts(), lang);
+const number = (id: string) => sources.findIndex((s) => s.id === id) + 1;
+const date = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' });
+---
+
+<Base lang={lang} title={data.title} description={data.definition} path={`concepts/${concept.slug}/`}>
+  <article>
+    {!concept.data.reviewed && <p class="draft">{t.draft}</p>}
+    <p class="category">{t.categories[concept.data.category]}</p>
+    <h1>{data.title}</h1>
+    <p class="definition">{data.definition}</p>
+
+    {concept.diagram && (
+      <figure role="img" aria-label={data.diagram!.alt}>
+        <Fragment set:html={fillDiagram(concept.diagram, data.diagram!.labels)} />
+      </figure>
+    )}
+
+    <Content />
+
+    <h2>{t.examples}</h2>
+    <ul>{data.examples.map((example) => <li>{example}</li>)}</ul>
+
+    <h2>{t.confused}</h2>
+    <dl>
+      {data.confusedWith.map((item) => (
+        <>
+          <dt><strong>{item.name}</strong></dt>
+          <dd>{item.difference}</dd>
+        </>
+      ))}
+    </dl>
+
+    {concept.data.selfCheck === 'attachment' && <SelfCheck lang={lang} />}
+
+    {related.length > 0 && (
+      <>
+        <h2>{t.related}</h2>
+        <ul>
+          {related.map((item) => (
+            <li>
+              {t.relations[item.relation]}: <a href={`/${lang}/concepts/${item.slug}/`}>{item.title}</a>. {item.reason}
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>{t.research}</h2>
+    {(['holds', 'unclear'] as const).map((status) => (
+      <>
+        <h3>{t[status]}</h3>
+        <ul>
+          {concept.data.claims.filter((claim) => claim.status === status).map((claim) => (
+            <li>
+              {data.claims[claim.id]}
+              {claim.sources.map((id) => <> <a href={`#source-${id}`}>[{number(id)}]</a></>)}
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+
+    <h3>{t.sources}</h3>
+    {data.sourceNote && <p>{data.sourceNote}</p>}
+    <ol>
+      {sources.map((s) => (
+        <li id={`source-${s.id}`}>
+          {s.authors} ({s.year}). <a href={s.url} rel="noreferrer">{s.title}</a>. {s.publication}.
+          <span class="meta">{t.read[s.access]}; {t.checked} {date.format(s.checked)}</span>
+        </li>
+      ))}
+    </ol>
+  </article>
+</Base>
