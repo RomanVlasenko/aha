@@ -2,7 +2,7 @@ import type { Lang } from './lib/schema';
 
 export const ui = {
   en: {
-    siteName: 'Psychology Atlas',
+    siteName: 'That Explains It',
     tagline: 'Plain-language maps of psychology ideas. For learning, not diagnosis.',
     catalogue: 'All concepts',
     search: 'Search concepts',
@@ -33,7 +33,7 @@ export const ui = {
     categories: { relationships: 'Relationships', self: 'Models of the self', thinking: 'Thinking habits' },
   },
   uk: {
-    siteName: 'Атлас психології',
+    siteName: 'Ось воно що',
     tagline: 'Психологічні ідеї простою мовою. Для навчання, а не для діагностики.',
     catalogue: 'Усі поняття',
     search: 'Пошук понять',

@@ -1,8 +1,29 @@
-# Psychology Atlas
+# That Explains It · Ось воно що
 
-A static, bilingual (English and Ukrainian) catalogue of psychology concepts.
+**[aha.romanvlasenko.com](https://aha.romanvlasenko.com)**
+
+An atlas of psychology ideas in English and Ukrainian: the words you keep
+hearing, explained in plain language, drawn and checked against research.
+
+*Атлас психологічних понять англійською та українською: слова, які ви постійно
+чуєте, пояснені простою мовою, зі схемами та перевіркою за дослідженнями.*
+
+This is for learning and self-reflection. It does not diagnose and is not a
+substitute for professional help.
+
+## What's on a page
+
+- A one-sentence definition, often with a simple diagram
+- A plain-language explanation and everyday examples
+- What it is often confused with, and how it links to other ideas
+- **What the research says:** what holds up, what is less clear, and the sources
+
+The first pages cover attachment styles, the drama triangle, ego states,
+defense mechanisms and cognitive distortions.
 
 ## Run
+
+Needs Node.js 22.12 or newer.
 
     npm install
     npm run dev             # local server, shows drafts
@@ -15,7 +36,13 @@ A static, bilingual (English and Ukrainian) catalogue of psychology concepts.
 Astro collects anonymous usage data from the command line (not from the site).
 Turn it off with `npx astro telemetry disable`.
 
-## Add a concept
+## Contribute
+
+Corrections, better Ukrainian wording and new concepts are all welcome.
+For a new concept, open an issue first with a proposed definition and diagram
+in both languages, so we can agree on them before you write the page.
+
+### Add a concept
 
 Create `src/content/concepts/<slug>/` with:
 
@@ -31,11 +58,32 @@ Copy `drama-triangle/` as a starting point. No code changes are needed.
 The build fails on missing fields, a missing language, unknown sources,
 links to missing concepts, or unfilled diagram labels.
 
+### Content rules
+
+- Open and read every source before citing it. Prefer reviews and meta-analyses,
+  and say whether you read the full text or only the abstract.
+- Judge individual claims, not whole concepts. If you find no good source, say so.
+- Write your own text and diagrams. Don't copy them from other sites or books.
+- Write natural Ukrainian rather than a word-for-word translation, and check
+  terms against Ukrainian sources.
+- Leave new pages as `reviewed: false`.
+
 ## Publish a page
 
-Set `reviewed: true` once both languages are approved.
+The maintainer sets `reviewed: true` once both languages are approved.
 
 ## Deploy
 
-Run `SITE_URL=https://<subdomain> npm run build` and upload `dist/` to any
+The site lives at https://aha.romanvlasenko.com. Run `npm run build` and upload `dist/` to any
 static host, served from the root of the domain.
+
+## License
+
+- **Code:** [MIT](LICENSE)
+- **Content** (text and diagrams in `src/content/`, questions in `src/selfcheck/`):
+  [CC BY-SA 4.0](LICENSE-CONTENT). You may reuse
+  and adapt it, including commercially, if you credit "That Explains It", link
+  to the site, note your changes and share adaptations under the same license.
+
+By contributing, you agree to release your contribution under these licenses.
+Cited works belong to their authors.

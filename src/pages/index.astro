@@ -1,9 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { ui } from '../i18n';
+
+const { siteName } = ui.en;
 ---
 
-<Base lang="en" title="Psychology Atlas" description="Psychology Atlas">
-  <h1>Psychology Atlas</h1>
+<Base lang="en" title={siteName} description={siteName}>
+  <h1>{siteName}</h1>
   <ul>
     <li><a href="/en/" hreflang="en">English</a></li>
     <li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
