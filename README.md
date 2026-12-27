@@ -38,7 +38,7 @@ Turn it off with `npx astro telemetry disable`.
 
 ## Contribute
 
-Corrections, better Ukrainian wording and new concepts are all welcome.
+Corrections, better wording in either language and new concepts are all welcome.
 For a new concept, open an issue first with a proposed definition and diagram
 in both languages, so we can agree on them before you write the page.
 
@@ -64,8 +64,8 @@ links to missing concepts, or unfilled diagram labels.
   and say whether you read the full text or only the abstract.
 - Judge individual claims, not whole concepts. If you find no good source, say so.
 - Write your own text and diagrams. Don't copy them from other sites or books.
-- Write natural Ukrainian rather than a word-for-word translation, and check
-  terms against Ukrainian sources.
+- Write plain, natural English and Ukrainian. Neither should read like a
+  word-for-word translation. Check terms against sources in that language.
 - Leave new pages as `reviewed: false`.
 
 ## Publish a page
