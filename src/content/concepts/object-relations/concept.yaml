@@ -1,0 +1,38 @@
+category: relationships
+reviewed: true
+links:
+  - to: attachment-styles
+    type: sameRoots
+    reason:
+      en: John Bowlby, who founded attachment theory, trained as a psychoanalyst among object relations thinkers and then went his own way.
+      uk: Джон Боулбі, засновник теорії прив'язаності, навчався на психоаналітика серед теоретиків об'єктних стосунків, а потім пішов власним шляхом.
+  - to: transference
+    type: sameRoots
+    reason:
+      en: Both come from psychoanalysis and describe how early relationships show up in later ones.
+      uk: Обидва поняття походять із психоаналізу й описують, як ранні стосунки проявляються в пізніших.
+  - to: schemas
+    type: contrastsWith
+    reason:
+      en: Both start in childhood. A schema is a general belief; object relations are pictures of a self and another person together.
+      uk: Обидва поняття беруть початок у дитинстві. Схема — це загальне переконання, а об'єктні стосунки — це образи себе й іншої людини разом.
+sources:
+  - id: westen-1998
+    authors: Westen, D.
+    year: 1998
+    title: 'The scientific legacy of Sigmund Freud: Toward a psychodynamically informed psychological science'
+    publication: Psychological Bulletin, 124(3), 333–371
+    url: https://doi.org/10.1037/0033-2909.124.3.333
+    access: abstract
+    checked: 2026-12-28
+  - id: andersen-2012
+    authors: Andersen, S. M., & Przybylinski, E.
+    year: 2012
+    title: 'Experiments on transference in interpersonal relations: Implications for treatment'
+    publication: Psychotherapy, 49(3), 370–383
+    url: https://doi.org/10.1037/a0029116
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: pictures, status: holds, sources: [westen-1998, andersen-2012] }
+  - { id: infants, status: unclear, sources: [] }
