@@ -1,0 +1,38 @@
+category: self
+reviewed: true
+links:
+  - to: schemas
+    type: sameRoots
+    reason:
+      en: Both come from schema therapy. A coping style is how a person deals with a schema.
+      uk: Обидва поняття зі схема-терапії. Копінг-стиль — це те, як людина поводиться зі схемою.
+  - to: schema-modes
+    type: sameRoots
+    reason:
+      en: Both come from schema therapy. A style is a habit of reacting; a coping mode is the state you are in while doing it.
+      uk: Обидва поняття зі схема-терапії. Стиль — це звичка реагувати, а копінг-режим — стан, у якому людина перебуває, коли так реагує.
+  - to: defense-mechanisms
+    type: contrastsWith
+    reason:
+      en: Both are ways of keeping pain at a distance. Coping styles are described as reactions to a schema; defense mechanisms come from psychoanalysis.
+      uk: Обидва поняття про те, як людина захищається від болісного. Копінг-стилі описують як реакції на схему, а захисні механізми походять із психоаналізу.
+sources:
+  - id: gazzellini-2024
+    authors: Gazzellini, S., Pellegrini, V., Napoli, E., et al.
+    year: 2024
+    title: Validation of the schema coping inventory for dysfunctional coping strategies
+    publication: Frontiers in Psychology, 15, 1441794
+    url: https://doi.org/10.3389/fpsyg.2024.1441794
+    access: abstract
+    checked: 2026-12-28
+  - id: vanwijk-2018
+    authors: van Wijk-Herbrink, M. F., Roelofs, J., Broers, N. J., Rijkeboer, M. M., Arntz, A., & Bernstein, D. P.
+    year: 2018
+    title: Validation of Schema Coping Inventory and Schema Mode Inventory in adolescents
+    publication: Journal of Personality Disorders, 32(2), 220–241
+    url: https://doi.org/10.1521/pedi_2017_31_295
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: three, status: holds, sources: [gazzellini-2024, vanwijk-2018] }
+  - { id: maintain, status: unclear, sources: [] }
