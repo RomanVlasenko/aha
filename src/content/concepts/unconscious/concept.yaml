@@ -1,0 +1,37 @@
+category: self
+reviewed: true
+links:
+  - to: defense-mechanisms
+    type: sameRoots
+    reason:
+      en: Both come from psychoanalysis. Defense mechanisms are described as working without the person noticing.
+      uk: Обидва поняття походять із психоаналізу. Захисні механізми описують як такі, що діють непомітно для самої людини.
+sources:
+  - id: kihlstrom-1987
+    authors: Kihlstrom, J. F.
+    year: 1987
+    title: The cognitive unconscious
+    publication: Science, 237(4821), 1445–1452
+    url: https://doi.org/10.1126/science.3629249
+    access: abstract
+    checked: 2026-12-28
+  - id: newell-shanks-2014
+    authors: Newell, B. R., & Shanks, D. R.
+    year: 2014
+    title: 'Unconscious influences on decision making: A critical review'
+    publication: Behavioral and Brain Sciences, 37(1), 1–19
+    url: https://doi.org/10.1017/S0140525X12003214
+    access: abstract
+    checked: 2026-12-28
+  - id: otgaar-2019
+    authors: Otgaar, H., Howe, M. L., Patihis, L., Merckelbach, H., Lynn, S. J., Lilienfeld, S. O., & Loftus, E. F.
+    year: 2019
+    title: 'The return of the repressed: The persistent and problematic claims of long-forgotten trauma'
+    publication: Perspectives on Psychological Science, 14(6), 1072–1095
+    url: https://doi.org/10.1177/1745691619862306
+    access: full-text
+    checked: 2026-12-28
+claims:
+  - { id: automatic, status: holds, sources: [kihlstrom-1987] }
+  - { id: decisions, status: unclear, sources: [newell-shanks-2014] }
+  - { id: repression, status: unclear, sources: [otgaar-2019] }

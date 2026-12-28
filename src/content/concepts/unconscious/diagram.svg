@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 266" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <text class="who" x="180" y="20">{{notice}}</text>
+  <rect class="line" x="17" y="32" width="326" height="54" rx="14" />
+  <text class="quote" x="180" y="65">{{seen}}</text>
+
+  <path class="line" stroke-dasharray="7 6" d="M6 126H354" />
+  <text class="quote" x="180" y="152">{{line}}</text>
+
+  <text class="who" x="180" y="192">{{behind}}</text>
+  <rect class="reply" x="17" y="204" width="326" height="54" rx="14" />
+  <text class="quote" x="180" y="237">{{hidden}}</text>
+
+  <path class="line" marker-end="url(#arrow)" d="M36 200V92" />
+</svg>
