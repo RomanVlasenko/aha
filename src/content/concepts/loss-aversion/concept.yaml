@@ -1,0 +1,37 @@
+category: thinking
+reviewed: true
+links:
+  - to: anchoring
+    type: sameRoots
+    reason:
+      en: In both, where you start from changes how you judge, whether it is a number you heard or what you already have.
+      uk: В обох випадках оцінка залежить від того, від чого ви відштовхуєтеся, — чи то від почутого числа, чи від того, що вже маєте.
+sources:
+  - id: tversky-1991
+    authors: Tversky, A., & Kahneman, D.
+    year: 1991
+    title: 'Loss aversion in riskless choice: A reference-dependent model'
+    publication: The Quarterly Journal of Economics, 106(4), 1039–1061
+    url: https://doi.org/10.2307/2937956
+    access: abstract
+    checked: 2026-12-28
+  - id: brown-2024
+    authors: Brown, A. L., Imai, T., Vieider, F. M., & Camerer, C. F.
+    year: 2024
+    title: Meta-analysis of empirical estimates of loss aversion
+    publication: Journal of Economic Literature, 62(2), 485–516
+    url: https://doi.org/10.1257/jel.20221698
+    access: abstract
+    checked: 2026-12-28
+  - id: gal-2018
+    authors: Gal, D., & Rucker, D. D.
+    year: 2018
+    title: 'The loss of loss aversion: Will it loom larger than its gain?'
+    publication: Journal of Consumer Psychology, 28(3), 497–516
+    url: https://doi.org/10.1002/jcpy.1047
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: reference, status: holds, sources: [tversky-1991] }
+  - { id: average, status: holds, sources: [brown-2024] }
+  - { id: general, status: unclear, sources: [gal-2018, brown-2024] }
