@@ -1,0 +1,29 @@
+category: thinking
+reviewed: true
+links:
+  - to: loss-aversion
+    type: sameRoots
+    reason:
+      en: The wording can make the same outcome look like something gained or something lost, and the two are not weighed alike.
+      uk: Слова можуть подати той самий результат як здобуток або як втрату, а їх ми зважуємо неоднаково.
+sources:
+  - id: mcneil-1982
+    authors: McNeil, B. J., Pauker, S. G., Sox, H. C., & Tversky, A.
+    year: 1982
+    title: On the elicitation of preferences for alternative therapies
+    publication: New England Journal of Medicine, 306(21), 1259–1262
+    url: https://doi.org/10.1056/NEJM198205273062103
+    access: abstract
+    checked: 2026-12-28
+  - id: kuhberger-1998
+    authors: Kühberger, A.
+    year: 1998
+    title: 'The influence of framing on risky decisions: A meta-analysis'
+    publication: Organizational Behavior and Human Decision Processes, 75(1), 23–55
+    url: https://doi.org/10.1006/obhd.1998.2781
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: surgery, status: holds, sources: [mcneil-1982] }
+  - { id: size, status: holds, sources: [kuhberger-1998] }
+  - { id: real, status: unclear, sources: [mcneil-1982, kuhberger-1998] }
