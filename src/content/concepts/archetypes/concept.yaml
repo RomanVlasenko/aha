@@ -1,0 +1,34 @@
+category: self
+reviewed: true
+links:
+  - to: shadow
+    type: sameRoots
+    reason:
+      en: Jung counted the shadow among the archetypes.
+      uk: Юнг зараховував тінь до архетипів.
+  - to: unconscious
+    type: sameRoots
+    reason:
+      en: Jung placed archetypes in what he called the collective unconscious, a layer he believed everyone is born with.
+      uk: Юнг відносив архетипи до колективного несвідомого — шару психіки, з яким, на його думку, народжується кожен.
+sources:
+  - id: gottschall-2003
+    authors: Gottschall, J., et al.
+    year: 2003
+    title: Patterns of characterization in folktales across geographic regions and levels of cultural complexity
+    publication: Human Nature, 14(4), 365–382
+    url: https://doi.org/10.1007/s12110-003-1011-3
+    access: abstract
+    checked: 2026-12-28
+  - id: roesler-2012
+    authors: Roesler, C.
+    year: 2012
+    title: Are archetypes transmitted more by culture than biology? Questions arising from conceptualizations of the archetype
+    publication: Journal of Analytical Psychology, 57(2), 223–246
+    url: https://doi.org/10.1111/j.1468-5922.2011.01963.x
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: recur, status: holds, sources: [gottschall-2003] }
+  - { id: inborn, status: unclear, sources: [roesler-2012] }
+  - { id: life, status: unclear, sources: [] }
