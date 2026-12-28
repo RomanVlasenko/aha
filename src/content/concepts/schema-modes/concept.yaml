@@ -1,0 +1,33 @@
+category: self
+reviewed: true
+links:
+  - to: schemas
+    type: sameRoots
+    reason:
+      en: Both come from schema therapy. A schema is the lasting belief; a mode is the state you are in when it has been stirred.
+      uk: Обидва поняття зі схема-терапії. Схема — це стійке переконання, а режим — стан, у якому людина опиняється, коли це переконання зачепили.
+  - to: ego-states
+    type: contrastsWith
+    reason:
+      en: Both sort how a person is at a given moment, with child and parent voices. Ego states come from transactional analysis, modes from schema therapy.
+      uk: Обидва поняття описують, якою людина є в певну мить, і мають «дитячі» та «батьківські» голоси. Его-стани походять із транзакційного аналізу, режими — зі схема-терапії.
+sources:
+  - id: bar-2023
+    authors: Bär, A., Bär, H. E., Rijkeboer, M. M., & Lobbestael, J.
+    year: 2023
+    title: 'Early maladaptive schemas and schema modes in clinical disorders: A systematic review'
+    publication: 'Psychology and Psychotherapy: Theory, Research and Practice, 96(3), 716–747'
+    url: https://doi.org/10.1111/papt.12465
+    access: abstract
+    checked: 2026-12-27
+  - id: xu-2026
+    authors: Xu, V., & Brockman, R.
+    year: 2026
+    title: 'The impact of schema therapy and its basic and mode treatment models for depressive disorders: A systematic review'
+    publication: BMC Psychology, 14, 1349
+    url: https://doi.org/10.1186/s40359-025-03103-2
+    access: abstract
+    checked: 2026-12-27
+claims:
+  - { id: disorders, status: unclear, sources: [bar-2023] }
+  - { id: therapy, status: unclear, sources: [xu-2026] }

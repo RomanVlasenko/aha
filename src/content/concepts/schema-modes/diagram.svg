@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 402" aria-hidden="true" focusable="false">
+  <text class="role" x="180" y="22">{{event}}</text>
+
+  <text class="who" x="180" y="58">{{child}}</text>
+  <rect class="line" x="17" y="68" width="326" height="52" rx="14" />
+  <text class="quote" x="180" y="100">{{childsays}}</text>
+
+  <text class="who" x="180" y="150">{{critic}}</text>
+  <rect class="line" x="17" y="160" width="326" height="52" rx="14" />
+  <text class="quote" x="180" y="192">{{criticsays}}</text>
+
+  <text class="who" x="180" y="242">{{coping}}</text>
+  <rect class="line" x="17" y="252" width="326" height="52" rx="14" />
+  <text class="quote" x="180" y="284">{{copingsays}}</text>
+
+  <text class="who" x="180" y="334">{{adult}}</text>
+  <rect class="reply" x="17" y="344" width="326" height="52" rx="14" />
+  <text class="quote" x="180" y="376">{{adultsays}}</text>
+</svg>
