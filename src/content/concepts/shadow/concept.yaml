@@ -1,0 +1,33 @@
+category: self
+reviewed: true
+links:
+  - to: unconscious
+    type: sameRoots
+    reason:
+      en: Jung worked with Freud before going his own way. The shadow is his idea of what a person keeps out of their own awareness.
+      uk: Юнг співпрацював із Фройдом, а потім пішов власним шляхом. Тінь — це його уявлення про те, чого людина не допускає у свою свідомість.
+  - to: defense-mechanisms
+    type: sameRoots
+    reason:
+      en: Both ideas grew out of psychoanalysis. Projection, one of the defense mechanisms, is a common way the shadow is said to show itself.
+      uk: Обидві ідеї виросли з психоаналізу. Вважається, що тінь часто проявляється через проєкцію, один із захисних механізмів.
+sources:
+  - id: newman-1997
+    authors: Newman, L. S., Duff, K. J., & Baumeister, R. F.
+    year: 1997
+    title: 'A new look at defensive projection: Thought suppression, accessibility, and biased person perception'
+    publication: Journal of Personality and Social Psychology, 72(5), 980–1001
+    url: https://doi.org/10.1037/0022-3514.72.5.980
+    access: abstract
+    checked: 2026-12-28
+  - id: baumeister-1998
+    authors: Baumeister, R. F., Dale, K., & Sommer, K. L.
+    year: 1998
+    title: 'Freudian defense mechanisms and empirical findings in modern social psychology: Reaction formation, projection, displacement, undoing, isolation, sublimation, and denial'
+    publication: Journal of Personality, 66(6), 1081–1124
+    url: https://doi.org/10.1111/1467-6494.00043
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: projection, status: holds, sources: [newman-1997, baumeister-1998] }
+  - { id: jung, status: unclear, sources: [] }
