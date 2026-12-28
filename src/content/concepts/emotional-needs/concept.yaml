@@ -1,0 +1,38 @@
+category: self
+reviewed: true
+links:
+  - to: schemas
+    type: sameRoots
+    reason:
+      en: Both come from schema therapy. Schemas are said to form when these needs are often missed.
+      uk: Обидва поняття зі схема-терапії. Вважається, що схеми складаються, коли ці потреби часто лишаються без відповіді.
+  - to: coping-styles
+    type: sameRoots
+    reason:
+      en: Both come from schema therapy. Coping styles are how a person later deals with what was missing.
+      uk: Обидва поняття зі схема-терапії. Копінг-стилі — це те, як людина згодом дає раду тому, чого бракувало.
+  - to: attachment-styles
+    type: sameRoots
+    reason:
+      en: The need for safety and love draws on the same research tradition as attachment.
+      uk: Потреба в безпеці й любові спирається на ту саму традицію, що й теорія прив'язаності.
+sources:
+  - id: pilkington-2021
+    authors: Pilkington, P. D., Bishop, A., & Younan, R.
+    year: 2021
+    title: 'Adverse childhood experiences and early maladaptive schemas in adulthood: A systematic review and meta-analysis'
+    publication: Clinical Psychology & Psychotherapy, 28(3), 569–584
+    url: https://doi.org/10.1002/cpp.2533
+    access: abstract
+    checked: 2026-12-28
+  - id: louis-2024
+    authors: Louis, J. P., Lockwood, G., & Louis, K. M.
+    year: 2024
+    title: 'A model of core emotional needs and toxic experiences: Their links with schema domains, well-being, and ill-being'
+    publication: Behavioral Sciences, 14(6), 443
+    url: https://doi.org/10.3390/bs14060443
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: linked, status: holds, sources: [pilkington-2021] }
+  - { id: five, status: unclear, sources: [louis-2024] }
