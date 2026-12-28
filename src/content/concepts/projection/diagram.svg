@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 222" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <text class="who" x="180" y="18">{{real}}</text>
+  <rect class="reply" x="17" y="28" width="326" height="54" rx="14" />
+  <text class="quote" x="180" y="61">{{mine}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M180 86V130" />
+
+  <text class="who" x="180" y="154">{{seen}}</text>
+  <rect class="line" x="17" y="164" width="326" height="54" rx="14" />
+  <text class="quote" x="180" y="197">{{theirs}}</text>
+</svg>

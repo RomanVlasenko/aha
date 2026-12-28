@@ -1,0 +1,38 @@
+category: self
+reviewed: true
+links:
+  - to: defense-mechanisms
+    type: partOf
+    reason:
+      en: Projection is one of the defense mechanisms.
+      uk: Проєкція — один із захисних механізмів.
+  - to: shadow
+    type: sameRoots
+    reason:
+      en: Projection is a common way the shadow, Jung's name for what a person won't count as theirs, is said to show itself.
+      uk: Вважається, що тінь (так Юнг називав те, чого людина не визнає своїм) часто проявляється саме через проєкцію.
+  - to: transference
+    type: contrastsWith
+    reason:
+      en: In projection you see your own feeling in someone. In transference you see in them a person from your past.
+      uk: За проєкції людина бачить в іншому власне почуття, а під час перенесення — когось зі свого минулого.
+sources:
+  - id: newman-1997
+    authors: Newman, L. S., Duff, K. J., & Baumeister, R. F.
+    year: 1997
+    title: 'A new look at defensive projection: Thought suppression, accessibility, and biased person perception'
+    publication: Journal of Personality and Social Psychology, 72(5), 980–1001
+    url: https://doi.org/10.1037/0022-3514.72.5.980
+    access: abstract
+    checked: 2026-12-28
+  - id: baumeister-1998
+    authors: Baumeister, R. F., Dale, K., & Sommer, K. L.
+    year: 1998
+    title: 'Freudian defense mechanisms and empirical findings in modern social psychology: Reaction formation, projection, displacement, undoing, isolation, sublimation, and denial'
+    publication: Journal of Personality, 66(6), 1081–1124
+    url: https://doi.org/10.1111/1467-6494.00043
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: seeing, status: holds, sources: [newman-1997, baumeister-1998] }
+  - { id: protects, status: unclear, sources: [baumeister-1998] }
