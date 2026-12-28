@@ -32,7 +32,7 @@ export const ui = {
     read: { 'full-text': 'read in full', abstract: 'abstract only' },
     checked: 'checked',
     draft: 'Draft: this page has not been reviewed yet.',
-    categories: { relationships: 'Relationships', self: 'Models of the self', thinking: 'Thinking habits' },
+    categories: { relationships: 'Relationships', self: 'Models of the self', thinking: 'Thinking habits', motivation: 'Motivation and self-control' },
   },
   uk: {
     siteName: 'Ось воно що',
@@ -65,7 +65,7 @@ export const ui = {
     read: { 'full-text': 'прочитано повністю', abstract: 'лише анотація' },
     checked: 'перевірено',
     draft: 'Чернетка: цю сторінку ще не перевірено.',
-    categories: { relationships: 'Стосунки', self: 'Моделі особистості', thinking: 'Звички мислення' },
+    categories: { relationships: 'Стосунки', self: 'Моделі особистості', thinking: 'Звички мислення', motivation: 'Мотивація та самоконтроль' },
   },
 } satisfies Record<Lang, unknown>;
 

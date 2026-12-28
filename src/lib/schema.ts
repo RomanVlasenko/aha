@@ -3,7 +3,7 @@ import { z } from 'astro/zod';
 export const LANGS = ['en', 'uk'] as const;
 export type Lang = (typeof LANGS)[number];
 
-export const CATEGORIES = ['relationships', 'self', 'thinking'] as const;
+export const CATEGORIES = ['relationships', 'self', 'thinking', 'motivation'] as const;
 export const LINK_TYPES = ['kindOf', 'partOf', 'sameRoots', 'contrastsWith'] as const;
 
 const text = z.string().trim().min(1);

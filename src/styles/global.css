@@ -11,6 +11,7 @@
   --relationships: light-dark(#ad2a57, #ff9dbb);
   --self: light-dark(#4b2fd1, #b7a8ff);
   --thinking: light-dark(#08716c, #6fd6cf);
+  --motivation: light-dark(#8a5200, #e8b466);
 }
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
@@ -42,6 +43,7 @@ a { color: var(--link); text-underline-offset: 0.15em; overflow-wrap: anywhere; 
 .category { color: var(--self); font-size: 0.95rem; font-weight: 600; margin: 0; }
 .category[data-category='relationships'] { color: var(--relationships); }
 .category[data-category='thinking'] { color: var(--thinking); }
+.category[data-category='motivation'] { color: var(--motivation); }
 .definition { font: 1.35rem/1.45 'Source Serif 4 Variable', Georgia, serif; border-left: 0.35rem solid var(--mark); padding-left: 1rem; }
 .draft { border: 1px dashed var(--accent); border-radius: 6px; padding: 0.5rem 0.75rem; font-size: 0.95rem; }
 .muted, .meta { color: var(--muted); font-size: 0.95rem; }
@@ -50,6 +52,7 @@ li { margin-bottom: 0.6rem; }
 .cards li { --category: var(--self); background: var(--panel); border: 1px solid var(--rule); border-top: 0.3rem solid var(--category); border-radius: 14px; padding: 0.25rem 1.1rem; margin: 0; }
 .cards li[data-category='relationships'] { --category: var(--relationships); }
 .cards li[data-category='thinking'] { --category: var(--thinking); }
+.cards li[data-category='motivation'] { --category: var(--motivation); }
 .cards h2 a { color: var(--ink); text-decoration: none; }
 .cards h2 a:hover { text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 0.2em; }
 .cards .category { color: var(--category); font-weight: 600; }
