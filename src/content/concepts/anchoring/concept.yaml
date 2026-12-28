@@ -1,0 +1,37 @@
+category: thinking
+reviewed: true
+links:
+  - to: fast-and-slow-thinking
+    type: sameRoots
+    reason:
+      en: Kahneman describes anchoring in Thinking, Fast and Slow as an example of how judgments can go wrong without our noticing.
+      uk: Канеман описує ефект якоря в книжці «Мислення швидке й повільне» як приклад того, як ми помиляємося й не помічаємо цього.
+sources:
+  - id: bystranowski-2021
+    authors: Bystranowski, P., Janik, B., Próchnicki, M., & Skórska, P.
+    year: 2021
+    title: 'Anchoring effect in legal decision-making: A meta-analysis'
+    publication: Law and Human Behavior, 45(1), 1–23
+    url: https://doi.org/10.1037/lhb0000438
+    access: abstract
+    checked: 2026-12-28
+  - id: englich-2006
+    authors: Englich, B., Mussweiler, T., & Strack, F.
+    year: 2006
+    title: "Playing dice with criminal sentences: The influence of irrelevant anchors on experts' judicial decision making"
+    publication: Personality and Social Psychology Bulletin, 32(2), 188–200
+    url: https://doi.org/10.1177/0146167205282152
+    access: abstract
+    checked: 2026-12-28
+  - id: mussweiler-2000
+    authors: Mussweiler, T., Strack, F., & Pfeiffer, T.
+    year: 2000
+    title: 'Overcoming the inevitable anchoring effect: Considering the opposite compensates for selective accessibility'
+    publication: Personality and Social Psychology Bulletin, 26(9), 1142–1150
+    url: https://doi.org/10.1177/01461672002611010
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: courts, status: holds, sources: [bystranowski-2021, englich-2006] }
+  - { id: opposite, status: holds, sources: [mussweiler-2000] }
+  - { id: expertise, status: unclear, sources: [englich-2006, bystranowski-2021] }

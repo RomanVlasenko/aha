@@ -1,0 +1,28 @@
+<svg viewBox="0 0 360 340" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <rect class="line" x="17" y="8" width="326" height="78" rx="14" />
+  <text class="quote" x="180" y="42">{{case1}}</text>
+  <text class="quote" x="180" y="68">{{case2}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M120 90L96 126" />
+  <path class="line" marker-end="url(#arrow)" d="M240 90L264 126" />
+
+  <text class="who" x="91" y="148">{{asks}}</text>
+  <rect class="reply" x="6" y="158" width="170" height="54" rx="14" />
+  <text class="quote" x="91" y="191">{{high}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M91 216V250" />
+  <text class="who" x="91" y="272">{{gives}}</text>
+  <rect class="line" x="6" y="282" width="170" height="54" rx="14" />
+  <text class="quote" x="91" y="315">{{longer}}</text>
+
+  <text class="who" x="269" y="148">{{asks}}</text>
+  <rect class="reply" x="184" y="158" width="170" height="54" rx="14" />
+  <text class="quote" x="269" y="191">{{low}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M269 216V250" />
+  <text class="who" x="269" y="272">{{gives}}</text>
+  <rect class="line" x="184" y="282" width="170" height="54" rx="14" />
+  <text class="quote" x="269" y="315">{{shorter}}</text>
+</svg>
