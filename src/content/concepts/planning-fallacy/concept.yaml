@@ -1,0 +1,30 @@
+category: thinking
+reviewed: true
+links:
+  - to: fast-and-slow-thinking
+    type: sameRoots
+    reason:
+      en: Picturing how smoothly it will go is quick and easy. Checking how it went before takes effort.
+      uk: Уявити, як гладко все піде, легко й швидко. Пригадати, як було раніше, потребує зусиль.
+sources:
+  - id: buehler-1994
+    authors: Buehler, R., Griffin, D., & Ross, M.
+    year: 1994
+    title: 'Exploring the "planning fallacy": Why people underestimate their task completion times'
+    publication: Journal of Personality and Social Psychology, 67(3), 366–381
+    url: https://doi.org/10.1037/0022-3514.67.3.366
+    access: abstract
+    checked: 2026-12-28
+  - id: forsyth-2008
+    authors: Forsyth, D. K., & Burt, C. D. B.
+    year: 2008
+    title: 'Allocating time to future tasks: The effect of task segmentation on planning fallacy bias'
+    publication: Memory & Cognition, 36(4), 791–798
+    url: https://doi.org/10.3758/mc.36.4.791
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: optimism, status: holds, sources: [buehler-1994] }
+  - { id: past, status: holds, sources: [buehler-1994] }
+  - { id: steps, status: holds, sources: [forsyth-2008] }
+  - { id: accuracy, status: unclear, sources: [forsyth-2008] }
