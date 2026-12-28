@@ -1,0 +1,25 @@
+category: relationships
+reviewed: true
+links:
+  - to: unconscious
+    type: sameRoots
+    reason:
+      en: Both are Freud's ideas. He held that these childhood wishes are later pushed out of awareness.
+      uk: Обидва поняття — ідеї Фройда. Він вважав, що ці дитячі бажання згодом витісняються зі свідомості.
+  - to: transference
+    type: sameRoots
+    reason:
+      en: Freud described both how early feelings about parents arise and how they can return with other people.
+      uk: Фройд описав і те, як виникають ранні почуття до батьків, і те, як вони можуть повертатися у стосунках з іншими людьми.
+sources:
+  - id: daly-1990
+    authors: Daly, M., & Wilson, M.
+    year: 1990
+    title: Is parent-offspring conflict sex-linked? Freudian and Darwinian models
+    publication: Journal of Personality, 58(1), 163–189
+    url: https://doi.org/10.1111/j.1467-6494.1990.tb00912.x
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: rivalry, status: unclear, sources: [daly-1990] }
+  - { id: shaping, status: unclear, sources: [] }
