@@ -1,0 +1,38 @@
+category: motivation
+reviewed: true
+links:
+  - to: self-efficacy
+    type: contrastsWith
+    reason:
+      en: Self-efficacy asks "can I do it?". Locus of control asks "who or what decides how it turns out?".
+      uk: Самоефективність відповідає на питання «чи зможу я це зробити?», а локус контролю — «від кого чи чого залежить результат?».
+sources:
+  - id: ng-2006
+    authors: Ng, T. W. H., Sorensen, K. L., & Eby, L. T.
+    year: 2006
+    title: 'Locus of control at work: A meta-analysis'
+    publication: Journal of Organizational Behavior, 27(8), 1057–1087
+    url: https://doi.org/10.1002/job.416
+    access: abstract
+    checked: 2026-12-28
+  - id: cheng-2013
+    authors: Cheng, C., Cheung, S. F., Chio, J. H., & Chan, M. S.
+    year: 2013
+    title: 'Cultural meaning of perceived control: A meta-analysis of locus of control and psychological symptoms across 18 cultural regions'
+    publication: Psychological Bulletin, 139(1), 152–188
+    url: https://doi.org/10.1037/a0028596
+    access: abstract
+    checked: 2026-12-28
+  - id: wang-2010
+    authors: Wang, Q., Bowling, N. A., & Eschleman, K. J.
+    year: 2010
+    title: A meta-analytic examination of work and general locus of control
+    publication: Journal of Applied Psychology, 95(4), 761–768
+    url: https://doi.org/10.1037/a0017707
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: work, status: holds, sources: [ng-2006] }
+  - { id: mood, status: holds, sources: [cheng-2013] }
+  - { id: area, status: holds, sources: [wang-2010] }
+  - { id: cause, status: unclear, sources: [ng-2006, cheng-2013] }
