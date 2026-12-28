@@ -1,0 +1,25 @@
+<svg viewBox="0 0 360 436" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <text class="who" x="180" y="20">{{head}}</text>
+  <rect class="line" x="50" y="30" width="260" height="40" rx="12" />
+  <text class="quote" x="180" y="56">{{first}}</text>
+  <rect class="line" x="50" y="86" width="260" height="40" rx="12" />
+  <text class="quote" x="180" y="112">{{fifth}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M180 72V83" />
+  <rect class="line" x="50" y="142" width="260" height="40" rx="12" />
+  <text class="quote" x="180" y="168">{{tenth}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M180 128V139" />
+  <path class="line" marker-end="url(#arrow)" d="M180 194V215" />
+  <rect class="reply" x="24" y="218" width="312" height="52" rx="14" />
+  <text class="quote" x="180" y="250">{{thought}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M180 274V295" />
+  <rect class="line" x="24" y="298" width="312" height="52" rx="14" />
+  <text class="quote" x="180" y="330">{{chance}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M180 354V375" />
+  <rect class="line" x="24" y="378" width="312" height="52" rx="14" />
+  <text class="quote" x="180" y="410">{{silent}}</text>
+</svg>

@@ -1,0 +1,29 @@
+category: motivation
+reviewed: true
+links:
+  - to: procrastination
+    type: contrastsWith
+    reason:
+      en: A person who procrastinates still means to do it. A person who feels helpless sees no point in trying.
+      uk: Той, хто прокрастинує, все ще збирається зробити справу. Той, хто почувається безпорадним, не бачить сенсу пробувати.
+sources:
+  - id: maier-2016
+    authors: Maier, S. F., & Seligman, M. E. P.
+    year: 2016
+    title: 'Learned helplessness at fifty: Insights from neuroscience'
+    publication: Psychological Review, 123(4), 349–367
+    url: https://doi.org/10.1037/rev0000033
+    access: abstract
+    checked: 2026-12-28
+  - id: abramson-1978
+    authors: Abramson, L. Y., Seligman, M. E., & Teasdale, J. D.
+    year: 1978
+    title: 'Learned helplessness in humans: Critique and reformulation'
+    publication: Journal of Abnormal Psychology, 87(1), 49–74
+    url: https://doi.org/10.1037/0021-843X.87.1.49
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: passivity, status: holds, sources: [maier-2016] }
+  - { id: control, status: holds, sources: [maier-2016] }
+  - { id: explain, status: unclear, sources: [abramson-1978] }
