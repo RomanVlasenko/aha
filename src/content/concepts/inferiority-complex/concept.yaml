@@ -1,0 +1,29 @@
+category: self
+reviewed: true
+links:
+  - to: defense-mechanisms
+    type: sameRoots
+    reason:
+      en: Alfred Adler began in Freud's circle before going his own way. Making up for a weakness, which Adler called compensation, is often listed among defense mechanisms too.
+      uk: Альфред Адлер починав у колі Фройда, а потім пішов власним шляхом. Надолуження слабкості, яке Адлер називав компенсацією, часто згадують і серед захисних механізмів.
+sources:
+  - id: gerber-2018
+    authors: Gerber, J. P., Wheeler, L., & Suls, J.
+    year: 2018
+    title: A social comparison theory meta-analysis 60+ years on
+    publication: Psychological Bulletin, 144(2), 177–197
+    url: https://doi.org/10.1037/bul0000127
+    access: abstract
+    checked: 2026-12-28
+  - id: sowislo-2013
+    authors: Sowislo, J. F., & Orth, U.
+    year: 2013
+    title: Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies
+    publication: Psychological Bulletin, 139(1), 213–240
+    url: https://doi.org/10.1037/a0028931
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: comparison, status: holds, sources: [gerber-2018] }
+  - { id: selfesteem, status: holds, sources: [sowislo-2013] }
+  - { id: adler, status: unclear, sources: [] }
