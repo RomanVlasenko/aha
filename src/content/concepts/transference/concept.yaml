@@ -1,0 +1,38 @@
+category: relationships
+reviewed: true
+links:
+  - to: unconscious
+    type: sameRoots
+    reason:
+      en: Both come from psychoanalysis. Transference is described as happening without the person noticing.
+      uk: Обидва поняття походять із психоаналізу. Перенесення описують як таке, що відбувається непомітно для самої людини.
+  - to: defense-mechanisms
+    type: sameRoots
+    reason:
+      en: Both ideas go back to Freud. Displacement also moves a feeling, but to protect the person from facing where it belongs.
+      uk: Обидві ідеї йдуть від Фройда. Заміщення теж переносить почуття, але щоб людині не довелося визнати, кому воно насправді адресоване.
+  - to: schemas
+    type: contrastsWith
+    reason:
+      en: Both carry the past into the present. A schema is a general belief; transference is about reacting to one person as if they were another.
+      uk: Обидва поняття про те, як минуле проявляється в теперішньому. Схема — це загальне переконання, а перенесення — реакція на одну людину так, ніби це інша.
+sources:
+  - id: andersen-2012
+    authors: Andersen, S. M., & Przybylinski, E.
+    year: 2012
+    title: 'Experiments on transference in interpersonal relations: Implications for treatment'
+    publication: Psychotherapy, 49(3), 370–383
+    url: https://doi.org/10.1037/a0029116
+    access: abstract
+    checked: 2026-12-28
+  - id: yilmaz-2024
+    authors: Yilmaz, M., Türkarslan, K. K., Zanini, L., Hasdemir, D., Spitoni, G. F., & Lingiardi, V.
+    year: 2024
+    title: 'Transference interpretation and psychotherapy outcome: A systematic review of a no-consensus relationship'
+    publication: 'Research in Psychotherapy: Psychopathology, Process and Outcome, 27(1)'
+    url: https://doi.org/10.4081/ripppo.2024.744
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: everyday, status: holds, sources: [andersen-2012] }
+  - { id: therapy, status: unclear, sources: [yilmaz-2024] }
