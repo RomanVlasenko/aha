@@ -1,0 +1,43 @@
+category: thinking
+reviewed: true
+links:
+  - to: anchoring
+    type: sameRoots
+    reason:
+      en: Tversky and Kahneman described both among the shortcuts people use to judge under uncertainty.
+      uk: Тверскі й Канеман описали обидва явища серед спрощених правил, за якими люди оцінюють те, чого напевно не знають.
+  - to: fast-and-slow-thinking
+    type: sameRoots
+    reason:
+      en: Judging by what comes to mind first is a typical case of fast thinking.
+      uk: Судити з того, що першим спало на думку, — типовий приклад швидкого мислення.
+sources:
+  - id: weingarten-2018
+    authors: Weingarten, E., & Hutchinson, J. W.
+    year: 2018
+    title: 'Does ease mediate the ease-of-retrieval effect? A meta-analysis'
+    publication: Psychological Bulletin, 144(3), 227–283
+    url: https://doi.org/10.1037/bul0000122
+    access: abstract
+    checked: 2026-12-28
+  - id: lichtenstein-1978
+    authors: Lichtenstein, S., Slovic, P., Fischhoff, B., Layman, M., & Combs, B.
+    year: 1978
+    title: Judged frequency of lethal events
+    publication: 'Journal of Experimental Psychology: Human Learning and Memory, 4(6), 551–578'
+    url: https://doi.org/10.1037/0278-7393.4.6.551
+    access: abstract
+    checked: 2026-12-28
+  - id: schroeder-2016
+    authors: Schroeder, J., Caruso, E. M., & Epley, N.
+    year: 2016
+    title: 'Many hands make overlooked work: Over-claiming of responsibility increases with group size'
+    publication: 'Journal of Experimental Psychology: Applied'
+    url: https://doi.org/10.1037/xap0000080
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: ease, status: holds, sources: [weingarten-2018] }
+  - { id: deaths, status: holds, sources: [lichtenstein-1978] }
+  - { id: share, status: holds, sources: [schroeder-2016] }
+  - { id: couples, status: unclear, sources: [schroeder-2016] }
