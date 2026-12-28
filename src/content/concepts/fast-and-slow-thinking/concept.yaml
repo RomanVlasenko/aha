@@ -1,0 +1,28 @@
+category: thinking
+reviewed: true
+links:
+  - to: cognitive-distortions
+    type: contrastsWith
+    reason:
+      en: Both are about quick judgments that can mislead. Distortions are a therapy idea about unhelpful thoughts; the two systems describe how thinking works in general.
+      uk: Обидва поняття про швидкі судження, які можуть вводити в оману. Викривлення — ідея з психотерапії про думки, що шкодять, а дві системи описують, як ми думаємо загалом.
+sources:
+  - id: evans-2013
+    authors: Evans, J. St. B. T., & Stanovich, K. E.
+    year: 2013
+    title: 'Dual-process theories of higher cognition: Advancing the debate'
+    publication: Perspectives on Psychological Science, 8(3), 223–241
+    url: https://doi.org/10.1177/1745691612460685
+    access: abstract
+    checked: 2026-12-28
+  - id: keren-2009
+    authors: Keren, G., & Schul, Y.
+    year: 2009
+    title: 'Two is not always better than one: A critical evaluation of two-system theories'
+    publication: Perspectives on Psychological Science, 4(6), 533–550
+    url: https://doi.org/10.1111/j.1745-6924.2009.01164.x
+    access: abstract
+    checked: 2026-12-28
+claims:
+  - { id: kinds, status: holds, sources: [evans-2013] }
+  - { id: two, status: unclear, sources: [keren-2009, evans-2013] }
