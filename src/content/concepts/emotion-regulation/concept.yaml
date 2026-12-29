@@ -1,0 +1,38 @@
+category: motivation
+reviewed: true
+links:
+  - to: defense-mechanisms
+    type: contrastsWith
+    reason:
+      en: Defence mechanisms work without the person noticing. Emotion regulation is often something you choose to do.
+      uk: Захисні механізми діють так, що людина цього не помічає. Емоції ж часто регулюють свідомо.
+sources:
+  - id: morris-2007
+    authors: Morris, A. S., Silk, J. S., Steinberg, L., Myers, S. S., & Robinson, L. R.
+    year: 2007
+    title: The role of the family context in the development of emotion regulation
+    publication: Social Development, 16(2), 361–388
+    url: https://doi.org/10.1111/j.1467-9507.2007.00389.x
+    access: abstract
+    checked: 2026-12-29
+  - id: webb-2012
+    authors: Webb, T. L., Miles, E., & Sheeran, P.
+    year: 2012
+    title: 'Dealing with feeling: A meta-analysis of the effectiveness of strategies derived from the process model of emotion regulation'
+    publication: Psychological Bulletin, 138(4), 775–808
+    url: https://doi.org/10.1037/a0027600
+    access: abstract
+    checked: 2026-12-29
+  - id: sloan-2017
+    authors: Sloan, E., Hall, K., Moulding, R., Bryce, S., Mildred, H., & Staiger, P. K.
+    year: 2017
+    title: 'Emotion regulation as a transdiagnostic treatment construct across anxiety, depression, substance, eating and borderline personality disorders: A systematic review'
+    publication: Clinical Psychology Review, 57, 141–163
+    url: https://doi.org/10.1016/j.cpr.2017.09.002
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: learn, status: holds, sources: [morris-2007] }
+  - { id: rethink, status: holds, sources: [webb-2012] }
+  - { id: ways, status: holds, sources: [webb-2012] }
+  - { id: treat, status: holds, sources: [sloan-2017] }
