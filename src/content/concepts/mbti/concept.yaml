@@ -1,0 +1,37 @@
+category: self
+reviewed: true
+links:
+  - to: big-five
+    type: contrastsWith
+    reason:
+      en: "MBTI sorts people into types, while the Big Five measures how strong each trait is."
+      uk: "MBTI ділить людей на типи, а Велика п’ятірка вимірює, наскільки сильна кожна риса."
+sources:
+  - id: mccrae-1989
+    authors: "McCrae, R. R., & Costa, P. T."
+    year: 1989
+    title: "Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality"
+    publication: "Journal of Personality, 57(1), 17–40"
+    url: https://doi.org/10.1111/j.1467-6494.1989.tb00759.x
+    access: abstract
+    checked: 2026-12-29
+  - id: stein-2019
+    authors: "Stein, R., & Swan, A. B."
+    year: 2019
+    title: "Evaluating the validity of Myers-Briggs Type Indicator theory: A teaching tool and window into intuitive psychology"
+    publication: "Social and Personality Psychology Compass, 13(2), e12434"
+    url: https://doi.org/10.1111/spc3.12434
+    access: abstract
+    checked: 2026-12-29
+  - id: pittenger-2005
+    authors: "Pittenger, D. J."
+    year: 2005
+    title: "Cautionary comments regarding the Myers-Briggs Type Indicator"
+    publication: "Consulting Psychology Journal: Practice and Research, 57(3), 210–221"
+    url: https://doi.org/10.1037/1065-9293.57.3.210
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: dimensions, status: holds, sources: [mccrae-1989] }
+  - { id: types, status: unclear, sources: [mccrae-1989, stein-2019] }
+  - { id: decisions, status: unclear, sources: [pittenger-2005] }
