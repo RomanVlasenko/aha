@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 208" aria-hidden="true" focusable="false">
+  <text class="who" x="92" y="22">{{gain}}</text>
+  <rect class="pick" x="10" y="38" width="164" height="62" rx="10" />
+  <text class="who" x="92" y="74">{{sure}}</text>
+  <rect class="line" x="10" y="112" width="164" height="62" rx="10" />
+  <text class="quote small" x="92" y="139">{{toss}}</text>
+  <text class="quote small" x="92" y="157">{{odds}}</text>
+  <text class="who" x="268" y="22">{{lose}}</text>
+  <rect class="line" x="186" y="38" width="164" height="62" rx="10" />
+  <text class="quote small" x="268" y="74">{{sure}}</text>
+  <rect class="pick" x="186" y="112" width="164" height="62" rx="10" />
+  <text class="who" x="268" y="139">{{toss}}</text>
+  <text class="who" x="268" y="157">{{odds}}</text>
+  <rect class="pick" x="114" y="186" width="14" height="14" rx="3" />
+  <text class="quote small start" x="136" y="198">{{legend}}</text>
+</svg>

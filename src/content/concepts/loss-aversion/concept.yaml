@@ -6,6 +6,11 @@ links:
     reason:
       en: In both, where you start from changes how you judge, whether it is a number you heard or what you already have.
       uk: В обох випадках оцінка залежить від того, від чого ви відштовхуєтеся, — чи то від почутого числа, чи від того, що вже маєте.
+  - to: prospect-theory
+    type: partOf
+    reason:
+      en: Prospect theory describes how people choose when the outcome is uncertain. Loss aversion, losses feeling stronger than gains, is one part of it.
+      uk: Теорія перспектив описує, як люди обирають, коли результат невідомий. Неприйняття втрат, коли втрата відчувається сильніше за виграш, — одна її частина.
 sources:
   - id: tversky-1991
     authors: Tversky, A., & Kahneman, D.

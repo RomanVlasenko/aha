@@ -1,0 +1,32 @@
+category: thinking
+reviewed: true
+links: []
+sources:
+  - id: ruggeri-2020
+    authors: Ruggeri, K., Alí, S., Berge, M. L., et al.
+    year: 2020
+    title: 'Replicating patterns of prospect theory for decision under risk'
+    publication: Nature Human Behaviour, 4(6), 622–633
+    url: https://doi.org/10.1038/s41562-020-0886-x
+    access: abstract
+    checked: 2026-12-29
+  - id: tversky-1981
+    authors: Tversky, A., & Kahneman, D.
+    year: 1981
+    title: 'The framing of decisions and the psychology of choice'
+    publication: Science, 211(4481), 453–458
+    url: https://doi.org/10.1126/science.7455683
+    access: abstract
+    checked: 2026-12-29
+  - id: hertwig-2004
+    authors: Hertwig, R., Barron, G., Weber, E. U., & Erev, I.
+    year: 2004
+    title: 'Decisions from experience and the effect of rare events in risky choice'
+    publication: Psychological Science, 15(8), 534–539
+    url: https://doi.org/10.1111/j.0956-7976.2004.00715.x
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: replic, status: holds, sources: [ruggeri-2020] }
+  - { id: frame, status: holds, sources: [tversky-1981] }
+  - { id: rare, status: unclear, sources: [hertwig-2004] }
