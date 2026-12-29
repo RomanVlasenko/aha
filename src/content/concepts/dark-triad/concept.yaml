@@ -1,0 +1,37 @@
+category: self
+reviewed: true
+links:
+  - to: big-five
+    type: contrastsWith
+    reason:
+      en: The Big Five describes character in general. The dark triad picks out three traits that harm others.
+      uk: Велика п’ятірка описує характер загалом. Темна тріада виділяє три риси, які шкодять іншим.
+sources:
+  - id: furnham-2013
+    authors: Furnham, A., Richards, S. C., & Paulhus, D. L.
+    year: 2013
+    title: 'The Dark Triad of personality: A 10 year review'
+    publication: Social and Personality Psychology Compass, 7(3), 199–216
+    url: https://doi.org/10.1111/spc3.12018
+    access: abstract
+    checked: 2026-12-29
+  - id: oboyle-2012
+    authors: O'Boyle, E. H., Forsyth, D. R., Banks, G. C., & McDaniel, M. A.
+    year: 2012
+    title: 'A meta-analysis of the Dark Triad and work behavior: A social exchange perspective'
+    publication: Journal of Applied Psychology, 97(3), 557–579
+    url: https://doi.org/10.1037/a0025679
+    access: abstract
+    checked: 2026-12-29
+  - id: miller-2017
+    authors: Miller, J. D., Hyatt, C. S., Maples-Keller, J. L., Carter, N. T., & Lynam, D. R.
+    year: 2017
+    title: 'Psychopathy and Machiavellianism: A distinction without a difference?'
+    publication: Journal of Personality, 85(4), 439–453
+    url: https://doi.org/10.1111/jopy.12251
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: core, status: holds, sources: [furnham-2013] }
+  - { id: work, status: holds, sources: [oboyle-2012] }
+  - { id: apart, status: unclear, sources: [miller-2017] }

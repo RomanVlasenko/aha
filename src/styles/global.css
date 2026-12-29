@@ -69,6 +69,7 @@ svg .reply { stroke: var(--accent); stroke-width: 2; fill: color-mix(in srgb, va
 svg .who { fill: var(--muted); font-size: 15px; font-weight: 700; }
 svg .quote.big { font-size: 21px; font-weight: 700; }
 svg .quote.small { font-size: 14px; }
+svg .who.tight { font-size: 12.5px; }
 .meta { display: block; }
 svg .start { text-anchor: start; }
 svg .end { text-anchor: end; }
