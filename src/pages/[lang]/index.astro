@@ -14,14 +14,16 @@ const concepts = await getVisibleConcepts();
 const categories = CATEGORIES.filter((category) => concepts.some((c) => c.data.category === category));
 ---
 
-<Base lang={lang} title={t.siteName} description={t.tagline}>
-  <h1>{t.catalogue}</h1>
-  <p>{t.tagline}</p>
+<Base lang={lang} title={t.siteName} description={t.tagline} wide>
+  <div class="hero">
+    <h1>{t.siteName}</h1>
+    <p>{t.tagline}</p>
+  </div>
   {concepts.length === 0 && <p>{t.empty}</p>}
   {/* Shown by the script below, so that nothing dead appears without JavaScript. */}
   <search id="filters" hidden>
-    <label for="query">{t.search}</label>
-    <input id="query" type="search" autocomplete="off" />
+    <label class="visually-hidden" for="query">{t.search}</label>
+    <input id="query" type="search" autocomplete="off" placeholder={t.search} />
     <div class="filters" role="group" aria-label={t.filterLabel}>
       <button type="button" data-category="" aria-pressed="true">{t.allCategories}</button>
       {categories.map((category) => (
@@ -31,15 +33,21 @@ const categories = CATEGORIES.filter((category) => concepts.some((c) => c.data.c
     <p id="count" class="muted" role="status" data-found={t.found} data-none={t.noMatches}></p>
   </search>
 
+  <h2 class="visually-hidden">{t.catalogue}</h2>
   <ul class="cards">
     {concepts.map((c) => {
       const { data, body } = c.texts[lang]!;
-      const haystack = [data.title, data.definition, ...data.examples, body].join(' ');
+      const haystack = [data.title, data.hook ?? '', data.definition, ...data.examples, body].join(' ');
       return (
         <li data-category={c.data.category} data-search={normalise(haystack)}>
-          <h2 style="border:0;margin:0.5rem 0 0"><a href={`/${lang}/concepts/${c.slug}/`}>{data.title}</a></h2>
-          <p class="category">{t.categories[c.data.category]}</p>
-          <p>{data.definition}</p>
+          {c.icon && <Fragment set:html={c.icon} />}
+          <h3>
+            <a href={`/${lang}/concepts/${c.slug}/`}>
+              {data.hook && <q>{data.hook}</q>}
+              <span class:list={['name', { alone: !data.hook }]}>{data.title}</span>
+            </a>
+          </h3>
+          <p class="tag">{t.categories[c.data.category]}</p>
         </li>
       );
     })}

@@ -1,5 +1,6 @@
 ---
 title: The unconscious
+hook: "Why do I keep doing that?"
 definition: What goes on in your mind without your noticing, yet still shapes what you feel and do.
 examples:
   - You drive a familiar road while talking, and arrive with little memory of the turns.

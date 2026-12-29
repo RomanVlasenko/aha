@@ -1,5 +1,6 @@
 ---
 title: "Triangular theory of love"
+hook: "I love you, but the spark is gone."
 definition: "Love is made of intimacy, passion and commitment, and their mix decides what kind of love it is."
 examples:
   - "Romantic love: two people cannot stop talking and are drawn to each other, but have not decided to stay together."
@@ -10,7 +11,7 @@ confusedWith:
   - name: "A love triangle"
     difference: "That is when three people are involved in a relationship. Sternberg’s triangle stands for three parts of the love between two."
 claims:
-  three: "Sternberg’s questionnaire about love picks out three different parts, including in a study across 25 countries. An earlier study supported this only partly."
+  three: "Sternberg’s questionnaire about love picks out three different parts, including in a study across 25 countries. An earlier study mostly supported this, though not completely."
   time: "The strength of the three parts differs with how long a relationship has lasted, in line with what the theory expects."
   types: "Whether love really divides into romantic, companionate, fatuous and other types. The studies cited tested only its three parts."
 sourceNote: "We could read only the summaries of these sources."

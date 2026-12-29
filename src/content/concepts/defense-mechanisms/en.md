@@ -1,5 +1,6 @@
 ---
 title: Defense mechanisms
+hook: "I’m fine. Really."
 definition: Ways the mind softens a painful feeling, thought or fact, usually without our noticing.
 examples:
   - 'Denial: Someone gets a worrying test result and carries on as if nothing had happened, saying the lab probably mixed it up.'

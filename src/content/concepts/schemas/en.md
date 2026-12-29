@@ -1,5 +1,6 @@
 ---
 title: Schemas
+hook: "People always leave me."
 definition: A deep belief about yourself and other people, formed early in life, that shapes how you read what happens, such as "People always leave me."
 examples:
   - 'Abandonment: a partner goes away for a weekend, and it feels like the start of a break-up.'

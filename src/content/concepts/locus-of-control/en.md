@@ -1,5 +1,6 @@
 ---
 title: Locus of control
+hook: "It was just bad luck."
 definition: Whether you see what happens to you as down to your own actions, or to circumstances and luck.
 examples:
   - After failing an exam, a student says the questions were unfair.

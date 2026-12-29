@@ -1,5 +1,6 @@
 ---
 title: Burnout
+hook: "I can’t make myself care any more."
 definition: A state that follows long stress at work. There is no energy left, the job stops mattering and it feels as if you are doing it badly.
 examples:
   - After months of double shifts, a nurse stops remembering patients' names and answers them curtly.

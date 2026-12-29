@@ -1,5 +1,6 @@
 ---
 title: Schema modes
+hook: "Suddenly I felt six years old."
 definition: 'The state that takes over when something sets you off: you may feel like a frightened child, or turn into your own harsh critic.'
 examples:
   - 'Vulnerable child: after a sharp remark from a boss, a grown person suddenly feels about six years old and wants to hide.'

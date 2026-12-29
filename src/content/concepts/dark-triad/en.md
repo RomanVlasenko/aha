@@ -1,5 +1,6 @@
 ---
 title: Dark triad
+hook: "So charming — at first."
 definition: "Three traits that harm other people and often go together in the same person: narcissism, Machiavellianism and psychopathy. What they share is a readiness to manipulate people for personal gain."
 examples:
   - "Narcissism: a manager gets angry when anyone else is praised at a meeting."

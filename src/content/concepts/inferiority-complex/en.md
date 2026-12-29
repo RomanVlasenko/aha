@@ -1,5 +1,6 @@
 ---
 title: Inferiority complex
+hook: "Everyone else is better than me."
 definition: A lasting feeling that others are better than you, so strong that you stop trying.
 examples:
   - Someone is sure their colleagues are cleverer, so they never speak up in meetings, even when they know the answer.

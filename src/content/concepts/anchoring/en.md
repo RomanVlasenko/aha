@@ -1,5 +1,6 @@
 ---
 title: Anchoring effect
+hook: "It was 1,000, so 600 is a bargain."
 definition: When the first number you hear affects your estimate, even if it has nothing to do with the question.
 examples:
   - An employer names a salary first, and the talk that follows stays close to that figure.

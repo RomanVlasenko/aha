@@ -1,5 +1,6 @@
 ---
 title: Core emotional needs
+hook: "Nobody ever asked how I felt."
 definition: 'What every child needs from the adults raising them. When one of these is often missing, a child can grow up with a painful belief, such as "Nobody cares about me".'
 examples:
   - A girl shows her drawing, and her dad puts his phone down to look. Her need to be noticed is met.

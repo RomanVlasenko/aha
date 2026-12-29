@@ -11,8 +11,10 @@ interface Props {
   description: string;
   /** Path after the language prefix, used by the language switcher. */
   path?: string;
+  /** Gives the page room for a grid. */
+  wide?: boolean;
 }
-const { lang, title, description, path = '' } = Astro.props;
+const { lang, title, description, path = '', wide = false } = Astro.props;
 const t = ui[lang];
 ---
 
@@ -31,7 +33,7 @@ const t = ui[lang];
     <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
     {LANGS.map((other) => <link rel="alternate" hreflang={other} href={`/${other}/${path}`} />)}
   </head>
-  <body>
+  <body class:list={{ wide }}>
     <a class="skip" href="#main">{t.skip}</a>
     <header>
       <a class="home" href={`/${lang}/`}>
@@ -64,5 +66,6 @@ const t = ui[lang];
     <main id="main">
       <slot />
     </main>
+    <footer>{t.disclaimer}</footer>
   </body>
 </html>

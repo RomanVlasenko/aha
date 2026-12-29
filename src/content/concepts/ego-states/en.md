@@ -1,5 +1,6 @@
 ---
 title: Ego states (Parent, Adult, Child)
+hook: "I sound just like my mum."
 definition: 'Three ways of thinking, feeling and acting that we switch between: as our parents did, as we did as children, or in response to what is actually happening now.'
 examples:
   - Your friend is late again. "You should be more considerate" comes from the Parent. "What held you up?" comes from the Adult. "You don't even care about me!" comes from the Child.

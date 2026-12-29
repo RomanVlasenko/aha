@@ -1,5 +1,6 @@
 ---
 title: Cognitive distortions
+hook: "I ruin everything."
 definition: Habits of thought that skew how we read events, usually for the worse, often without our noticing.
 examples:
   - 'All-or-nothing thinking: After eating one biscuit on a diet, someone decides the whole week is ruined.'

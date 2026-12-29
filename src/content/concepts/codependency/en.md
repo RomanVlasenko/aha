@@ -1,5 +1,6 @@
 ---
 title: "Codependency"
+hook: "Without me they’ll fall apart."
 definition: "A pattern in which one person is so busy rescuing another that they neglect themselves, while the other sees no reason to change."
 examples:
   - "A mother pays off her adult son’s debts yet again, though she can barely make ends meet herself."

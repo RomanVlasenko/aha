@@ -11,6 +11,7 @@ export interface ConceptInput {
   data: ConceptData;
   texts: Partial<Record<Lang, LocalisedText>>;
   diagram?: string;
+  icon?: string;
 }
 
 /** Rules that span several files. Throws so that the build fails. */

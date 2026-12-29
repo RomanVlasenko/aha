@@ -1,5 +1,6 @@
 ---
 title: Projection
+hook: "You’re the one who’s angry!"
 definition: Seeing in someone else a feeling or trait of your own that you find hard to accept.
 examples:
   - A person is bored in their relationship and becomes sure it is their partner who has lost interest.

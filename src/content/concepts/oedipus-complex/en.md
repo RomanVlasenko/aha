@@ -1,5 +1,6 @@
 ---
 title: Oedipus complex
+hook: "I’ll marry Mummy when I grow up."
 definition: A young child's wish to have one parent all to themselves, with jealousy of the other.
 examples:
   - A four-year-old announces that when he grows up he will marry Mum.

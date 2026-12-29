@@ -1,5 +1,6 @@
 ---
 title: Overconfidence
+hook: "I’m a hundred percent sure."
 definition: Being surer that you are right than the facts justify.
 examples:
   - A person is sure they remember the way, does not look at the map and takes a wrong turn.

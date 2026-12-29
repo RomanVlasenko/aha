@@ -1,5 +1,6 @@
 ---
 title: Big Five
+hook: "I’m just not a people person."
 definition: 'Five traits used to describe personality. Each is a scale, and everyone is somewhere along it.'
 examples:
   - 'Openness: one brother goes somewhere new every holiday, the other has been going to the same place for years.'

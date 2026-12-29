@@ -1,5 +1,6 @@
 ---
 title: Procrastination
+hook: "I’ll start on Monday."
 definition: When we put off something that matters, even though we know we will be worse off for it.
 examples:
   - A message from the bank stays unopened for a week because it might be bad news.

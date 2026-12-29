@@ -1,5 +1,6 @@
 ---
 title: Self-efficacy
+hook: "I can figure this out."
 definition: Your belief that you can manage this particular task.
 examples:
   - A person happily fixes a leaking tap but will not touch anything to do with a computer.

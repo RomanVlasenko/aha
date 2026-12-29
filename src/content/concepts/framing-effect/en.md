@@ -1,5 +1,6 @@
 ---
 title: Framing effect
+hook: "90% fat-free sounds better than 10% fat."
 definition: When our decision depends on the words used to tell us the same thing.
 examples:
   - '"You can work from home three days a week" sounds nicer than "You must come to the office two days a week", though the week is the same.'

@@ -1,5 +1,6 @@
 ---
 title: Prospect theory
+hook: "I’ll bet again to win it back."
 definition: "We rarely take risks for the sake of a gain, but often do to avoid a loss."
 examples:
   - "Someone holds shares that have fallen and waits for them to get back to the purchase price instead of selling at a small loss."

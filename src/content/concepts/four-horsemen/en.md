@@ -1,5 +1,6 @@
 ---
 title: "The four horsemen"
+hook: "You never listen to me!"
 definition: "Four habits in arguments that wear a relationship down: criticism, contempt, defensiveness and stonewalling."
 examples:
   - "Criticism: a partner is late and hears “you never care” instead of “I was worried”."

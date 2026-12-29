@@ -1,5 +1,6 @@
 ---
 title: Object relations
+hook: "I expect people to let me down."
 definition: The pictures of yourself and others, formed in early childhood, that you carry into new relationships.
 examples:
   - A person praised by a new manager waits for the catch, because in their picture praise never comes for free.

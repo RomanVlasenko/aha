@@ -1,5 +1,6 @@
 ---
 title: Planning fallacy
+hook: "I’ll be done by Friday."
 definition: When we expect to finish sooner than we really will, even if we have been wrong this way before.
 examples:
   - Someone says "I'll leave in five minutes" and is still looking for their keys twenty minutes later.

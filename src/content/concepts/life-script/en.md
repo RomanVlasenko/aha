@@ -1,5 +1,6 @@
 ---
 title: Life script
+hook: "It always ends this way for me."
 definition: A plan for your life that you form in childhood without noticing, and may still follow as an adult.
 examples:
   - A child learns that crying only annoys people. Decades later, they say "I'm fine" during the worst week of their year, and are hurt that nobody noticed.

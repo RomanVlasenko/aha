@@ -1,5 +1,6 @@
 ---
 title: Availability heuristic
+hook: "It’s on the news all the time!"
 definition: When something seems common because examples of it come to mind easily.
 examples:
   - After news of a plane crash, a person feels that flying is dangerous and decides to drive.

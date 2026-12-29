@@ -1,0 +1,42 @@
+category: motivation
+reviewed: true
+links:
+  - to: self-efficacy
+    type: contrastsWith
+    reason:
+      en: "Self-efficacy is the belief that you can manage a task. Self-determination theory adds that it also matters whether the task is your own choice and whether others support you."
+      uk: "Самоефективність — це віра, що ви впораєтеся із завданням. Теорія самодетермінації додає, що також має значення, чи це ваш вибір і чи вас підтримують."
+  - to: emotional-needs
+    type: contrastsWith
+    reason:
+      en: "Core emotional needs come from schema therapy and are about how childhood shapes a person. Self-determination theory is about what keeps motivation going."
+      uk: "Базові емоційні потреби — зі схема-терапії, і вони про те, як дитинство формує людину. Теорія самодетермінації — про те, що підтримує мотивацію."
+sources:
+  - id: ryan-2000
+    authors: "Ryan, R. M., & Deci, E. L."
+    year: 2000
+    title: "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being"
+    publication: "American Psychologist, 55(1), 68–78"
+    url: https://doi.org/10.1037/0003-066X.55.1.68
+    access: abstract
+    checked: 2026-12-29
+  - id: deci-1999
+    authors: "Deci, E. L., Koestner, R., & Ryan, R. M."
+    year: 1999
+    title: "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation"
+    publication: "Psychological Bulletin, 125(6), 627–668"
+    url: https://doi.org/10.1037/0033-2909.125.6.627
+    access: abstract
+    checked: 2026-12-29
+  - id: iyengar-1999
+    authors: "Iyengar, S. S., & Lepper, M. R."
+    year: 1999
+    title: "Rethinking the value of choice: A cultural perspective on intrinsic motivation"
+    publication: "Journal of Personality and Social Psychology, 76(3), 349–366"
+    url: https://doi.org/10.1037/0022-3514.76.3.349
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: needs, status: holds, sources: [ryan-2000] }
+  - { id: rewards, status: holds, sources: [deci-1999] }
+  - { id: culture, status: unclear, sources: [iyengar-1999] }

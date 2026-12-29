@@ -8,6 +8,12 @@ const diagrams = import.meta.glob<string>('../content/concepts/*/diagram.svg', {
   eager: true,
 });
 
+const icons = import.meta.glob<string>('../content/concepts/*/icon.svg', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+
 async function loadAll(): Promise<ConceptInput[]> {
   const [concepts, texts] = await Promise.all([getCollection('concepts'), getCollection('texts')]);
   const all: ConceptInput[] = concepts.map(({ id, data }) => ({
@@ -15,6 +21,7 @@ async function loadAll(): Promise<ConceptInput[]> {
     data,
     texts: {},
     diagram: diagrams[`../content/concepts/${id}/diagram.svg`],
+    icon: icons[`../content/concepts/${id}/icon.svg`],
   }));
   for (const entry of texts) {
     const [slug, lang] = entry.id.split('/');

@@ -1,5 +1,6 @@
 ---
 title: "Left brain, right brain"
+hook: "I’m a left-brain person."
 definition: "A popular idea that one side of the brain is in charge in each person: the left makes you logical, the right creative. Research does not support this."
 examples:
   - "A child is told they are “right-brained”, so maths will not come easily."

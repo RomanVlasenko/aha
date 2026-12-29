@@ -1,5 +1,6 @@
 ---
 title: Drama triangle
+hook: "I was only trying to help!"
 definition: A pattern in conflict where people slip into three roles (Victim, Rescuer and Persecutor) and often swap them.
 examples:
   - A flatmate says they can never keep up with the cleaning. You do it for them. A week later you snap, "You never lift a finger!" You started as Rescuer and ended as Persecutor.

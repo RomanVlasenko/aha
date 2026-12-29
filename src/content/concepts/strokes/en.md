@@ -1,5 +1,6 @@
 ---
 title: Strokes
+hook: "One kind word made my day."
 definition: 'The smallest unit of attention between people: any word or gesture that tells someone, "I see you."'
 examples:
   - A colleague says "Nice work on that report", and you are still pleased on the way home.

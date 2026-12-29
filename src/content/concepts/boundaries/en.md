@@ -1,5 +1,6 @@
 ---
 title: "Personal boundaries"
+hook: "If you shout, I’ll hang up."
 definition: "Setting a boundary means deciding what you will do if someone treats you in a way you won’t put up with."
 examples:
   - "A friend asks for money for the fourth time: “I won’t lend any more until you pay back the last ones.”"

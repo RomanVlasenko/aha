@@ -1,5 +1,6 @@
 ---
 title: Transference
+hook: "My boss talks to me just like my dad."
 definition: Reacting to someone in your life now as if they were an important person from your past.
 examples:
   - A new teacher has the same calm voice as a loved grandmother, and a student trusts them from the first lesson.

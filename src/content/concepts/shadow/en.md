@@ -1,5 +1,6 @@
 ---
 title: Shadow
+hook: "I’m nothing like that!"
 definition: The parts of yourself that you don't want to see as yours.
 examples:
   - Someone who takes pride in being calm insists they are "not angry", while their voice gets sharper.

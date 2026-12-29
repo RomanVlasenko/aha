@@ -54,7 +54,8 @@ Create `src/content/concepts/<slug>/` with:
 | File | Contents |
 |---|---|
 | `concept.yaml` | category, links, sources (max 3), claims, `reviewed` |
-| `en.md`, `uk.md` | title, definition, examples, confused-with, claim wording, diagram labels; the body is the explanation |
+| `en.md`, `uk.md` | title, an optional everyday quote (`hook`), definition, examples, confused-with, claim wording, diagram labels; the body is the explanation |
+| `icon.svg` | optional, the card picture: a 48×48 line drawing; `class="dot"` marks the yellow parts |
 | `diagram.svg` | optional, with `{{label}}` placeholders; without it, set `noDiagramReason` |
 
 Optional in `concept.yaml`: `selfCheck: attachment` adds the reflection check (questions in `src/selfcheck/`).

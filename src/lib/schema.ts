@@ -46,6 +46,8 @@ export const conceptSchema = z
 /** Per-language text: en.md and uk.md (the body is the plain-language explanation) */
 export const textSchema = z.strictObject({
   title: text,
+  /** An everyday sentence a reader might recognise, shown on the home page card. */
+  hook: text.optional(),
   definition: text,
   examples: z.array(text).min(2).max(6),
   confusedWith: z.array(z.strictObject({ name: text, difference: text })).min(1),

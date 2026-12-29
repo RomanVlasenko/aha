@@ -1,5 +1,6 @@
 ---
 title: Representativeness heuristic
+hook: "Quiet, with glasses? Must be a librarian."
 definition: "The more something resembles a familiar picture, the more likely it seems, even when it is rare."
 examples:
   - "Someone reads about a rare illness, recognises their symptoms and decides that is what they have, although a headache far more often has a simple cause."

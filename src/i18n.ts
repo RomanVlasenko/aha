@@ -4,7 +4,8 @@ export const ui = {
   en: {
     siteName: 'That Explains It',
     darkMode: 'Dark mode',
-    tagline: 'Plain-language maps of psychology ideas. For learning, not diagnosis.',
+    tagline: 'Psychology you’ve heard about, in plain words and pictures, with the research behind it.',
+    disclaimer: 'For learning, not diagnosis.',
     catalogue: 'All concepts',
     search: 'Search concepts',
     filterLabel: 'Filter by category',
@@ -37,7 +38,8 @@ export const ui = {
   uk: {
     siteName: 'Ось воно що',
     darkMode: 'Темна тема',
-    tagline: 'Психологічні ідеї простою мовою. Для навчання, а не для діагностики.',
+    tagline: 'Психологія, про яку ви чули: простими словами, зі схемами та дослідженнями, на які вона спирається.',
+    disclaimer: 'Для навчання, а не для діагностики.',
     catalogue: 'Усі поняття',
     search: 'Пошук понять',
     filterLabel: 'Фільтр за категорією',

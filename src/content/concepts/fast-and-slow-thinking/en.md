@@ -1,5 +1,6 @@
 ---
 title: Fast and slow thinking
+hook: "The answer just popped into my head."
 definition: 'Two ways of thinking: a fast one that happens by itself, and a slow one that takes effort.'
 examples:
   - You see a friend's face and know at once that something is wrong, before you could say why.

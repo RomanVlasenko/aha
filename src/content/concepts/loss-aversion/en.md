@@ -1,5 +1,6 @@
 ---
 title: Loss aversion
+hook: "I’ll never use it, but I can’t throw it out."
 definition: It hurts to give up what you have, even for something just as good.
 examples:
   - Someone finds a better flat in another area, but thinks mostly about what they would lose, such as the familiar street, the shop next door and the easy way to work.

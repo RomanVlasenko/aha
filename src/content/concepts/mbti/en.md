@@ -1,5 +1,6 @@
 ---
 title: MBTI
+hook: "I’m an INFJ, that’s why."
 definition: "A popular test that sorts people into 16 types, although in real life people do not divide so neatly."
 examples:
   - "Someone takes a test online, gets four letters and adds them to a profile."

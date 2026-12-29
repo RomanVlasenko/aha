@@ -1,5 +1,6 @@
 ---
 title: Schema coping styles
+hook: "I’d rather not even try."
 definition: 'Three ways of dealing with a schema: giving in to it, avoiding whatever might set it off, or fighting it by doing the opposite.'
 examples:
   - 'Expecting to be left, a person picks partners who are rarely there and accepts it. This is giving in.'

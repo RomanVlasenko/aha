@@ -1,5 +1,6 @@
 ---
 title: Emotion regulation
+hook: "Count to ten first."
 definition: The ways we change what we feel, how strongly we feel it and how we show it.
 examples:
   - Before a job interview, a person puts on favourite music so as not to get worked up.

@@ -1,5 +1,6 @@
 ---
 title: "The five love languages"
+hook: "My love language is hugs."
 definition: "A popular idea that each person feels loved mainly in one of five ways. Research mostly does not support this."
 examples:
   - "A husband gives presents, while his wife would like him to help more at home."

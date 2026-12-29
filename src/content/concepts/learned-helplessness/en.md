@@ -1,5 +1,6 @@
 ---
 title: Learned helplessness
+hook: "What’s the point of trying?"
 definition: When someone stops trying after many failures, even though it could work now.
 examples:
   - After many bad marks, a student stops revising, even for a test they could pass.

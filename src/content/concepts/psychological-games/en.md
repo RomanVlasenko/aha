@@ -1,5 +1,6 @@
 ---
 title: Psychological games
+hook: "Why is it always me?"
 definition: 'A repeated exchange with a hidden motive: it seems to be about one thing, and ends with a familiar bad feeling.'
 examples:
   - '"Kick me": someone keeps arriving late and forgetting promises until a friend snaps, then asks, "Why does everyone turn on me?"'
