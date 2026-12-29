@@ -1,0 +1,32 @@
+category: doubtful
+reviewed: true
+links: []
+sources:
+  - id: nielsen-2013
+    authors: "Nielsen, J. A., Zielinski, B. A., Ferguson, M. A., Lainhart, J. E., & Anderson, J. S."
+    year: 2013
+    title: "An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging"
+    publication: "PLOS ONE, 8(8), e71275"
+    url: https://doi.org/10.1371/journal.pone.0071275
+    access: abstract
+    checked: 2026-12-29
+  - id: corballis-2014
+    authors: "Corballis, M. C."
+    year: 2014
+    title: "Left brain, right brain: Facts and fantasies"
+    publication: "PLOS Biology, 12(1), e1001767"
+    url: https://doi.org/10.1371/journal.pbio.1001767
+    access: abstract
+    checked: 2026-12-29
+  - id: cdc-stroke
+    authors: "Centers for Disease Control and Prevention"
+    year: 2026
+    title: "Signs and symptoms of stroke"
+    publication: "CDC"
+    url: https://www.cdc.gov/stroke/signs-symptoms/index.html
+    access: full-text
+    checked: 2026-12-29
+claims:
+  - { id: sides, status: holds, sources: [corballis-2014, nielsen-2013] }
+  - { id: dominant, status: unclear, sources: [nielsen-2013] }
+  - { id: stroke, status: holds, sources: [cdc-stroke] }

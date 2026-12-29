@@ -1,10 +1,10 @@
 ---
 title: "The four horsemen"
-definition: "Four habits in arguments that wear a relationship down: criticism, defensiveness, contempt and stonewalling."
+definition: "Four habits in arguments that wear a relationship down: criticism, contempt, defensiveness and stonewalling."
 examples:
   - "Criticism: a partner is late and hears “you never care” instead of “I was worried”."
-  - "Defensiveness: asked not to leave socks around, a person answers that they have been out all day."
   - "Contempt: someone shares an idea, and their partner snorts: “You? Run a business?”"
+  - "Defensiveness: asked not to leave socks around, a person answers that they have been out all day."
   - "Stonewalling: in the middle of a talk about money, one of the two silently puts on headphones."
 confusedWith:
   - name: "An ordinary complaint"
@@ -17,7 +17,7 @@ claims:
   predict: "How accurately behavior in an argument can tell whether a particular couple will divorce."
 sourceNote: "We could read only the summaries of these sources. They did not test whether the replacements named here help."
 diagram:
-  alt: "Four habits in arguments and what to do instead. Arrows show each leading to the next. Criticism: instead of “You never help around here!”, “I can’t keep up. Can you wash up?” Defensiveness: instead of “Look who’s talking!”, “You’re right about that.” Contempt: instead of “What a chef”, “Burnt? It happens. Thanks for cooking.” Stonewalling: instead of silently looking at the phone, “I need to cool off. Back to this in 20 minutes?”"
+  alt: "Four habits in arguments and what to do instead. Arrows show each leading to the next. Criticism: instead of “You never help around here!”, “I can’t keep up. Can you wash up?” Contempt: instead of “What a chef”, “Burnt? It happens. Thanks for cooking.” Defensiveness: instead of “Look who’s talking!”, “You’re right about that.” Stonewalling: instead of silently looking at the phone, “I need to cool off. Back to this in 20 minutes?”"
   labels:
     hurts: "What hurts"
     helps: "What helps"
@@ -26,16 +26,16 @@ diagram:
     a1_2: "around here!”"
     b1_1: "“I can’t keep up."
     b1_2: "Can you wash up?”"
-    h2: "Defensiveness"
-    a2_1: "“Look who’s"
-    a2_2: "talking!”"
-    b2_1: "“You’re right"
-    b2_2: "about that.”"
-    h3: "Contempt"
-    a3_1: "Eye roll:"
-    a3_2: "“What a chef.”"
-    b3_1: "“Burnt? It happens."
-    b3_2: "Thanks for cooking.”"
+    h2: "Contempt"
+    a2_1: "Eye roll:"
+    a2_2: "“What a chef.”"
+    b2_1: "“Burnt? It happens."
+    b2_2: "Thanks for cooking.”"
+    h3: "Defensiveness"
+    a3_1: "“Look who’s"
+    a3_2: "talking!”"
+    b3_1: "“You’re right"
+    b3_2: "about that.”"
     h4: "Stonewalling"
     a4_1: "Silently looks"
     a4_2: "at the phone."
@@ -51,8 +51,8 @@ Gottman and Robert Levenson also wrote about a “cascade”: a couple moves ste
 Each habit can be replaced:
 
 - **Criticism:** instead of “you always”, say what happened and what you want.
-- **Defensiveness:** instead of making excuses, admit where your partner is right.
 - **Contempt:** instead of mocking, find something to say thanks for.
+- **Defensiveness:** instead of making excuses, admit where your partner is right.
 - **Stonewalling:** instead of going silent, ask for a break and then come back to the talk.
 
 You will often read that Gottman can predict divorce almost without error. That is overstated: other researchers showed that the accuracy of such formulas drops sharply when they are tested on new couples. So these habits are not a verdict.
