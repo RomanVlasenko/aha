@@ -11,10 +11,8 @@ interface Props {
   description: string;
   /** Path after the language prefix, used by the language switcher. */
   path?: string;
-  /** Gives the page room for a grid. */
-  wide?: boolean;
 }
-const { lang, title, description, path = '', wide = false } = Astro.props;
+const { lang, title, description, path = '' } = Astro.props;
 const t = ui[lang];
 ---
 
@@ -33,7 +31,7 @@ const t = ui[lang];
     <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
     {LANGS.map((other) => <link rel="alternate" hreflang={other} href={`/${other}/${path}`} />)}
   </head>
-  <body class:list={{ wide }}>
+  <body>
     <a class="skip" href="#main">{t.skip}</a>
     <header>
       <a class="home" href={`/${lang}/`}>
@@ -48,13 +46,24 @@ const t = ui[lang];
         <a href={`/${lang}/map/`} aria-current={path === 'map/' ? 'true' : undefined}>{t.map}</a>
         <a href={`/${lang}/about/`} aria-current={path === 'about/' ? 'true' : undefined}>{t.about}</a>
       </div>
-      <nav aria-label="Language">
-        {LANGS.map((other) => (
-          <a href={`/${other}/${path}`} lang={other} hreflang={other} aria-current={other === lang ? 'true' : undefined}>
-            {langNames[other]}
-          </a>
-        ))}
-      </nav>
+      <details class="lang">
+        <summary aria-label={`${t.language}: ${langNames[lang]}`}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c-6 5-6 13 0 18M12 3c6 5 6 13 0 18" />
+          </svg>
+          <span>{langNames[lang]}</span>
+        </summary>
+        <ul>
+          {LANGS.map((other) => (
+            <li>
+              <a href={`/${other}/${path}`} lang={other} hreflang={other} aria-current={other === lang ? 'true' : undefined}>
+                {langNames[other]}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
       {/* Shown by /theme.js, so that nothing dead appears without JavaScript. */}
       <button class="theme" type="button" aria-label={t.darkMode} title={t.darkMode} hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">

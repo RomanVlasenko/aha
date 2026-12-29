@@ -14,7 +14,7 @@ const concepts = await getVisibleConcepts();
 const categories = CATEGORIES.filter((category) => concepts.some((c) => c.data.category === category));
 ---
 
-<Base lang={lang} title={t.siteName} description={t.tagline} wide>
+<Base lang={lang} title={t.siteName} description={t.tagline}>
   <div class="hero">
     <h1>{t.siteName}</h1>
     <p>{t.tagline}</p>

@@ -2,8 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getVisibleConcepts } from '../../lib/concepts';
 import { relatedTo } from '../../lib/links';
-import { labelLines, layoutMap, NODE, WIDTH } from '../../lib/map';
-import { LANGS, type Lang } from '../../lib/schema';
+import { CATEGORIES, LANGS, type Lang } from '../../lib/schema';
 import { ui } from '../../i18n';
 
 export function getStaticPaths() {
@@ -12,12 +11,20 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const t = ui[lang];
 const concepts = await getVisibleConcepts();
-const { nodes, edges, height } = layoutMap(concepts);
-// Diagram order, so that the list and the picture read the same way.
-const entries = nodes.map((node) => {
-  const concept = concepts.find((c) => c.slug === node.slug)!;
-  return { ...node, title: concept.texts[lang]!.data.title, related: relatedTo(node.slug, concepts, lang) };
-});
+const entries = concepts.map((c) => ({
+  slug: c.slug,
+  category: c.data.category,
+  title: c.texts[lang]!.data.title,
+  definition: c.texts[lang]!.data.definition,
+  related: relatedTo(c.slug, concepts, lang),
+}));
+const categories = CATEGORIES.filter((category) => entries.some((e) => e.category === category));
+// Each link once, as written on the concept it starts from.
+const edges = concepts.flatMap((c) =>
+  c.data.links
+    .filter((link) => concepts.some((other) => other.slug === link.to))
+    .map((link) => ({ from: c.slug, to: link.to, contrast: link.type === 'contrastsWith' })),
+);
 ---
 
 <Base lang={lang} title={t.map} description={t.mapIntro} path="map/">
@@ -27,33 +34,40 @@ const entries = nodes.map((node) => {
 
   {/* Shown by the script; without JavaScript the list below says everything. */}
   <div id="graph" hidden>
-    <p class="muted">{t.mapHint} {edges.some((e) => e.contrast) && t.mapLegend}</p>
-    <figure>
-      <svg viewBox={`0 0 ${WIDTH} ${height}`} role="group" aria-label={t.map}>
-        {edges.map((e) => (
-          <path class="line edge" d={e.path} data-from={e.from} data-to={e.to} stroke-dasharray={e.contrast ? '5 6' : undefined} />
-        ))}
-        {entries.map((n) => {
-          const lines = labelLines(n.title);
-          return (
-            <g class="node" role="button" tabindex="0" aria-pressed="false" aria-controls={`about-${n.slug}`} aria-label={n.title} data-slug={n.slug}>
-              <rect x={n.x} y={n.y} width={NODE.width} height={NODE.height} rx="12" />
-              {lines.map((line, i) => (
-                <text x={n.x + NODE.width / 2} y={n.y + NODE.height / 2 + 5 + (i - (lines.length - 1) / 2) * 19}>{line}</text>
-              ))}
-            </g>
-          );
-        })}
+    <div class="map-bar">
+      <p class="muted">{t.mapHint} {edges.some((e) => e.contrast) && t.mapLegend}</p>
+      <button type="button" id="show-all" hidden>{t.showAll}</button>
+    </div>
+    <ul class="legend">
+      {categories.map((category) => <li data-category={category}>{t.categories[category]}</li>)}
+    </ul>
+    <div class="canvas">
+      <svg aria-hidden="true">
+        {edges.map((e) => <line data-from={e.from} data-to={e.to} class:list={{ contrast: e.contrast }} />)}
       </svg>
-    </figure>
+      {entries.map((e) => (
+        <a
+          class="node"
+          href={`#m-${e.slug}`}
+          title={e.title}
+          data-slug={e.slug}
+          data-category={e.category}
+          data-related={e.related.map((r) => r.slug).join(' ')}
+        >
+          <span>{e.title.replace(/\s*\([^)]*\)$/, '')}</span>
+        </a>
+      ))}
+    </div>
     <div aria-live="polite">
-      {entries.map((n) => (
-        <section class="about" id={`about-${n.slug}`} hidden>
-          <h3><a href={`/${lang}/concepts/${n.slug}/`}>{n.title}</a></h3>
-          {n.related.length === 0 ? <p>{t.noLinks}</p> : (
+      {entries.map((e) => (
+        <section class="about" data-slug={e.slug} data-category={e.category} hidden>
+          <h2>{e.title}</h2>
+          <p>{e.definition}</p>
+          <p><a href={`/${lang}/concepts/${e.slug}/`}>{t.openPage} →</a></p>
+          {e.related.length === 0 ? <p class="muted">{t.noLinks}</p> : (
             <ul>
-              {n.related.map((r) => (
-                <li>{t.relations[r.relation]}: <a href={`/${lang}/concepts/${r.slug}/`}>{r.title}</a><span class="meta">{r.reason}</span></li>
+              {e.related.map((r) => (
+                <li>{t.relations[r.relation]}: <a href={`#m-${r.slug}`}>{r.title}</a><span class="meta">{r.reason}</span></li>
               ))}
             </ul>
           )}
@@ -62,54 +76,158 @@ const entries = nodes.map((node) => {
     </div>
   </div>
 
-  <h2>{t.connections}</h2>
-  <ul>
-    {entries.map((n) => (
-      <li>
-        <a href={`/${lang}/concepts/${n.slug}/`}>{n.title}</a>
-        {n.related.length === 0 ? <span class="meta">{t.noLinks}</span> : (
+  <details class="all-links">
+    <summary>{t.connections}</summary>
+    <ul>
+      {entries.filter((e) => e.related.length).map((e) => (
+        <li>
+          <a href={`/${lang}/concepts/${e.slug}/`}>{e.title}</a>
           <ul>
-            {n.related.map((r) => (
+            {e.related.map((r) => (
               <li>{t.relations[r.relation]}: <a href={`/${lang}/concepts/${r.slug}/`}>{r.title}</a><span class="meta">{r.reason}</span></li>
             ))}
           </ul>
-        )}
-      </li>
-    ))}
-  </ul>
+        </li>
+      ))}
+    </ul>
+  </details>
 </Base>
 
 <script>
-  const graph = document.querySelector<HTMLElement>('#graph')!;
-  const nodes = [...graph.querySelectorAll<SVGGElement>('.node')];
-  const edges = [...graph.querySelectorAll<SVGPathElement>('.edge')];
-  let selected = '';
+  import { arrange, separate, type Box } from '../../lib/graph';
 
-  function select(slug: string) {
-    selected = slug === selected ? '' : slug;
-    const near = new Set([selected]);
-    for (const edge of edges) {
-      const { from, to } = edge.dataset;
-      const touches = from === selected || to === selected;
-      if (touches) near.add(from!).add(to!);
-      edge.classList.toggle('dim', selected !== '' && !touches);
-    }
-    for (const node of nodes) {
-      node.setAttribute('aria-pressed', String(node.dataset.slug === selected));
-      node.classList.toggle('dim', selected !== '' && !near.has(node.dataset.slug!));
-    }
-    for (const about of graph.querySelectorAll<HTMLElement>('.about')) {
-      about.hidden = about.id !== `about-${selected}`;
-    }
+  const graph = document.querySelector<HTMLElement>('#graph')!;
+  const canvas = graph.querySelector<HTMLElement>('.canvas')!;
+  const showAll = graph.querySelector<HTMLButtonElement>('#show-all')!;
+  const nodes = [...canvas.querySelectorAll<HTMLAnchorElement>('.node')];
+  const lines = [...canvas.querySelectorAll<SVGLineElement>('line')];
+  const about = [...graph.querySelectorAll<HTMLElement>('.about')];
+  const index = new Map(nodes.map((n, i) => [n.dataset.slug!, i]));
+  // Where each category gathers, as shares of the width and height.
+  const anchors: Record<string, { x: number; y: number }> = {
+    relationships: { x: 0.25, y: 0.24 },
+    self: { x: 0.68, y: 0.34 },
+    thinking: { x: 0.25, y: 0.76 },
+    motivation: { x: 0.72, y: 0.8 },
+    doubtful: { x: 0.86, y: 0.1 },
+  };
+  // A narrow screen stacks the categories instead.
+  const stacked: typeof anchors = {
+    relationships: { x: 0.5, y: 0.12 },
+    self: { x: 0.5, y: 0.4 },
+    thinking: { x: 0.5, y: 0.67 },
+    motivation: { x: 0.5, y: 0.85 },
+    doubtful: { x: 0.5, y: 0.97 },
+  };
+  let overview: Box[] = [];
+  let width = 0;
+  let height = 0;
+
+  const measure = (node: HTMLElement): Box => ({ x: 0, y: 0, w: node.offsetWidth, h: node.offsetHeight });
+
+  function arrangeAll() {
+    width = canvas.clientWidth;
+    for (const node of nodes) node.dataset.state = '';
+    overview = nodes.map(measure);
+    // Room for every label, with space between them.
+    const needed = overview.reduce((sum, b) => sum + (b.w + 8) * (b.h + 8), 0);
+    const narrow = width < 600;
+    height = Math.max(600, Math.round((needed * (narrow ? 2.1 : 2.8)) / width));
+    const links = lines.map((l): [number, number] => [index.get(l.dataset.from!)!, index.get(l.dataset.to!)!]);
+    const places = narrow ? stacked : anchors;
+    arrange(overview, links, nodes.map((n) => places[n.dataset.category!]), { width, height });
   }
 
+  function focus(chosen: HTMLAnchorElement) {
+    const near = chosen.dataset.related!.split(' ').filter(Boolean);
+    for (const node of nodes) {
+      node.dataset.state = node === chosen ? 'chosen' : near.includes(node.dataset.slug!) ? 'near' : 'far';
+    }
+    const i = index.get(chosen.dataset.slug!)!;
+    const area = { width, height: Math.min(height, Math.max(380, near.length * 62)) };
+    const centre = { x: area.width / 2, y: area.height / 2 };
+    // Neighbours keep their order round the circle, so the picture changes as little as possible.
+    const angle = (j: number) => Math.atan2(overview[j].y - overview[i].y, overview[j].x - overview[i].x);
+    const ring = near.map((slug) => index.get(slug)!).sort((a, b) => angle(a) - angle(b));
+    const boxes = overview.map((b) => ({ ...b, y: (b.y * area.height) / height }));
+    boxes[i] = { ...measure(chosen), ...centre, fixed: true };
+    ring.forEach((j, k) => {
+      const turn = (k / ring.length) * 2 * Math.PI - Math.PI / 2 + (ring.length === 2 ? Math.PI / 2 : 0);
+      const box = measure(nodes[j]);
+      box.x = centre.x + Math.cos(turn) * Math.min(300, area.width / 2 - box.w / 2);
+      box.y = centre.y + Math.sin(turn) * (area.height / 2 - box.h / 2 - 8);
+      boxes[j] = box;
+    });
+    separate([boxes[i], ...ring.map((j) => boxes[j])], area);
+    return { boxes, area };
+  }
+
+  function draw() {
+    const slug = location.hash.slice(3);
+    const chosen = nodes.find((n) => n.dataset.slug === slug);
+    for (const node of nodes) node.dataset.state = '';
+    const { boxes, area } = chosen ? focus(chosen) : { boxes: overview, area: { width, height } };
+    canvas.style.height = `${area.height}px`;
+    nodes.forEach((node, i) => {
+      node.style.left = `${boxes[i].x}px`;
+      node.style.top = `${boxes[i].y}px`;
+      node.toggleAttribute('aria-current', node === chosen);
+    });
+    for (const line of lines) {
+      const { from, to } = line.dataset;
+      const a = boxes[index.get(from!)!];
+      const b = boxes[index.get(to!)!];
+      line.setAttribute('x1', String(a.x));
+      line.setAttribute('y1', String(a.y));
+      line.setAttribute('x2', String(b.x));
+      line.setAttribute('y2', String(b.y));
+      line.dataset.state = !chosen ? '' : from === slug || to === slug ? 'near' : 'far';
+    }
+    for (const section of about) section.hidden = section.dataset.slug !== chosen?.dataset.slug;
+    showAll.hidden = !chosen;
+  }
+
+  // Pointing at a concept in the overview picks out its connections.
   for (const node of nodes) {
-    node.addEventListener('click', () => select(node.dataset.slug!));
-    node.addEventListener('keydown', (event) => {
-      if (event.key !== 'Enter' && event.key !== ' ') return;
+    const trace = (on: boolean) => {
+      if (location.hash.slice(3)) return;
+      for (const line of lines) {
+        const touches = line.dataset.from === node.dataset.slug || line.dataset.to === node.dataset.slug;
+        line.dataset.state = on && touches ? 'near' : '';
+      }
+    };
+    node.addEventListener('pointerenter', () => trace(true));
+    node.addEventListener('pointerleave', () => trace(false));
+    node.addEventListener('focus', () => trace(true));
+    node.addEventListener('blur', () => trace(false));
+    node.addEventListener('click', (event) => {
+      // A second click on the open concept closes it.
+      if (location.hash !== `#m-${node.dataset.slug}`) return;
       event.preventDefault();
-      select(node.dataset.slug!);
+      showAll.click();
     });
   }
+  showAll.addEventListener('click', () => {
+    history.pushState(null, '', location.pathname);
+    draw();
+  });
+  window.addEventListener('hashchange', () => {
+    draw();
+    const { top } = canvas.getBoundingClientRect();
+    if (top < 0 || top > innerHeight / 3) canvas.scrollIntoView();
+  });
+  window.addEventListener('popstate', draw);
+
   graph.hidden = false;
+  document.fonts.ready.then(() => {
+    arrangeAll();
+    draw();
+    // Animate only after the first placing.
+    requestAnimationFrame(() => canvas.classList.add('ready'));
+    new ResizeObserver(() => {
+      if (canvas.clientWidth === width) return;
+      arrangeAll();
+      draw();
+    }).observe(canvas);
+  });
 </script>
