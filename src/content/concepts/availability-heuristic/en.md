@@ -6,6 +6,8 @@ examples:
   - A friend falls seriously ill, and suddenly every headache seems worth worrying about.
   - A manager writing a yearly review judges an employee mostly by last month's mistake.
 confusedWith:
+  - name: Representativeness heuristic
+    difference: "There you judge by resemblance: a woman looks like a librarian, so it seems she is one. Here you judge by how easily something comes to mind."
   - name: Anchoring
     difference: In anchoring, a number you have just heard pulls your estimate. Here, what comes to mind easily does.
 claims:

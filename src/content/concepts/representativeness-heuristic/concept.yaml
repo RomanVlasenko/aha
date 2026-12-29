@@ -1,0 +1,37 @@
+category: thinking
+reviewed: true
+links:
+  - to: availability-heuristic
+    type: sameRoots
+    reason:
+      en: Tversky and Kahneman described both among the shortcuts people use to judge how likely or common something is.
+      uk: Тверскі й Канеман описали обидві серед швидких прийомів, якими люди оцінюють, наскільки щось імовірне чи поширене.
+sources:
+  - id: kahneman-1973
+    authors: Kahneman, D., & Tversky, A.
+    year: 1973
+    title: 'On the psychology of prediction'
+    publication: Psychological Review, 80(4), 237–251
+    url: https://doi.org/10.1037/h0034747
+    access: abstract
+    checked: 2026-12-29
+  - id: tversky-1974
+    authors: Tversky, A., & Kahneman, D.
+    year: 1974
+    title: 'Judgment under uncertainty: Heuristics and biases'
+    publication: Science, 185(4157), 1124–1131
+    url: https://doi.org/10.1126/science.185.4157.1124
+    access: abstract
+    checked: 2026-12-29
+  - id: koehler-1996
+    authors: Koehler, J. J.
+    year: 1996
+    title: 'The base rate fallacy reconsidered: Descriptive, normative, and methodological challenges'
+    publication: Behavioral and Brain Sciences, 19(1), 1–17
+    url: https://doi.org/10.1017/S0140525X00041157
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: predict, status: holds, sources: [kahneman-1973] }
+  - { id: useful, status: holds, sources: [tversky-1974] }
+  - { id: always, status: unclear, sources: [koehler-1996] }
