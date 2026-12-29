@@ -1,0 +1,32 @@
+category: self
+reviewed: true
+links: []
+sources:
+  - id: soto-2019
+    authors: Soto, C. J.
+    year: 2019
+    title: 'How replicable are links between personality traits and consequential life outcomes? The Life Outcomes of Personality Replication Project'
+    publication: Psychological Science, 30(5), 711–727
+    url: https://doi.org/10.1177/0956797619831612
+    access: abstract
+    checked: 2026-12-29
+  - id: roberts-2006
+    authors: Roberts, B. W., Walton, K. E., & Viechtbauer, W.
+    year: 2006
+    title: 'Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies'
+    publication: Psychological Bulletin, 132(1), 1–25
+    url: https://doi.org/10.1037/0033-2909.132.1.1
+    access: abstract
+    checked: 2026-12-29
+  - id: gurven-2013
+    authors: Gurven, M., von Rueden, C., Massenkoff, M., Kaplan, H., & Lero Vie, M.
+    year: 2013
+    title: 'How universal is the Big Five? Testing the five-factor model of personality variation among forager-farmers in the Bolivian Amazon'
+    publication: Journal of Personality and Social Psychology, 104(2), 354–370
+    url: https://doi.org/10.1037/a0030841
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: outcomes, status: holds, sources: [soto-2019] }
+  - { id: age, status: holds, sources: [roberts-2006] }
+  - { id: everywhere, status: unclear, sources: [gurven-2013] }
