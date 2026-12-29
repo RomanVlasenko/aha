@@ -1,0 +1,24 @@
+category: relationships
+reviewed: true
+links: []
+sources:
+  - id: calatrava-2022
+    authors: "Calatrava, M., Martins, M. V., Schweer-Collins, M., Duch-Ceballos, C., & Rodríguez-González, M."
+    year: 2022
+    title: "Differentiation of self: A scoping review of Bowen Family Systems Theory's core construct"
+    publication: "Clinical Psychology Review, 91, 102101"
+    url: https://doi.org/10.1016/j.cpr.2021.102101
+    access: abstract
+    checked: 2026-12-29
+  - id: chirkov-2003
+    authors: "Chirkov, V., Ryan, R. M., Kim, Y., & Kaplan, U."
+    year: 2003
+    title: "Differentiating autonomy from individualism and independence: A self-determination theory perspective on internalization of cultural orientations and well-being"
+    publication: "Journal of Personality and Social Psychology, 84(1), 97–110"
+    url: https://doi.org/10.1037/0022-3514.84.1.97
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: self, status: holds, sources: [calatrava-2022] }
+  - { id: autonomy, status: holds, sources: [chirkov-2003] }
+  - { id: method, status: unclear, sources: [] }
