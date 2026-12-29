@@ -1,0 +1,32 @@
+category: relationships
+reviewed: true
+links: []
+sources:
+  - id: sternberg-1986
+    authors: "Sternberg, R. J."
+    year: 1986
+    title: "A triangular theory of love"
+    publication: "Psychological Review, 93(2), 119–135"
+    url: https://doi.org/10.1037/0033-295X.93.2.119
+    access: abstract
+    checked: 2026-12-29
+  - id: sorokowski-2020
+    authors: "Sorokowski, P., Sorokowska, A., Karwowski, M., Groyecka, A., et al."
+    year: 2020
+    title: "Universality of the triangular theory of love: Adaptation and psychometric properties of the Triangular Love Scale in 25 countries"
+    publication: "The Journal of Sex Research, 58(1), 106–115"
+    url: https://doi.org/10.1080/00224499.2020.1787318
+    access: abstract
+    checked: 2026-12-29
+  - id: sternberg-1997
+    authors: "Sternberg, R. J."
+    year: 1997
+    title: "Construct validation of a triangular love scale"
+    publication: "European Journal of Social Psychology, 27(3), 313–335"
+    url: https://doi.org/10.1002/(sici)1099-0992(199705)27:3%3C313::aid-ejsp824%3E3.0.co;2-4
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: three, status: holds, sources: [sorokowski-2020, sternberg-1997] }
+  - { id: time, status: holds, sources: [sorokowski-2020] }
+  - { id: types, status: unclear, sources: [sorokowski-2020, sternberg-1997] }
