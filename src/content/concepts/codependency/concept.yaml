@@ -1,0 +1,42 @@
+category: relationships
+reviewed: true
+links:
+  - to: drama-triangle
+    type: sameRoots
+    reason:
+      en: "In codependency a person often takes the Rescuer’s place in the drama triangle."
+      uk: "У співзалежності людина часто опиняється в ролі Рятівника з драматичного трикутника."
+  - to: boundaries
+    type: contrastsWith
+    reason:
+      en: "A personal boundary is often what is missing in codependency: deciding what you will and will not do."
+      uk: "Саме особистої межі часто бракує за співзалежності: рішення, що ви робитимете, а що ні."
+sources:
+  - id: stafford-2001
+    authors: "Stafford, L. L."
+    year: 2001
+    title: "Is codependency a meaningful concept?"
+    publication: "Issues in Mental Health Nursing, 22(3), 273–286"
+    url: https://doi.org/10.1080/01612840121607
+    access: abstract
+    checked: 2026-12-29
+  - id: anderson-1994
+    authors: "Anderson, S. C."
+    year: 1994
+    title: "A critical analysis of the concept of codependency"
+    publication: "Social Work, 39(6), 677–685"
+    url: https://doi.org/10.1093/sw/39.6.677
+    access: abstract
+    checked: 2026-12-29
+  - id: chang-2018
+    authors: "Chang, S.-H."
+    year: 2018
+    title: "Testing a model of codependency for college students in Taiwan based on Bowen’s concept of differentiation"
+    publication: "International Journal of Psychology, 53(2), 107–116"
+    url: https://doi.org/10.1002/ijop.12271
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: differentiation, status: holds, sources: [chang-2018] }
+  - { id: valid, status: unclear, sources: [stafford-2001] }
+  - { id: women, status: unclear, sources: [anderson-1994] }

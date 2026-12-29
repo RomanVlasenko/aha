@@ -1,5 +1,5 @@
 ---
-title: Anchoring
+title: Anchoring effect
 definition: When the first number you hear affects your estimate, even if it has nothing to do with the question.
 examples:
   - An employer names a salary first, and the talk that follows stays close to that figure.
@@ -30,7 +30,7 @@ This is not just trust in the prosecutor. In one experiment, experienced legal p
 
 It happens with prices, deadlines, salaries and guesses of all kinds. Yet it feels like your own decision.
 
-"Anchoring" is also used more widely, for any first information that affects how we see what comes after. This page is about numbers.
+This effect is also called simply “anchoring”, or anchoring bias. “Anchoring” is used more widely too, for any first information that affects how we see what comes after. This page is about numbers.
 
 It can help to stop and list reasons why the number you heard might be wrong.
 

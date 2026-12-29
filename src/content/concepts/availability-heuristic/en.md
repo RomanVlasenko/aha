@@ -8,7 +8,7 @@ examples:
 confusedWith:
   - name: Representativeness heuristic
     difference: "There you judge by resemblance: a woman looks like a librarian, so it seems she is one. Here you judge by how easily something comes to mind."
-  - name: Anchoring
+  - name: Anchoring effect
     difference: In anchoring, a number you have just heard pulls your estimate. Here, what comes to mind easily does.
 claims:
   ease: How easy it feels to think of examples can change what people conclude. A large review found this, though the effect may be weaker than published studies suggest.
