@@ -45,6 +45,8 @@ When two of the parts come together, or all three:
 - **Fatuous love (passion and commitment):** the decision to be together rests on attraction alone, without intimacy or trust.
 - **Complete love (all three):** you share what is personal, you are physically drawn to each other and you have decided to be together.
 
+The three parts are separate, but they affect each other. A hug, for example, expresses the warmth already between you and also gives you a chance to grow closer, sexually too.
+
 The parts change over time, so a kind of love is not given once and for all. Rather than asking “what kind of love do we have?”, it is more useful to ask “what are we missing now?”.
 
 Do not take these types as exact categories. Sternberg himself calls them limiting cases: a real relationship is rarely a pure example of one.
