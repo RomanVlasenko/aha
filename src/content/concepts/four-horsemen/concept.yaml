@@ -1,0 +1,32 @@
+category: relationships
+reviewed: true
+links: []
+sources:
+  - id: gottman-1992
+    authors: "Gottman, J. M., & Levenson, R. W."
+    year: 1992
+    title: "Marital processes predictive of later dissolution: Behavior, physiology, and health"
+    publication: "Journal of Personality and Social Psychology, 63(2), 221–233"
+    url: https://doi.org/10.1037/0022-3514.63.2.221
+    access: abstract
+    checked: 2026-12-29
+  - id: gottman-1998
+    authors: "Gottman, J. M., Coan, J., Carrere, S., & Swanson, C."
+    year: 1998
+    title: "Predicting marital happiness and stability from newlywed interactions"
+    publication: "Journal of Marriage and the Family, 60(1), 5–22"
+    url: https://doi.org/10.2307/353438
+    access: abstract
+    checked: 2026-12-29
+  - id: heyman-2001
+    authors: "Heyman, R. E., & Smith Slep, A. M."
+    year: 2001
+    title: "The hazards of predicting divorce without crossvalidation"
+    publication: "Journal of Marriage and Family, 63(2), 473–479"
+    url: https://doi.org/10.1111/j.1741-3737.2001.00473.x
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: conflict, status: holds, sources: [gottman-1992] }
+  - { id: start, status: holds, sources: [gottman-1998] }
+  - { id: predict, status: unclear, sources: [heyman-2001] }

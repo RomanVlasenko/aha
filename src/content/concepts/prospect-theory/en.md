@@ -28,4 +28,6 @@ The psychologists Daniel Kahneman and Amos Tversky proposed prospect theory in 1
 
 In each pair both options give the same on average: 500. Yet if the money is being offered to you, most people take the sure 500 and do not risk it. If money has to be given up, most people toss the coin: they might manage to lose nothing.
 
+With very unlikely events it can be the other way round: for a tiny chance of winning, people buy lottery tickets, and because of a small risk of breakage, they pay for an extra warranty.
+
 It is worth remembering when you want to win something back. Ask yourself: would you take this risk if you had not lost anything yet?
