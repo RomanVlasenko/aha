@@ -40,7 +40,7 @@ According to the theory, when one of the needs is often missed, a **schema** for
 - **Independence:** "I can't cope without help" or "I'm bound to fail".
 - **Having a say:** "Others' needs come first" or "I have to give in".
 - **Play:** "It's never good enough" or "Showing feelings isn't safe".
-- **Limits:** "Rules are for other people" or "I can't stand waiting or effort".
+- **Limits:** "Rules are for other people" or "The moment it gets boring or hard, I drop it".
 
 This is a guide, not a formula: the same missed need can lead to different beliefs in different people, or to none.
 
