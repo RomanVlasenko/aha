@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 402" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="head" d="M0 0L10 5L0 10z" />
+    </marker>
+  </defs>
+  <rect class="line" x="10" y="8" width="310" height="74" rx="14" />
+  <text class="quote" x="165" y="40">{{s1a}}</text>
+  <text class="quote" x="165" y="66">{{s1b}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M165 84V109" />
+  <rect class="reply" x="10" y="112" width="310" height="74" rx="14" />
+  <text class="quote" x="165" y="144">{{s2a}}</text>
+  <text class="quote" x="165" y="170">{{s2b}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M165 188V213" />
+  <rect class="reply" x="10" y="216" width="310" height="74" rx="14" />
+  <text class="quote" x="165" y="248">{{s3a}}</text>
+  <text class="quote" x="165" y="274">{{s3b}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M165 292V317" />
+  <rect class="reply" x="10" y="320" width="310" height="74" rx="14" />
+  <text class="quote" x="165" y="352">{{s4a}}</text>
+  <text class="quote" x="165" y="378">{{s4b}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M320 357H342V45H323" />
+</svg>
