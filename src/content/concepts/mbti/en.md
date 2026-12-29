@@ -40,3 +40,31 @@ There are other ways of sorting people into types. Below are two that often come
 **Socionics** also sorts people into 16 types and uses similar names, but it is a separate system. It has hardly been studied, and it has no scientific basis.
 
 Do not rely on the results of such tests, whether MBTI or socionics, for anything important. With different questions or in a different situation, the same person can be given a different type. And such a test shows how people describe themselves, not how they will act when something really happens. Even the Myers & Briggs Foundation considers it unethical to screen job applicants with MBTI. Such tests can only be a way to start talking about how people differ.
+
+What the letters stand for:
+
+- **E / I:** energy from people / time alone
+- **S / N:** attention to facts / possibilities
+- **T / F:** decides by logic / by effect on people
+- **J / P:** lives by plan / as things come
+
+This is how the test describes the types:
+
+- **ISTJ:** sticks to facts and order
+- **ISFJ:** looks after others, keeps promises
+- **INFJ:** looks for meaning, wants to help
+- **INTJ:** plans ahead, likes hard problems
+- **ISTP:** works out how things work
+- **ISFP:** quietly enjoys the present
+- **INFP:** lives by personal values
+- **INTP:** looks for the logic in ideas
+- **ESTP:** acts fast, takes risks
+- **ESFP:** enjoys people and fun
+- **ENFP:** gets excited about new things
+- **ENTP:** likes to debate and invent
+- **ESTJ:** organises and keeps order
+- **ESFJ:** cares about harmony
+- **ENFJ:** inspires and supports
+- **ENTJ:** takes charge
+
+Many people recognise themselves in several of these, or pick the one they like best. All of them are flattering, so it is easy to mistake what you wish for what is true.

@@ -1,0 +1,32 @@
+category: doubtful
+reviewed: true
+links: []
+sources:
+  - id: flicker-2025
+    authors: "Flicker, S. M., Sancier-Barbosa, F., & Impett, E. A."
+    year: 2025
+    title: "Revisiting the five love languages framework: Toward a more flexible model of love expression"
+    publication: "Journal of Marital and Family Therapy, 51(4), e70078"
+    url: https://doi.org/10.1111/jmft.70078
+    access: abstract
+    checked: 2026-12-29
+  - id: mostova-2022
+    authors: "Mostova, O., Stolarski, M., & Matthews, G."
+    year: 2022
+    title: "I love the way you love me: Responding to partner’s love language preferences boosts satisfaction in romantic heterosexual couples"
+    publication: "PLOS ONE, 17(6), e0269429"
+    url: https://doi.org/10.1371/journal.pone.0269429
+    access: abstract
+    checked: 2026-12-29
+  - id: bunt-2017
+    authors: "Bunt, S., & Hazelwood, Z. J."
+    year: 2017
+    title: "Walking the walk, talking the talk: Love languages, self-regulation, and relationship satisfaction"
+    publication: "Personal Relationships, 24(2), 280–290"
+    url: https://doi.org/10.1111/pere.12182
+    access: abstract
+    checked: 2026-12-29
+claims:
+  - { id: primary, status: unclear, sources: [flicker-2025] }
+  - { id: matching, status: unclear, sources: [mostova-2022, bunt-2017] }
+  - { id: range, status: holds, sources: [flicker-2025] }
