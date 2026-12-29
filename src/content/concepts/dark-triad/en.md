@@ -4,7 +4,7 @@ definition: "Three traits that harm other people and often go together in the sa
 examples:
   - "Narcissism: a manager gets angry when anyone else is praised at a meeting."
   - "Machiavellianism: a colleague spends months posing as your friend and asking about your slip-ups, to tell the boss about them at the right moment."
-  - "Psychopathy: an acquaintance borrows money, spends it at once on fun and cannot see why you are upset."
+  - "Psychopathy: an acquaintance keeps borrowing money, spends it at once on fun and cannot see why you are upset."
 confusedWith:
   - name: Personality disorders
     difference: "Narcissistic or antisocial personality disorder is a diagnosis made by a professional. The dark triad traits are found in ordinary people to different degrees."

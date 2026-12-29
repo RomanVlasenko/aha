@@ -34,4 +34,4 @@ Burnout is more than tiredness: people who have it are more likely to have healt
 
 The World Health Organization ties burnout to work, so things are worth changing there too: how many tasks there are, whether there are breaks, and who you can talk to about the load.
 
-If nothing brings pleasure outside work either, it may be something else, such as depression.
+If nothing brings pleasure outside work either, it may be something else, such as depression, and it is worth seeing a doctor without waiting.

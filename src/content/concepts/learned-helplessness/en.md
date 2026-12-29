@@ -27,7 +27,7 @@ diagram:
     silent: Olia says nothing.
 ---
 
-The name comes from experiments on animals. In 2016, the authors of the theory revised it: giving up after long trouble comes by itself. What has to be learned is that you can change things.
+The name comes from experiments on animals. In 2016, the authors of the theory revised it: in animals, giving up after long trouble comes by itself. What has to be learned is that you can change things.
 
 So it is worth noticing even small successes. They show that what you do makes a difference.
 

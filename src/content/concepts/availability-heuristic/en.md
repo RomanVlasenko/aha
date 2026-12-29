@@ -12,7 +12,7 @@ confusedWith:
     difference: In anchoring, a number you have just heard pulls your estimate. Here, what comes to mind easily does.
 claims:
   ease: How easy it feels to think of examples can change what people conclude. A large review found this, though the effect may be weaker than published studies suggest.
-  deaths: People judge some causes of death as far more or less common than they are, partly because of how often they hear about them and how memorable they are.
+  deaths: People judge some causes of death as more or less common than they are, perhaps partly because of how often they hear about them and how memorable they are.
   share: In groups, people tend to claim too much of the credit. They claimed less after thinking about what the others had done.
   couples: Whether this explains quarrels between partners over housework. The group study we cite looked at students and co-authors, not couples.
 sourceNote: We could read only the summaries of these sources.
