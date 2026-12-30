@@ -16,6 +16,15 @@ Commit messages: natural, with no AI attribution.
   Check terms against sources in that language.
 - Self-check results are not placed on the concept diagram.
 
+## Live site
+- The host's firewall blocks the visitor's IP (the owner's too) for HTTP probing: 13
+  requests with 404/403 answers in about 3 minutes did it on 2026-12-30.
+- Test wrong addresses and bulk checks locally. On the live site, request at most one
+  missing page per check, and never attack-like paths (`/.env`, `/wp-admin/`, `/index.php`)
+  or folder listings.
+- If the site times out, check it from another network before changing anything.
+- The owner deploys; pushing does not publish. `dist/` includes a hidden `.htaccess`.
+
 ## Status (2026-12-27)
 - Approved and published in the build: drama triangle, ego states, attachment styles
   (with self-check). Deployed to aha.romanvlasenko.com; Restyled version live over HTTPS on 2026-12-27, with HTTP redirecting to HTTPS.

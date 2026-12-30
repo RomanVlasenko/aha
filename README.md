@@ -81,8 +81,9 @@ The maintainer sets `reviewed: true` once every language is approved.
 ## Deploy
 
 The site lives at https://aha.romanvlasenko.com. Run `npm run build` and upload `dist/` to any
-static host, served from the root of the domain. Set the host to answer unknown addresses with
-`404.html`.
+static host, served from the root of the domain. Unknown addresses should show
+`404.html`: `.htaccess` in `dist/` does this on Apache, so upload hidden files too. Delete files on the
+host that are no longer in `dist/`.
 
 ## License
 
