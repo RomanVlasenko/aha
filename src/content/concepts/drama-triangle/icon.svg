@@ -1,1 +1,1 @@
-<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M12 13H36L24 37Z"/><circle class="dot" cx="12" cy="13" r="5"/><circle class="dot" cx="36" cy="13" r="5"/><circle class="dot" cx="24" cy="37" r="5"/></svg>
+<svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M5 6H27V19Q27 31 16 33Q5 31 5 19ZM10 15H12M20 15H22M10 22Q16 29 22 22"/><path class="dot" d="M22 17H43V30Q43 41 32.5 43Q22 41 22 30Z"/><path d="M27 26H29M36 26H38M27 37Q32.5 31 38 37"/></svg>
