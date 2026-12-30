@@ -13,6 +13,8 @@ confusedWith:
     difference: In displacement, anger at one person lands on a safer one. In transference the new person seems to be like the old one.
   - name: A fair reaction
     difference: If a boss often shouts, expecting to be shouted at is reasonable. Transference is when the expectation comes from a past relationship with someone else, not from what this person has done.
+  - name: "Object relations"
+    difference: "Transference is reacting to one person as if they were someone from your past. Object relations are the pictures of yourself and others that you bring to every relationship."
 claims:
   everyday: Old relationships can colour new ones outside therapy too. In experiments, meeting a new person who resembled someone important affected what people remembered, felt and expected about them.
   therapy: Whether discussing transference in therapy improves the result. A review found some improvement in 13 of 21 studies, but they differed too much to draw a firm conclusion.

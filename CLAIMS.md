@@ -517,6 +517,8 @@ Added after the first check.
 - [x] The suggested question for noticing your own pictures.
 - [x] The three everyday examples (written for this site).
 - [x] The "Often confused with" points: Attachment styles; Transference; Schemas.
+- [ ] The word "object" comes from Freud: what a drive or wish is aimed at, usually a person (general background).
+- [ ] Transference is reacting to one person as if they were from your past; object relations are pictures brought to every relationship (on both pages).
 - [x] Link to attachment-styles: John Bowlby, who founded attachment theory, trained as a psychoanalyst among object relations thinkers and then went his own way.
 - [x] Link to transference: Both come from psychoanalysis and describe how early relationships show up in later ones.
 - [x] Link to schemas: Both start in childhood. A schema is a general belief; object relations are pictures of a self and another person together.
