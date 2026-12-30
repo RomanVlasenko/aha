@@ -4,6 +4,7 @@ export const LANGS = ['en', 'uk'] as const;
 export type Lang = (typeof LANGS)[number];
 
 export const CATEGORIES = ['relationships', 'self', 'thinking', 'motivation', 'doubtful'] as const;
+export type Category = (typeof CATEGORIES)[number];
 export const LINK_TYPES = ['kindOf', 'partOf', 'sameRoots', 'contrastsWith'] as const;
 
 const text = z.string().trim().min(1);
