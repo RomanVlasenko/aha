@@ -64,3 +64,4 @@ Commit messages: natural, with no AI attribution.
 - Love languages: approved and in the production build. It and MBTI are in the "Popular but doubtful" category.
 - Left and right brain: approved and in the production build.
 - Self-determination theory: approved and in the production build. Next: the home page redesign.
+- Rumination: approved and in the production build.

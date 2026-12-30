@@ -1224,3 +1224,28 @@ Added after the first check.
 - [ ] The "Often confused with" points: Praise and rewards.
 - [ ] Link to self-efficacy: Self-efficacy is the belief that you can manage a task. Self-determination theory adds that it also matters whether the task is your own choice and whether others support you.
 - [ ] Link to emotional-needs: Core emotional needs come from schema therapy and are about how childhood shapes a person. Self-determination theory is about what keeps motivation going.
+
+## Rumination
+
+Added after the first check.
+
+### Sources
+
+1. Nolen-Hoeksema, S., Wisco, B. E., & Lyubomirsky, S. (2008). [Rethinking rumination](https://doi.org/10.1111/j.1745-6924.2008.00088.x). Perspectives on Psychological Science, 3(5), 400–424. **Abstract**.
+2. Nolen-Hoeksema, S. (2000). [The role of rumination in depressive disorders and mixed anxiety/depressive symptoms](https://doi.org/10.1037/0021-843X.109.3.504). Journal of Abnormal Psychology, 109(3), 504–511. **Abstract**.
+
+### Research claims
+
+- [ ] (holds up, [1][2]) Rumination is linked to depression: it predicts new episodes of depression and symptoms of anxiety, and can deepen a low mood.
+- [ ] (holds up, [1]) Rumination gets in the way of solving problems and of acting.
+- [ ] (holds up, [1]) A pleasant activity that takes your mind off things relieved a low mood in experiments.
+
+### Stated on the page without a cited source
+
+- [ ] Susan Nolen-Hoeksema did much of the research (general background).
+- [ ] Self-blame over one's own mistakes is called «самоїдство»; rumination is wider (our reading of the words).
+- [ ] What to try: notice the repeat, do something absorbing, then pick one step (popular advice and our reasoning).
+- [ ] The diagram, card quote, card picture and everyday examples (written for this site).
+- [ ] The "Often confused with" points: Thinking a problem through; Worry.
+- [ ] Link to emotion-regulation: Rumination is one of the ways people deal with a feeling, and it usually keeps the feeling going. So it belongs to emotion regulation.
+- [ ] Link to cognitive-distortions: A cognitive distortion is what is wrong in a thought. Rumination is going round the same thoughts again and again.

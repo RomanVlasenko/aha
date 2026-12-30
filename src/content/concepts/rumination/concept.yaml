@@ -1,0 +1,34 @@
+category: thinking
+reviewed: true
+links:
+  - to: emotion-regulation
+    type: partOf
+    reason:
+      en: "Rumination is one of the ways people deal with a feeling, and it usually keeps the feeling going. So it belongs to emotion regulation."
+      uk: "Румінація — один зі способів поводитися з почуттям, і зазвичай від неї почуття не минає. Тому вона належить до регуляції емоцій."
+  - to: cognitive-distortions
+    type: contrastsWith
+    reason:
+      en: "A cognitive distortion is what is wrong in a thought. Rumination is going round the same thoughts again and again."
+      uk: "Когнітивне викривлення — це помилка в самій думці. Румінація — це коли ті самі думки ходять по колу."
+sources:
+  - id: nolen-hoeksema-2008
+    authors: "Nolen-Hoeksema, S., Wisco, B. E., & Lyubomirsky, S."
+    year: 2008
+    title: "Rethinking rumination"
+    publication: "Perspectives on Psychological Science, 3(5), 400–424"
+    url: https://doi.org/10.1111/j.1745-6924.2008.00088.x
+    access: abstract
+    checked: 2026-12-30
+  - id: nolen-hoeksema-2000
+    authors: "Nolen-Hoeksema, S."
+    year: 2000
+    title: "The role of rumination in depressive disorders and mixed anxiety/depressive symptoms"
+    publication: "Journal of Abnormal Psychology, 109(3), 504–511"
+    url: https://doi.org/10.1037/0021-843X.109.3.504
+    access: abstract
+    checked: 2026-12-30
+claims:
+  - { id: depression, status: holds, sources: [nolen-hoeksema-2008, nolen-hoeksema-2000] }
+  - { id: solving, status: holds, sources: [nolen-hoeksema-2008] }
+  - { id: distraction, status: holds, sources: [nolen-hoeksema-2008] }
