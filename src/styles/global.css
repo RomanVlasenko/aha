@@ -197,3 +197,15 @@ footer { max-width: 57rem; margin: 2rem auto 0; padding: 1rem 1.25rem 2rem; bord
 @media (max-width: 22rem) {
   .lang summary span { display: none; }
 }
+footer { text-align: center; }
+footer p { margin: 0; }
+.invite { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; font-size: 1.05rem; color: var(--ink); }
+footer a { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 2.75rem; padding: 0.4rem 1.2rem; font-weight: 600; font-size: 1rem; color: var(--ink); border: 1.5px solid var(--muted); border-radius: 2rem; text-decoration: none; }
+footer a:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+footer svg, .github svg { width: 1.4rem; height: 1.4rem; fill: currentColor; }
+.github { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; color: var(--ink); }
+@media (max-width: 30rem) {
+  /* The icon sits at the end of the page links' row, where there is room for it. */
+  header .pages { flex: 1 1 calc(100% - 3.5rem); }
+  .github { order: 3; margin-block: -0.5rem; }
+}

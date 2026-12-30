@@ -4,6 +4,8 @@ export const ui = {
   en: {
     siteName: 'That Explains It',
     darkMode: 'Dark mode',
+    github: 'Help improve it on GitHub',
+    invite: 'Spotted a mistake? Want to add a language?',
     language: 'Language',
     tagline: 'Psychology you’ve heard about, in plain words and pictures, with the research behind it.',
     disclaimer: 'These pages explain ideas. They can’t tell you what’s going on with you.',
@@ -41,6 +43,8 @@ export const ui = {
   uk: {
     siteName: 'Ось воно що',
     darkMode: 'Темна тема',
+    github: 'Допоможіть покращити на GitHub',
+    invite: 'Помітили помилку? Хочете додати свою мову?',
     language: 'Мова',
     tagline: 'Психологія, про яку ви чули: простими словами, зі схемами та дослідженнями, на які вона спирається.',
     disclaimer: 'Ці сторінки пояснюють ідеї. Вони не скажуть, що відбувається саме з вами.',
