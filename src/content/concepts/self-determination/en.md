@@ -1,6 +1,6 @@
 ---
 title: "Self-determination theory"
-hook: "I do it because I want to."
+hook: "Nobody’s making me, I just love it."
 definition: "A theory that people are keen to do something when it is their own choice, they can see they are getting good at it and others support them."
 examples:
   - "A child happily reads a book they chose, and puts aside the one they were made to read."

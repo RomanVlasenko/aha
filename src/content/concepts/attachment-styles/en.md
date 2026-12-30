@@ -1,6 +1,6 @@
 ---
 title: Attachment styles
-hook: "Why haven’t they replied?"
+hook: "You’ve gone quiet. Did I do something wrong?"
 definition: 'The habits we bring to close relationships: how much we worry about losing the other person, and how comfortable we are getting close.'
 examples:
   - A partner is quieter than usual. One person asks several times whether everything is all right. Another is relieved to have some space. A third thinks "something is on their mind" and asks once.

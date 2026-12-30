@@ -1,6 +1,6 @@
 ---
 title: Archetypes
-hook: "Every story needs a wise old mentor."
+hook: "You can tell the bad guy at once."
 definition: A kind of character, such as the hero or the wise helper, that grips us in stories and that we look for in real people.
 examples:
   - A film's quiet old teacher feels familiar before they have done anything, because you already know the role.
