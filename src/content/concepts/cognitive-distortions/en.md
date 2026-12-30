@@ -23,13 +23,13 @@ claims:
   types: Whether the named types are really separate habits. Lists differ, and none of our sources tests the six on this page one by one.
 sourceNote: We could read only the summaries of two of the three sources. The reviews cover therapy and depression, so they say little about everyday thinking in people who are well.
 diagram:
-  alt: 'One event, a friend not replying, branches into two thoughts: "I don''t know why yet" and "They are angry with me". The second is marked as a distortion.'
+  alt: 'One event, a friend not replying, branches into two thoughts: "I don''t know why yet" and "My friend is angry with me". The second is marked as a distortion.'
   labels:
     event: A friend doesn't reply
     open1: '"I don''t know'
     open2: 'why yet"'
-    distorted1: '"They''re angry'
-    distorted2: 'with me"'
+    distorted1: '"My friend is'
+    distorted2: 'angry with me"'
     tag: a distortion
 ---
 
