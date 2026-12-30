@@ -100,43 +100,6 @@ button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); 
 button.theme { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; padding: 0; background: none; border: 0; color: var(--ink); }
 button.theme[hidden] { display: none; }
 button.theme svg { width: 1.35rem; height: 1.35rem; }
-/* Map: a graph of every concept; choosing one opens its neighbourhood and shrinks the rest to dots. */
-.map-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; min-height: 2.75rem; }
-#graph[hidden], #show-all[hidden], .about[hidden] { display: none; }
-#graph [data-category] { --category: var(--self); }
-#graph [data-category='relationships'] { --category: var(--relationships); }
-#graph [data-category='thinking'] { --category: var(--thinking); }
-#graph [data-category='motivation'] { --category: var(--motivation); }
-#graph [data-category='doubtful'] { --category: var(--doubtful); }
-.map-bar p { flex: 1 1 20rem; }
-.legend { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0 0 0.75rem; padding: 0; list-style: none; font-size: 0.9rem; }
-.legend li { display: flex; align-items: center; gap: 0.4rem; margin: 0; }
-.legend li::before { content: ''; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--category); }
-.canvas { position: relative; min-height: 380px; }
-.canvas svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.canvas line { stroke: var(--muted); stroke-width: 1; opacity: 0.35; }
-.canvas line.contrast { stroke-dasharray: 5 5; }
-.canvas line[data-state='near'] { stroke: var(--accent); stroke-width: 2.5; opacity: 1; }
-.canvas line[data-state='far'] { opacity: 0.08; }
-.node { position: absolute; transform: translate(-50%, -50%); width: max-content; max-width: 11rem; padding: 0.25rem 0.7rem; font-size: 0.9rem; font-weight: 600; line-height: 1.25; text-align: center; color: var(--ink); text-decoration: none; background: var(--panel); border: 2px solid var(--category); border-radius: 1.2rem; }
-.canvas .node { overflow-wrap: normal; }
-.node:hover, .node:focus-visible { background: color-mix(in srgb, var(--category) 14%, var(--panel)); z-index: 2; }
-.node[data-state='near'] { z-index: 1; font-size: 1rem; }
-.node[data-state='chosen'] { z-index: 1; font-size: 1.25rem; font-weight: 800; padding: 0.6rem 1.1rem; color: var(--paper); background: var(--category); }
-.node[data-state='far'] { width: 0.9rem; height: 0.9rem; padding: 0; border: 0; background: var(--category); opacity: 0.45; }
-.node[data-state='far'] span { display: none; }
-/* A dot is small to look at but not to tap. */
-.node[data-state='far']::after { content: ''; position: absolute; inset: -0.45rem; border-radius: 50%; }
-.node[data-state='far']:hover, .node[data-state='far']:focus-visible { opacity: 1; }
-.canvas.ready .node { transition: left 0.4s, top 0.4s; }
-.about { margin-top: 1.5rem; border-top: 3px solid var(--category); }
-.about h2 { margin: 1rem 0 0.25rem; padding: 0; border: 0; }
-@media (max-width: 30rem) {
-  .node { max-width: 7.5rem; font-size: 0.75rem; padding: 0.15rem 0.45rem; }
-  .node[data-state='near'] { font-size: 0.8rem; }
-  .node[data-state='chosen'] { font-size: 0.95rem; padding: 0.4rem 0.7rem; }
-}
-@media (prefers-reduced-motion: reduce) { .canvas.ready .node { transition: none; } }
 .all-links { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 .all-links summary { cursor: pointer; font-weight: 600; }
 /* Phones: the site name gets its own row, and text and diagrams get the width back from the margins. */
