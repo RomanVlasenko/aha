@@ -11,10 +11,16 @@ interface Props {
   description: string;
   /** Path after the language prefix, used by the language switcher. */
   path?: string;
+  /** Name of the picture shown when the page is shared. */
+  image?: string;
+  /** For the "page not found" page, which has no address of its own. */
+  missing?: boolean;
 }
-const { lang, title, description, path = '' } = Astro.props;
+const { lang, title, description, path = '', image = 'home', missing = false } = Astro.props;
 const t = ui[lang];
 const repo = 'https://github.com/RomanVlasenko/aha';
+const absolute = (address: string) => new URL(address, Astro.site).href;
+const fullTitle = title === t.siteName ? title : `${title} · ${t.siteName}`;
 ---
 
 <!doctype html>
@@ -29,8 +35,21 @@ const repo = 'https://github.com/RomanVlasenko/aha';
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline src="/theme.js"></script>
     <meta name="description" content={description} />
-    <title>{title === t.siteName ? title : `${title} · ${t.siteName}`}</title>
-    {LANGS.map((other) => <link rel="alternate" hreflang={other} href={`/${other}/${path}`} />)}
+    <title>{fullTitle}</title>
+    {!missing && (
+      <Fragment>
+        {LANGS.map((other) => <link rel="alternate" hreflang={other} href={`/${other}/${path}`} />)}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content={t.siteName} />
+        <meta property="og:title" content={fullTitle} />
+        <meta property="og:description" content={description} />
+        <meta property="og:url" content={absolute(Astro.url.pathname)} />
+        <meta property="og:image" content={absolute(`/og/${lang}/${image}.png`)} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+      </Fragment>
+    )}
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
@@ -80,7 +99,7 @@ const repo = 'https://github.com/RomanVlasenko/aha';
     <footer>
       <div class="invite">
         <p>{t.invite}</p>
-        <a href={repo} rel="noreferrer">
+        <a href={`${repo}/issues`} rel="noreferrer">
           <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
             <path d="M8 0C3.6 0 0 3.6 0 8c0 3.5 2.3 6.5 5.5 7.6.4.1.55-.17.55-.38v-1.5c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.14-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.27.82 2.14 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.4-3.6-8-8-8z" />
           </svg>

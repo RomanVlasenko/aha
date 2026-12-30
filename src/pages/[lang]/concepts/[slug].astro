@@ -24,7 +24,7 @@ const number = (id: string) => sources.findIndex((s) => s.id === id) + 1;
 const date = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' });
 ---
 
-<Base lang={lang} title={data.title} description={data.definition} path={`concepts/${concept.slug}/`}>
+<Base lang={lang} title={data.title} description={data.definition} path={`concepts/${concept.slug}/`} image={concept.slug}>
   <article>
     {!concept.data.reviewed && <p class="draft">{t.draft}</p>}
     <p class="category" data-category={concept.data.category}>{t.categories[concept.data.category]}</p>

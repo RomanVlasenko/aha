@@ -81,7 +81,8 @@ The maintainer sets `reviewed: true` once every language is approved.
 ## Deploy
 
 The site lives at https://aha.romanvlasenko.com. Run `npm run build` and upload `dist/` to any
-static host, served from the root of the domain.
+static host, served from the root of the domain. Set the host to answer unknown addresses with
+`404.html`.
 
 ## License
 

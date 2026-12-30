@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { ui } from '../i18n';
+---
+
+{/* One file serves every unknown address, so it speaks both languages. */}
+<Base lang="en" title="Page not found" description={ui.en.siteName} missing>
+  <h1>Page not found</h1>
+  <p>There’s nothing at this address. <a href="/en/">See all concepts</a></p>
+  <div lang="uk">
+    <h2>Такої сторінки немає</h2>
+    <p>За цією адресою нічого немає. <a href="/uk/">Усі поняття</a></p>
+  </div>
+</Base>
