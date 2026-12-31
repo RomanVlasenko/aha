@@ -1188,17 +1188,17 @@ Added after the first check.
 
 ### Research claims
 
-- [ ] (holds up, [2][1]) Some functions sit mainly on one side of the brain.
-- [ ] (less clear, [1]) Whether some people use their whole left side or whole right side more. A study of brain scans of 1,011 people aged 7 to 29 did not find this.
-- [ ] (holds up, [3]) The signs of a stroke come on suddenly; they include weakness of the face, an arm or a leg, and trouble speaking. It is an emergency.
+- [x] (holds up, [2][1]) Some functions sit mainly on one side of the brain.
+- [x] (less clear, [1]) Whether some people use their whole left side or whole right side more. A study of brain scans of 1,011 people aged 7 to 29 did not find this.
+- [x] (holds up, [3]) The signs of a stroke come on suddenly; they include weakness of the face, an arm or a leg, and trouble speaking. It is an emergency.
 
 ### Stated on the page without a cited source
 
-- [ ] The idea is often traced to Roger Sperry's 1960s split-brain research (popular accounts).
-- [ ] Each side mainly controls the opposite side of the body; the two sides work together (general background).
-- [ ] Trouble with language usually follows damage to the left side: https://www.nidcd.nih.gov/health/aphasia (page read 2026-12-29); call emergency services, 103 in Ukraine, even if signs pass (our advice).
-- [ ] Maths and drawing do not show a weaker side, so no reason to give up on creative things; the diagram and everyday examples (written for this site).
-- [ ] The "Often confused with" points: Specialisation of the two sides.
+- [x] The idea is often traced to Roger Sperry's 1960s split-brain research (popular accounts).
+- [x] Each side mainly controls the opposite side of the body; the two sides work together (general background).
+- [x] Trouble with language usually follows damage to the left side: https://www.nidcd.nih.gov/health/aphasia (page read 2026-12-29); call emergency services, 103 in Ukraine, even if signs pass (our advice).
+- [x] Maths and drawing do not show a weaker side, so no reason to give up on creative things; the diagram and everyday examples (written for this site).
+- [x] The "Often confused with" points: Specialisation of the two sides.
 - **Owner's decisions:** the Ukrainian game names stay. Socionics: English and Ukrainian Wikipedia (read 2026-12-29) call it pseudoscience, or say some researchers do.
 
 ## Self-determination theory
@@ -1213,19 +1213,19 @@ Added after the first check.
 
 ### Research claims
 
-- [ ] (holds up, [1]) Three needs, for autonomy, competence and relatedness: motivation and well-being are better when they are met and worse when they are not.
-- [ ] (holds up, [2]) Some expected rewards reduce interest in the activity itself, while positive feedback increases it. A review of 128 studies found this.
-- [ ] (less clear, [3]) Whether choosing for yourself matters equally in all cultures. In one study it depended on the family background of the children.
+- [x] (holds up, [1]) Three needs, for autonomy, competence and relatedness: motivation and well-being are better when they are met and worse when they are not.
+- [x] (holds up, [2]) Some expected rewards reduce interest in the activity itself, while positive feedback increases it. A review of 128 studies found this.
+- [x] (less clear, [3]) Whether choosing for yourself matters equally in all cultures. In one study it depended on the family background of the children.
 
 ### Stated on the page without a cited source
 
-- [ ] Developed by Edward Deci and Richard Ryan; the plain wording of the three needs (general background).
-- [ ] Supporters answer that autonomy means agreeing with a choice, not making it alone (2003 study summary): https://doi.org/10.1037/0022-3514.84.1.97
-- [ ] Advice for when there is no wish to start; praise, support and rewards under Often confused with (our reasoning).
-- [ ] The running diagram and the everyday examples (written for this site).
-- [ ] The "Often confused with" points: Praise and rewards.
-- [ ] Link to self-efficacy: Self-efficacy is the belief that you can manage a task. Self-determination theory adds that it also matters whether the task is your own choice and whether others support you.
-- [ ] Link to emotional-needs: Core emotional needs come from schema therapy and are about how childhood shapes a person. Self-determination theory is about what keeps motivation going.
+- [x] Developed by Edward Deci and Richard Ryan; the plain wording of the three needs (general background).
+- [x] Supporters answer that autonomy means agreeing with a choice, not making it alone (2003 study summary): https://doi.org/10.1037/0022-3514.84.1.97
+- [x] Advice for when there is no wish to start; praise, support and rewards under Often confused with (our reasoning).
+- [x] The running diagram and the everyday examples (written for this site).
+- [x] The "Often confused with" points: Praise and rewards.
+- [x] Link to self-efficacy: Self-efficacy is the belief that you can manage a task. Self-determination theory adds that it also matters whether the task is your own choice and whether others support you.
+- [x] Link to emotional-needs: Core emotional needs come from schema therapy and are about how childhood shapes a person. Self-determination theory is about what keeps motivation going.
 
 ## Rumination
 
@@ -1238,16 +1238,25 @@ Added after the first check.
 
 ### Research claims
 
-- [ ] (holds up, [1][2]) Rumination is linked to depression: it predicts new episodes of depression and symptoms of anxiety, and can deepen a low mood.
-- [ ] (holds up, [1]) Rumination gets in the way of solving problems and of acting.
-- [ ] (holds up, [1]) A pleasant activity that takes your mind off things relieved a low mood in experiments.
+- [x] (holds up, [1][2]) Rumination is linked to depression: it predicts new episodes of depression and symptoms of anxiety, and can deepen a low mood.
+- [x] (holds up, [1]) Rumination gets in the way of solving problems and of acting.
+- [x] (holds up, [1]) A pleasant activity that takes your mind off things relieved a low mood in experiments.
 
 ### Stated on the page without a cited source
 
-- [ ] Susan Nolen-Hoeksema did much of the research (general background).
-- [ ] Self-blame over one's own mistakes is called «самоїдство»; rumination is wider (our reading of the words).
-- [ ] What to try: notice the repeat, do something absorbing, then pick one step (popular advice and our reasoning).
-- [ ] The diagram, card quote, card picture and everyday examples (written for this site).
-- [ ] The "Often confused with" points: Thinking a problem through; Worry.
-- [ ] Link to emotion-regulation: Rumination is one of the ways people deal with a feeling, and it usually keeps the feeling going. So it belongs to emotion regulation.
-- [ ] Link to cognitive-distortions: A cognitive distortion is what is wrong in a thought. Rumination is going round the same thoughts again and again.
+- [x] Susan Nolen-Hoeksema did much of the research (general background).
+- [x] Self-blame over one's own mistakes is called «самоїдство»; rumination is wider (our reading of the words).
+- [x] What to try: notice the repeat, do something absorbing, then pick one step (popular advice and our reasoning).
+- [x] The diagram, card quote, card picture and everyday examples (written for this site).
+- [x] The "Often confused with" points: Thinking a problem through; Worry.
+- [x] Link to emotion-regulation: Rumination is one of the ways people deal with a feeling, and it usually keeps the feeling going. So it belongs to emotion regulation.
+- [x] Link to cognitive-distortions: A cognitive distortion is what is wrong in a thought. Rumination is going round the same thoughts again and again.
+
+## Check notes for left and right brain, self-determination theory and rumination, 2026-12-30
+
+Checked by Claude. Boxes were ticked only for lines considered confirmed.
+
+- **Research claims:** all match the abstracts; the stroke signs match the CDC page.
+- **103:** confirmed on the Ministry of Health site through a search summary.
+- **Rumination advice:** the page did not say when to get help. A sentence was added, and the line ticked.
+- **«Самоїдство»:** no dictionary entry found; the owner's link (https://vtkosnova.com/uk/samoyidstvo-yak-pripiniti-znushhatisya-nad-soboyu/) uses the word this way. Ticked.
