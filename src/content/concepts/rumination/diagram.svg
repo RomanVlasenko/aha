@@ -4,22 +4,24 @@
       <path class="head" d="M0 0L10 5L0 10z" />
     </marker>
   </defs>
-  <rect class="line" x="10" y="8" width="300" height="66" rx="14" />
-  <text class="who" x="160" y="37">{{a1}}</text>
-  <text class="who" x="160" y="58">{{a2}}</text>
-  <rect class="reply" x="10" y="100" width="300" height="66" rx="14" />
-  <text class="who" x="160" y="129">{{b1}}</text>
-  <text class="who" x="160" y="150">{{b2}}</text>
-  <rect class="reply" x="10" y="192" width="300" height="66" rx="14" />
-  <text class="who" x="160" y="221">{{c1}}</text>
-  <text class="who" x="160" y="242">{{c2}}</text>
-  <rect class="pick" x="10" y="308" width="300" height="86" rx="14" />
-  <text class="who" x="160" y="336">{{d1}}</text>
-  <text class="who" x="160" y="357">{{d2}}</text>
-  <text class="who" x="160" y="378">{{d3}}</text>
-  <path class="line" marker-end="url(#arrow)" d="M160 76V97" />
-  <path class="line" marker-end="url(#arrow)" d="M160 168V189" />
-  <path class="line" marker-end="url(#arrow)" d="M312 225H340V133H313" />
+  <rect class="line" x="10" y="8" width="260" height="66" rx="14" />
+  <text class="who" x="140" y="37">{{a1}}</text>
+  <text class="who" x="140" y="58">{{a2}}</text>
+  <rect class="reply" x="10" y="100" width="260" height="66" rx="14" />
+  <text class="who" x="140" y="129">{{b1}}</text>
+  <text class="who" x="140" y="150">{{b2}}</text>
+  <rect class="reply" x="10" y="192" width="260" height="66" rx="14" />
+  <text class="who" x="140" y="221">{{c1}}</text>
+  <text class="who" x="140" y="242">{{c2}}</text>
+  <rect class="pick" x="10" y="308" width="260" height="86" rx="14" />
+  <text class="who" x="140" y="336">{{d1}}</text>
+  <text class="who" x="140" y="357">{{d2}}</text>
+  <text class="who" x="140" y="378">{{d3}}</text>
+  <path class="line" marker-end="url(#arrow)" d="M140 76V97" />
+  <path class="line" marker-end="url(#arrow)" d="M140 168V189" />
+  <path class="line" marker-end="url(#arrow)" d="M272 225H294V133H273" />
   <path class="line" stroke-dasharray="5 5" marker-end="url(#arrow)" d="M100 260V305" />
   <text class="quote small" x="208" y="288">{{out}}</text>
+  <text class="quote small" x="328" y="175">{{r1}}</text>
+  <text class="quote small" x="328" y="193">{{r2}}</text>
 </svg>
