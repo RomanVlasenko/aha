@@ -74,6 +74,26 @@ links to missing concepts, or unfilled diagram labels.
   Check terms against sources in that language.
 - Leave new pages as `reviewed: false`.
 
+### Writing
+
+- Use everyday speech and read each sentence aloud. No literary or word-for-word phrasing.
+- Each sentence should make sense to someone who doesn't know the theory.
+- Say who introduced the idea. Don't write "only two" or "free" where it misleads.
+- Advice says when it applies and names concrete actions.
+- Examples show different sides of the idea, not one side three times.
+- Say how the idea differs from its closest neighbours: one plain contrast, on both pages.
+
+### Diagrams
+
+- A diagram makes sense without reading the page and uses a realistic everyday example.
+- Arrows mean what they show: draw a chain only if one step leads to the next.
+- A note sits next to the thing it explains.
+
+### Card quote and picture
+
+- The quote sounds spoken and shows the idea in action, without the speaker analysing it.
+- The picture shows what the idea does, in simple lines that are readable at card size.
+
 ## Publish a page
 
 The maintainer sets `reviewed: true` once every language is approved.

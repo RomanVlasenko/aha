@@ -25,52 +25,20 @@ Commit messages: natural, with no AI attribution.
 - If the site times out, check it from another network before changing anything.
 - The owner deploys; pushing does not publish. `dist/` includes a hidden `.htaccess`.
 
-## Status (2026-12-27)
-- Approved and published in the build: drama triangle, ego states, attachment styles
-  (with self-check). Deployed to aha.romanvlasenko.com; Restyled version live over HTTPS on 2026-12-27, with HTTP redirecting to HTTPS.
-- Defense mechanisms: approved and published in the build (examples: one per mechanism, limit now 6).
-- Cognitive distortions: approved and published in the build. All five version-one concepts are approved.
-- Home search and category filters, map, About: done.
-- Claims and sources: `CLAIMS.md` (owner finished checking it, 2026-12-27).
-- Life script: approved and in the production build. Link it to schema therapy once that page exists.
-- Psychological games: approved and in the production build.
-- Strokes: approved and in the production build. Transactional analysis "later" items are done.
-- Schemas: approved and in the production build. Needs, coping styles and modes are still "later".
-- Schema modes: approved and in the production build. Needs and coping styles are still "later".
-- The unconscious: approved and in the production build. Rest of psychodynamics is still "later".
-- Transference: approved and in the production build.
-- Inferiority complex: approved and in the production build.
-- Shadow: approved and in the production build.
-- Projection: approved and in the production build.
-- Archetypes: approved and in the production build.
-- Oedipus complex: approved and in the production build.
-- Object relations: approved and in the production build. The psychodynamics "later" list is done.
-- Coping styles: approved and in the production build.
-- Emotional needs: approved and in the production build. The schema therapy "later" list is done.
-- Fast and slow thinking (System 1 and 2): approved and in the production build. Biases, locus of control, learned helplessness and self-efficacy are still "later".
-- Anchoring: approved and in the production build.
-- Availability heuristic: approved and in the production build.
-- Planning fallacy: approved and in the production build.
-- Procrastination: approved and in the production build.
-- Loss aversion: approved and in the production build.
-- Framing effect: approved and in the production build.
-- Learned helplessness: approved and in the production build.
-- Self-efficacy: approved and in the production build.
-- Locus of control: approved and in the production build.
-- Overconfidence: approved and in the production build. Representativeness and prospect theory are still "later".
-- Burnout: approved and in the production build. Big Five and dark triad are still "later".
-- Emotion regulation: approved and in the production build.
-- Big Five: approved and in the production build.
-- Dark triad: approved and in the production build.
-- Representativeness heuristic: approved and in the production build.
-- Prospect theory: approved and in the production build.
-- GitHub: RomanVlasenko/aha. Work is merged into main and pushed.
-- Four horsemen: approved and in the production build.
-- Triangular theory of love: approved and in the production build.
-- Personal boundaries: approved and in the production build.
-- Codependency: approved and in the production build. The relationship topics are done; the myths are still "later".
-- MBTI: approved and in the production build.
-- Love languages: approved and in the production build. It and MBTI are in the "Popular but doubtful" category.
-- Left and right brain: approved and in the production build.
-- Self-determination theory: approved and in the production build. Next: the home page redesign.
-- Rumination: approved and in the production build.
+## Adding a concept
+1. Read the content, writing, diagram and card rules in `README.md`, and find the
+   existing concepts closest to the new one.
+2. Propose a definition and diagram (see above) and wait.
+3. Write the page with `reviewed: false`, show a preview and wait for approval.
+4. After approval, set `reviewed: true`, add the page's claims to `CLAIMS.md`
+   unchecked, then run the tests, type check and build.
+5. Give the owner the commit command. The owner commits, pushes and deploys.
+
+Changes to an approved page also need approval. A normal build includes them, so
+preview them with `SHOW_DRAFTS=1 npx astro build --outDir <temporary folder>`.
+
+## Project state
+- A page's `reviewed` field shows whether it is approved.
+- Every topic in the "Later" list in `SPEC.md` has been written.
+- Open: link the life script page to schema therapy.
+- The map page was removed. Don't bring it back unless the owner asks.
