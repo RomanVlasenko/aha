@@ -22,6 +22,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font: 1.125rem/1.6 'Source Sans 3 Variable', system-ui, sans-serif;
+  /* Only takes effect when a word would not fit, as with very large text on a phone. */
+  overflow-wrap: break-word;
 }
 header, main { max-width: 57rem; margin: 0 auto; padding: 1rem 1.25rem; }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; justify-content: space-between; border-bottom: 1px solid var(--rule); }
@@ -78,9 +80,9 @@ svg .who.tight { font-size: 12.5px; }
 .meta { display: block; }
 svg .start { text-anchor: start; }
 svg .end { text-anchor: end; }
-fieldset { border: 0; border-bottom: 1px solid var(--rule); padding: 0.75rem 0; margin: 0; }
+fieldset { min-width: 0; border: 0; border-bottom: 1px solid var(--rule); padding: 0.75rem 0; margin: 0; }
 legend { padding: 0; float: left; width: 100%; margin-bottom: 0.5rem; }
-.options { clear: both; display: flex; justify-content: space-between; }
+.options { clear: both; display: flex; flex-wrap: wrap; justify-content: space-between; }
 .options label { display: flex; flex-direction: column; align-items: center; min-width: 2.5rem; min-height: 2.75rem; cursor: pointer; }
 .options input { width: 1.4rem; height: 1.4rem; accent-color: var(--link); }
 .ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.85rem; }
@@ -168,5 +170,7 @@ footer svg { width: 1.4rem; height: 1.4rem; fill: currentColor; }
 .tools button.theme { width: 2.25rem; }
 /* On the narrowest phones the globe alone leaves room beside the site name. */
 @media (max-width: 22rem) {
+  /* Long words such as «репрезентативності» must fit on one line. */
+  article h1 { font-size: 1.75rem; }
   .lang summary span { display: none; }
 }

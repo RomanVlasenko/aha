@@ -65,7 +65,13 @@ const values = Array.from({ length: MAX - MIN + 1 }, (_, i) => MIN + i);
         <div class="options">
           {values.map((value) => (
             <label>
-              <input type="radio" name={item.id} value={value} />
+              {/* The end labels below are hidden from screen readers, so the end options carry them. */}
+              <input
+                type="radio"
+                name={item.id}
+                value={value}
+                aria-label={value === MIN ? `${value}, ${copy.low}` : value === MAX ? `${value}, ${copy.high}` : undefined}
+              />
               <span>{value}</span>
             </label>
           ))}
