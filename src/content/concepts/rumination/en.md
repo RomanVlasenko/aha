@@ -40,3 +40,5 @@ What you can try:
 - notice that the thought is coming round yet again;
 - do something that takes all your attention, such as going for a walk or helping someone;
 - once it eases, ask yourself what one step you can take. If there is none, it cannot be fixed, and turning it over will not help.
+
+If the thoughts will not let go for weeks or your mood stays low, it is worth seeing a psychologist or a doctor.
